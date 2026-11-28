@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:12:06.182Z",
+  "generatedAt": "2026-11-28T21:24:16.201Z",
   "jobs": [
     {
       "id": "58000779-f729-48c1-b179-9332d7b709fa",
@@ -1005,6 +1005,25 @@
       "season": null,
       "applyUrl": "https://apply.workable.com/j/360FAA3FD8",
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/medical-lab-report-holder-freelance-ai-data-contributor-mindrift-45800d?utm_source=reddit",
+      "postedAt": "2026-11-28T00:00:00.000Z",
+      "notable": 5
+    },
+    {
+      "id": "d340b596-2bef-46a3-b5af-5d2e1cc9dad2",
+      "title": "Analyst, Manufacturing IT (Camas)",
+      "company": "Analog Devices",
+      "place": "Camas, United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "us_person",
+      "pay": "$75.2K-$103.4K/yr",
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-WA-Camas/Analyst--Manufacturing-IT--Camas-_R265303",
+      "firstJobbyUrl": "https://firstjobby.com/companies/analogdevicesorwd1orexternal/analyst-manufacturing-it-camas-analog-devices-6268b8?utm_source=reddit",
       "postedAt": "2026-11-28T00:00:00.000Z",
       "notable": 5
     },
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/aecom2/mechanical-engineer-or-resources-and-industry-aecom-ad2811?utm_source=reddit",
       "postedAt": "2026-11-27T07:36:06.434Z",
       "notable": 3
-    },
-    {
-      "id": "130c2de3-2a76-4246-9f22-4422c8ced75e",
-      "title": "Valuation Data Management Analyst (m/w/d) 60-80%",
-      "company": "Wüest Partner",
-      "place": "Berlin, Germany",
-      "category": "Data",
-      "jobType": "part-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/wuestpartner/744000163973259",
-      "firstJobbyUrl": "https://firstjobby.com/companies/wuestpartner/valuation-data-management-analyst-mwd-60-80percent-wuest-partner-202440?utm_source=reddit",
-      "postedAt": "2026-11-27T07:33:05.516Z",
-      "notable": 0
     }
   ],
   "fakeEntryLevel": {
