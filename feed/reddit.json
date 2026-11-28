@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:24:16.201Z",
+  "generatedAt": "2026-11-28T21:34:23.633Z",
   "jobs": [
     {
       "id": "58000779-f729-48c1-b179-9332d7b709fa",
@@ -95,6 +95,44 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/tpcengineeringholdingsllc/testing-technician-trexon-c53d04?utm_source=reddit",
       "postedAt": "2026-11-28T20:49:07.000Z",
       "notable": 3
+    },
+    {
+      "id": "ce714780-aa9e-4644-8c34-8a6214cdc277",
+      "title": "Sports Data Collector (Football) - Muscat, Oman",
+      "company": "Genius Sports Statistician Network",
+      "place": "Muscat, Oman",
+      "category": "Data",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "€55/hr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/geniussportssn/jobs/8218858003",
+      "firstJobbyUrl": "https://firstjobby.com/companies/geniussportssn/sports-data-collector-football-muscat-oman-genius-sports-statistician-network-90046c?utm_source=reddit",
+      "postedAt": "2026-11-28T20:38:10.000Z",
+      "notable": 5
+    },
+    {
+      "id": "adef2c97-d0a9-4f6e-9456-66235fe3badf",
+      "title": "Sports Data Collector (Football) - Ibri, Oman",
+      "company": "Genius Sports Statistician Network",
+      "place": "Ibri, Oman",
+      "category": "Data",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "€55/hr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/geniussportssn/jobs/8218857003",
+      "firstJobbyUrl": "https://firstjobby.com/companies/geniussportssn/sports-data-collector-football-ibri-oman-genius-sports-statistician-network-9a9dc2?utm_source=reddit",
+      "postedAt": "2026-11-28T20:35:27.000Z",
+      "notable": 5
     },
     {
       "id": "8e6f1802-601c-41d2-ab42-2f358c28556d",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/jobsdeerns/junior-engineer-elektrotechniek-deerns-groep-bv-41e4ec?utm_source=reddit",
       "postedAt": "2026-11-27T07:39:26.000Z",
       "notable": 1
-    },
-    {
-      "id": "724d5159-c081-4e85-aa68-6bdcf13848ff",
-      "title": "Mechanical Engineer | Resources & Industry",
-      "company": "AECOM",
-      "place": "Perth, Australia",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000163973739",
-      "firstJobbyUrl": "https://firstjobby.com/companies/aecom2/mechanical-engineer-or-resources-and-industry-aecom-a69ff4?utm_source=reddit",
-      "postedAt": "2026-11-27T07:36:31.158Z",
-      "notable": 3
-    },
-    {
-      "id": "c12b4634-9816-4173-a414-44dbd7250a49",
-      "title": "Mechanical Engineer | Resources & Industry",
-      "company": "AECOM",
-      "place": "Adelaide, Australia",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000163973639",
-      "firstJobbyUrl": "https://firstjobby.com/companies/aecom2/mechanical-engineer-or-resources-and-industry-aecom-ad2811?utm_source=reddit",
-      "postedAt": "2026-11-27T07:36:06.434Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
