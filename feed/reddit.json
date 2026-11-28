@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-11-28T20:45:33.219Z",
+  "generatedAt": "2026-11-28T20:56:17.083Z",
   "jobs": [
+    {
+      "id": "63d2e252-be37-4466-8231-e94cbe6a7d78",
+      "title": "Ground Enterprise Systems Engineer",
+      "company": "Blue Sky Innovators",
+      "place": "Chantilly, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$70.0K-$110.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/blueskyinnovators/jobs/5495903008",
+      "firstJobbyUrl": "https://firstjobby.com/companies/blueskyinnovators/ground-enterprise-systems-engineer-blue-sky-innovators-ff4112?utm_source=reddit",
+      "postedAt": "2026-11-28T15:46:06.000Z",
+      "notable": 3
+    },
     {
       "id": "2df3442d-60c4-469e-b008-440793c5af12",
       "title": "Supply Chain Spec I, Logistics Linen Operations Full time Days",
@@ -566,7 +585,7 @@
       "pay": null,
       "minYears": 1,
       "season": null,
-      "applyUrl": "https://gdit.wd5.myworkdayjobs.com/GDIT_Empl_Ref/job/USA-RI-Newport/Engineering-Technician-II_RQ233133",
+      "applyUrl": "https://gdit.wd5.myworkdayjobs.com/gdit_empl_ref/job/USA-RI-Newport/Engineering-Technician-II_RQ233133",
       "firstJobbyUrl": "https://firstjobby.com/companies/gditorwd5orgditemplref/engineering-technician-ii-gdit-fd90e6?utm_source=reddit",
       "postedAt": "2026-11-28T00:00:00.000Z",
       "notable": 2
@@ -1915,7 +1934,7 @@
       "pay": "$74.0K-$86.3K/yr",
       "minYears": 1,
       "season": null,
-      "applyUrl": "https://gdit.wd5.myworkdayjobs.com/GDIT_Empl_Ref/job/USA-LA-Home-Office-LAHOME/UiPath-Robotic-Process-Automation-Developer_RQ232614-1",
+      "applyUrl": "https://gdit.wd5.myworkdayjobs.com/gdit_empl_ref/job/USA-LA-Home-Office-LAHOME/UiPath-Robotic-Process-Automation-Developer_RQ232614-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/gditorwd5orgditemplref/uipath-robotic-process-automation-developer-gdit-8ab4ce?utm_source=reddit",
       "postedAt": "2026-11-28T00:00:00.000Z",
       "notable": 4
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/NielsenIQ/744000163970055",
       "firstJobbyUrl": "https://firstjobby.com/companies/nielseniq/intern-customer-success-sfa-nielseniq-eefa9d?utm_source=reddit",
       "postedAt": "2026-11-27T07:06:38.990Z",
-      "notable": 3
-    },
-    {
-      "id": "24a322ea-0035-4472-81be-2b6d63e2f15b",
-      "title": "Internal Controls and Testing Analyst (Bulgaria)",
-      "company": "Crypto.com",
-      "place": "Bulgaria",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/crypto/fa048fdc-8daa-4065-aee5-403d784480f8",
-      "firstJobbyUrl": "https://firstjobby.com/companies/crypto/internal-controls-and-testing-analyst-bulgaria-cryptocom-5b7d7b?utm_source=reddit",
-      "postedAt": "2026-11-27T07:01:06.965Z",
       "notable": 3
     }
   ],
