@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:09:09.393Z",
+  "generatedAt": "2026-11-28T20:21:03.066Z",
   "jobs": [
     {
       "id": "2df3442d-60c4-469e-b008-440793c5af12",
@@ -1351,6 +1351,25 @@
       "notable": 2
     },
     {
+      "id": "7a8d8518-dfa1-4f9a-b4ff-c5796f5364c1",
+      "title": "Full Time - Sales Associate - Building Materials - Day",
+      "company": "Lowe's",
+      "place": "Abilene, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Abilene-TX-N-Abilene-2719/Full-Time---Sales-Associate---Building-Materials---Day_JR-02718196",
+      "firstJobbyUrl": "https://firstjobby.com/companies/lowesorwd5orlwsexternalcs/full-time-sales-associate-building-materials-day-lowes-14f5c0?utm_source=reddit",
+      "postedAt": "2026-11-28T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "79929ff3-75d2-46ce-8490-7b5e0f6f4186",
       "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
       "company": "Mindrift",
@@ -1710,6 +1729,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/adult-with-own-lab-test-results-freelance-ai-data-contributor-mindrift-9d1551?utm_source=reddit",
       "postedAt": "2026-11-28T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "53c2c4fb-e3fd-4abe-a1c2-9f9b619a0df7",
+      "title": "Full Time - Sales Associate - Paint - Closing",
+      "company": "Lowe's",
+      "place": "Fernley, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fernley-NV-2661/Full-Time---Sales-Associate---Paint---Closing_JR-02721506",
+      "firstJobbyUrl": "https://firstjobby.com/companies/lowesorwd5orlwsexternalcs/full-time-sales-associate-paint-closing-lowes-822144?utm_source=reddit",
+      "postedAt": "2026-11-28T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "536c1802-381d-41a9-8c73-cf174359c09c",
@@ -9461,44 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/crypto/fa048fdc-8daa-4065-aee5-403d784480f8",
       "firstJobbyUrl": "https://firstjobby.com/companies/crypto/internal-controls-and-testing-analyst-bulgaria-cryptocom-5b7d7b?utm_source=reddit",
       "postedAt": "2026-11-27T07:01:06.965Z",
-      "notable": 3
-    },
-    {
-      "id": "a4659d40-402e-4a4b-9764-08734e96f3fe",
-      "title": "Villa Operations Supervisor - Remote (San Francisco Bay Area)",
-      "company": "Jobgether",
-      "place": "Remote from United States",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/2e79b657-ebdc-4256-862a-8fedf83f9ac6",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/villa-operations-supervisor-remote-san-francisco-bay-area-jobgether-9d5967?utm_source=reddit",
-      "postedAt": "2026-11-27T06:58:06.796Z",
-      "notable": 3
-    },
-    {
-      "id": "1ede3f0f-0373-45c9-8395-34ba67b918ce",
-      "title": "Villa Operations Supervisor",
-      "company": "Jobgether",
-      "place": "Remote from United States",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/d38bbf6e-7315-4682-bbe9-ab1ae7f3becd",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/villa-operations-supervisor-jobgether-92395b?utm_source=reddit",
-      "postedAt": "2026-11-27T06:57:36.541Z",
       "notable": 3
     }
   ],
