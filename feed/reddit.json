@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:06:15.610Z",
+  "generatedAt": "2026-11-29T09:09:27.968Z",
   "jobs": [
     {
       "id": "e2f3ddff-d206-4130-9b48-af38a49413d2",
@@ -532,6 +532,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/record-videos-at-home-for-ai-dollar70-one-time-task-mindrift-162873?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "97eb209a-19a8-4456-b1c5-53093cab2b90",
+      "title": "Patriot Maintenance Engineer (Jeddah)",
+      "company": "RTX",
+      "place": "Jeddah, Saudi Arabia",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/SA-02-JEDDAH-MILITARY--JEDDAH--JEDDAH-MILITARY-External-Site/Patriot-Maintenance-Engineer--Jeddah-_01886408",
+      "firstJobbyUrl": "https://firstjobby.com/companies/globalhrorwd5orrecrtxextgateway/patriot-maintenance-engineer-jeddah-rtx-a960c3?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "9324a8e6-8aa4-4365-9df7-6ff7f545ab55",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/nexgencloud/security-operations-engineer-nexgen-cloud-fd4769?utm_source=reddit",
       "postedAt": "2026-11-27T11:05:13.000Z",
       "notable": 2
-    },
-    {
-      "id": "60e07528-d400-4a61-a529-9c8be9d4296d",
-      "title": "Customer Support Specialist",
-      "company": "Wise",
-      "place": "Hyderabad, India",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Wise/744000164011619",
-      "firstJobbyUrl": "https://firstjobby.com/companies/wise-smartrecruiters/customer-support-specialist-wise-f7ce74?utm_source=reddit",
-      "postedAt": "2026-11-27T11:03:58.954Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
