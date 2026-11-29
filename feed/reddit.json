@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:49:19.315Z",
+  "generatedAt": "2026-11-29T20:58:33.762Z",
   "jobs": [
     {
       "id": "f6ee72ab-e40d-46e5-bd78-65cccb3181f3",
@@ -1596,6 +1596,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/insured-us-adult-freelance-document-data-contributor-mindrift-00997e?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "c987669e-fa40-486b-8dec-8ac857dbcd1c",
+      "title": "Supply Chain Specialist I",
+      "company": "Thermo Fisher Scientific",
+      "place": "Ferentino, Italy",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Ferentino-Italy/Supply-Chain-Specialist-I_R-01375087",
+      "firstJobbyUrl": "https://firstjobby.com/companies/thermofisherorwd5orthermofishercareers/supply-chain-specialist-i-thermo-fisher-scientific-a7699f?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "c8442cc9-6fb8-4d7e-b8f5-4cdf7d651f07",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/dex/founders-associate-growth-dex-3bf763?utm_source=reddit",
       "postedAt": "2026-11-27T15:38:36.868Z",
       "notable": 1
-    },
-    {
-      "id": "c5a25b31-341e-433f-9660-476fb1e23802",
-      "title": "Territory Account Manager",
-      "company": "EquipmentShare",
-      "place": "Hartford, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$40.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://www.equipmentshare.com/careers/openings/?gh_jid=8164538",
-      "firstJobbyUrl": "https://firstjobby.com/companies/equipmentsharecom/territory-account-manager-equipmentshare-64de27?utm_source=reddit",
-      "postedAt": "2026-11-27T15:36:47.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
