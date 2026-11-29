@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:14:19.549Z",
+  "generatedAt": "2026-11-29T02:25:14.006Z",
   "jobs": [
     {
       "id": "c6c4cd22-af62-43d6-b6c6-5c5b2a01da64",
@@ -990,6 +990,25 @@
       "notable": 5
     },
     {
+      "id": "fa4f2fba-a1ed-4b1f-ba40-6ae5a9d6fb78",
+      "title": "Full Time - Sales Associate - Paint - Opening",
+      "company": "Lowe's",
+      "place": "Sinking Spring, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Sinking-Spring-PA-S-Reading-1717/Full-Time---Sales-Associate---Paint---Opening_JR-02721552",
+      "firstJobbyUrl": "https://firstjobby.com/companies/lowesorwd5orlwsexternalcs/full-time-sales-associate-paint-opening-lowes-8a4243?utm_source=reddit",
+      "postedAt": "2026-11-28T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "f937044a-0575-4dfd-b73d-85b897a1a2b4",
       "title": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
       "company": "Mindrift",
@@ -1121,6 +1140,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/medical-lab-report-holder-freelance-ai-data-contributor-mindrift-4d8f67?utm_source=reddit",
       "postedAt": "2026-11-28T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "dc1d2f4b-f464-4b0f-aced-8d4312a5b8f4",
+      "title": "Full Time - Sales Associate - Building Materials - Day",
+      "company": "Lowe's",
+      "place": "Vacaville, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Vacaville-CA-1143/Full-Time---Sales-Associate---Building-Materials---Day_JR-02721571",
+      "firstJobbyUrl": "https://firstjobby.com/companies/lowesorwd5orlwsexternalcs/full-time-sales-associate-building-materials-day-lowes-3fdec9?utm_source=reddit",
+      "postedAt": "2026-11-28T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "db75ea72-7cf3-42cf-a04f-a258b53ff875",
@@ -9461,44 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8406761",
       "firstJobbyUrl": "https://firstjobby.com/companies/twilio/personalized-support-engineer-2-twilio-3cf8a6?utm_source=reddit",
       "postedAt": "2026-11-27T08:26:30.000Z",
-      "notable": 3
-    },
-    {
-      "id": "628084cb-7fc6-444d-8f31-9f7db5a79298",
-      "title": "Estimator - Infrastructure",
-      "company": "Turner & Townsend",
-      "place": "Glasgow, United Kingdom",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/TurnerTownsend/744000163979685",
-      "firstJobbyUrl": "https://firstjobby.com/companies/turnertownsend/estimator-infrastructure-turner-and-townsend-573c56?utm_source=reddit",
-      "postedAt": "2026-11-27T08:26:29.574Z",
-      "notable": 3
-    },
-    {
-      "id": "702e18c4-f0ec-4f17-b9b7-0a01c31e52fc",
-      "title": "Technical SEO | AEO & GEO Engine Optimization",
-      "company": "Reolink",
-      "place": "Singapore",
-      "category": "Marketing",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/reolink/jobs/4525126009",
-      "firstJobbyUrl": "https://firstjobby.com/companies/reolink/technical-seo-or-aeo-and-geo-engine-optimization-reolink-aead28?utm_source=reddit",
-      "postedAt": "2026-11-27T08:26:21.000Z",
       "notable": 3
     }
   ],
