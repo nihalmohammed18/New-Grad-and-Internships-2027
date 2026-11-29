@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:35:22.036Z",
+  "generatedAt": "2026-11-29T06:41:53.845Z",
   "jobs": [
     {
       "id": "8e72e4e0-384b-4f9a-9a9e-bfe7fecbbea1",
@@ -150,6 +150,25 @@
       "season": null,
       "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Operations-Specialist--Asset-Services--Corporate-Action--6-month-contract-_JR00012927",
       "firstJobbyUrl": "https://firstjobby.com/companies/ocbcorwd102orexternal/operations-specialist-asset-services-corporate-action-6-month-contract-ocbc-c78789?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "7d0e5806-342d-4cb6-8d16-a31fffe70190",
+      "title": "Intelligence Analyst-Senior_ Division of Information Systems_ Full time",
+      "company": "University of Mississippi Medical Center",
+      "place": "Jackson, United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://ummc.wd5.myworkdayjobs.com/UMCCareers/job/Jackson-MS/Intelligence-Analyst-Senior--Division-of-Information-Systems--Full-time_R00055171-2",
+      "firstJobbyUrl": "https://firstjobby.com/companies/ummcorwd5orumccareers/intelligence-analyst-senior-division-of-information-systems-full-time-university-d00fd7?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 2
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000163983559",
       "firstJobbyUrl": "https://firstjobby.com/companies/grab-smartrecruiters/software-engineer-mobile-android-grab-133911?utm_source=reddit",
       "postedAt": "2026-11-27T08:35:50.782Z",
-      "notable": 3
-    },
-    {
-      "id": "fae9a8a9-dd69-4d08-a90d-43bd037f6e95",
-      "title": "Associate, Digital Sales",
-      "company": "Delivery Hero",
-      "place": "Budapest, Hungary",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000163983339",
-      "firstJobbyUrl": "https://firstjobby.com/companies/deliveryhero/associate-digital-sales-delivery-hero-9438a2?utm_source=reddit",
-      "postedAt": "2026-11-27T08:35:02.422Z",
       "notable": 3
     }
   ],
