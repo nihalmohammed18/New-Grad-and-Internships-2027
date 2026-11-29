@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-11-29T15:56:26.402Z",
+  "generatedAt": "2026-11-29T18:19:34.285Z",
   "jobs": [
+    {
+      "id": "9913024e-8c9d-4105-8f62-3cc88ffb2e6b",
+      "title": "IT Coordinator",
+      "company": "AccorHotel",
+      "place": "Riyadh, Saudi Arabia",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/AccorHotel/744000164184169-it-coordinator",
+      "firstJobbyUrl": "https://firstjobby.com/companies/accorhotel/it-coordinator-accorhotel-62d12a?utm_source=reddit",
+      "postedAt": "2026-11-29T17:48:01.707Z",
+      "notable": 3
+    },
     {
       "id": "4b901a33-f0d9-4937-89c7-0fc8632c78bb",
       "title": "Project Coordinator",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/assystem/744000164044262",
       "firstJobbyUrl": "https://firstjobby.com/companies/assystem/junior-sales-engineer-assystem-9e0086?utm_source=reddit",
       "postedAt": "2026-11-27T14:32:58.190Z",
-      "notable": 3
-    },
-    {
-      "id": "120e9d71-bbbc-40a1-a190-c973c37f6ebf",
-      "title": "Event Coordinator - Frankfurt",
-      "company": "FeverUp",
-      "place": "Frankfurt, Germany",
-      "category": "Operations",
-      "jobType": "part-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://job-boards.eu.greenhouse.io/feverup/jobs/5053683101",
-      "firstJobbyUrl": "https://firstjobby.com/companies/feverup/event-coordinator-frankfurt-feverup-dcdabd?utm_source=reddit",
-      "postedAt": "2026-11-27T14:30:45.000Z",
       "notable": 3
     }
   ],
