@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:07:22.170Z",
+  "generatedAt": "2026-11-29T08:16:55.101Z",
   "jobs": [
     {
       "id": "a8ec735d-54f4-48d6-999d-cc337882f19a",
@@ -116,6 +116,25 @@
       "notable": 1
     },
     {
+      "id": "e15880cf-7e5b-4be0-9c11-76fa46e28eac",
+      "title": "Mobile Maintenance Technician",
+      "company": "Cushman & Wakefield",
+      "place": "Raleigh, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://cw.wd1.myworkdayjobs.com/External/job/Client-Site---USA---NC---Raleigh---1-Glenwood-Ave/Mobile-Maintenance-Technician_R345396",
+      "firstJobbyUrl": "https://firstjobby.com/companies/cworwd1orexternal/mobile-maintenance-technician-cushman-and-wakefield-be6439?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "c6c4cd22-af62-43d6-b6c6-5c5b2a01da64",
       "title": "Inside Sales Representative",
       "company": "Kensho",
@@ -226,6 +245,25 @@
       "season": null,
       "applyUrl": "https://jj.wd5.myworkdayjobs.com/JJ/job/Mumbai-India/Experience-Analyst-Digital-Quality_R-113165",
       "firstJobbyUrl": "https://firstjobby.com/companies/jjorwd5orjj/experience-analyst-digital-quality-johnson-and-johnson-4e2c7d?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "362d5448-74b0-494c-97f8-1c39f814d1b3",
+      "title": "Mobile Maintenance Technician",
+      "company": "Cushman & Wakefield",
+      "place": "Durham, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://cw.wd1.myworkdayjobs.com/External/job/Client-Site---USA---NC---Durham---4001-Nc-54/Mobile-Maintenance-Technician_R345397",
+      "firstJobbyUrl": "https://firstjobby.com/companies/cworwd1orexternal/mobile-maintenance-technician-cushman-and-wakefield-55e1ce?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 2
     },
@@ -9461,44 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/BESIX/744000163984362",
       "firstJobbyUrl": "https://firstjobby.com/companies/besix/project-coordinator-waterandheat-besix-6b71db?utm_source=reddit",
       "postedAt": "2026-11-27T08:42:54.880Z",
-      "notable": 3
-    },
-    {
-      "id": "5703fef8-3860-4766-9714-b60a56dd9ae9",
-      "title": "Project Engineer, Waste to Energy and Bioenergy",
-      "company": "Ramboll",
-      "place": "Melbourne, Australia",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Ramboll3/744000163985829",
-      "firstJobbyUrl": "https://firstjobby.com/companies/ramboll3/project-engineer-waste-to-energy-and-bioenergy-ramboll-b70dd9?utm_source=reddit",
-      "postedAt": "2026-11-27T08:42:47.160Z",
-      "notable": 3
-    },
-    {
-      "id": "b648572d-3fe2-4ad9-98fb-cca0a03bb99b",
-      "title": "Software Engineer, Mobile (Android)",
-      "company": "Grab",
-      "place": "Petaling Jaya, Malaysia",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000163983559",
-      "firstJobbyUrl": "https://firstjobby.com/companies/grab-smartrecruiters/software-engineer-mobile-android-grab-133911?utm_source=reddit",
-      "postedAt": "2026-11-27T08:35:50.782Z",
       "notable": 3
     }
   ],
