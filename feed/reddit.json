@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-11-29T13:34:27.399Z",
+  "generatedAt": "2026-11-29T13:42:09.144Z",
   "jobs": [
+    {
+      "id": "8e17c08a-844d-41ca-9b16-be8b51c92132",
+      "title": "Associate Account Executive - allegro.DRIVE",
+      "company": "Inizio Medical",
+      "place": "United Kingdom",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/iniziomedical/jobs/8427489",
+      "firstJobbyUrl": "https://firstjobby.com/companies/iniziomedical/associate-account-executive-allegrodrive-inizio-medical-a207c4?utm_source=reddit",
+      "postedAt": "2026-11-29T12:15:50.000Z",
+      "notable": 3
+    },
     {
       "id": "020dd0a2-b612-48f1-8c06-f8384ee9d525",
       "title": "Office Coordinator",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/dlhcorporation/data-analyst-r-andor-python-with-public-health-programmaticevaluation-data-exper-6efabc?utm_source=reddit",
       "postedAt": "2026-11-27T11:31:48.000Z",
       "notable": 1
-    },
-    {
-      "id": "1edb6c91-1f1f-4e10-8890-75d3ac9e42b1",
-      "title": "Stage Data Reviewer - Controllo Processi",
-      "company": "Eurofins",
-      "place": "Vimodrone, Italy",
-      "category": "Data",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "€1.0K/mo",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Eurofins/744000164016228",
-      "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/stage-data-reviewer-controllo-processi-eurofins-30b95f?utm_source=reddit",
-      "postedAt": "2026-11-27T11:31:45.372Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
