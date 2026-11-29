@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-11-29T13:06:31.914Z",
+  "generatedAt": "2026-11-29T13:28:17.828Z",
   "jobs": [
+    {
+      "id": "020dd0a2-b612-48f1-8c06-f8384ee9d525",
+      "title": "Office Coordinator",
+      "company": "Wiz, Inc.",
+      "place": "Tel Aviv, Israel",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://www.wiz.io/careers/job/4732446006/:title?gh_jid=4732446006",
+      "firstJobbyUrl": "https://firstjobby.com/companies/wizinc/office-coordinator-wiz-inc-a376c5?utm_source=reddit",
+      "postedAt": "2026-11-29T12:07:24.000Z",
+      "notable": 2
+    },
     {
       "id": "d7316b66-3afb-49f2-8dbc-41ef6b4a49d2",
       "title": "Technical Writer - Enterprise Software",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/deliveroo/field-sales-representative-mandarin-speaking-south-west-deliveroo-341eb1?utm_source=reddit",
       "postedAt": "2026-11-27T11:25:24.000Z",
       "notable": 3
-    },
-    {
-      "id": "9e67d702-0293-465f-9398-e4805027ce0a",
-      "title": "Sales Advisor | C.C Parque Santiago Tenerife | Part time 24h | Temporal",
-      "company": "H&M Group",
-      "place": "Los Cristianos, Spain",
-      "category": "Sales",
-      "jobType": "part-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/HMGroup/744000164012810",
-      "firstJobbyUrl": "https://firstjobby.com/companies/hmgroup/sales-advisor-or-cc-parque-santiago-tenerife-or-part-time-24h-or-temporal-handm--4021fc?utm_source=reddit",
-      "postedAt": "2026-11-27T11:25:19.132Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
