@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:52:10.386Z",
+  "generatedAt": "2026-11-29T19:16:02.383Z",
   "jobs": [
     {
       "id": "9913024e-8c9d-4105-8f62-3cc88ffb2e6b",
@@ -570,6 +570,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/iphone-video-data-collection-paid-task-dollar70-mindrift-25c1cc?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "f7b45a9a-d04a-4b2d-9a23-03a6df6bbf76",
+      "title": "Index Design Intern",
+      "company": "Kensho",
+      "place": "Mumbai, India",
+      "category": "Design",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": "Summer 2027",
+      "applyUrl": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mumbai-Maharastra/Index-Design-Intern_332682-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/spgiorwd5orspgicareers/index-design-intern-kensho-fc1ced?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "f32d81f4-3e46-4d46-95e3-58abbe674b31",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.ashbyhq.com/SiteMinder/d0dea8fe-93f3-41e5-8a39-6116c10e2a1d",
       "firstJobbyUrl": "https://firstjobby.com/companies/siteminder-ashby/technical-support-specialist-german-siteminder-5eb2b2?utm_source=reddit",
       "postedAt": "2026-11-27T14:53:23.509Z",
-      "notable": 3
-    },
-    {
-      "id": "f3c27ac5-cddc-4a83-9252-9e78541e080d",
-      "title": "Event Coordinator - Graz",
-      "company": "FeverUp",
-      "place": "Berlin, Germany",
-      "category": "Operations",
-      "jobType": "part-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://job-boards.eu.greenhouse.io/feverup/jobs/5053746101",
-      "firstJobbyUrl": "https://firstjobby.com/companies/feverup/event-coordinator-graz-feverup-aa4b75?utm_source=reddit",
-      "postedAt": "2026-11-27T14:51:18.000Z",
       "notable": 3
     }
   ],
