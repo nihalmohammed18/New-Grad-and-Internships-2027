@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:25:32.567Z",
+  "generatedAt": "2026-11-29T14:41:50.318Z",
   "jobs": [
     {
       "id": "8e17c08a-844d-41ca-9b16-be8b51c92132",
@@ -1083,6 +1083,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/record-videos-at-home-for-ai-dollar70-one-time-task-mindrift-81fbfc?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "6935858c-a509-42f9-95d6-dc02d432d90e",
+      "title": "Sales Representative, Diabetes",
+      "company": "Medtronic",
+      "place": "Jeddah, Saudi Arabia",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Jeddah-Makkah-Saudi-Arabia/Sales-Representative_R70634",
+      "firstJobbyUrl": "https://firstjobby.com/companies/medtronicorwd1ormedtroniccareers/sales-representative-diabetes-medtronic-d931f9?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "57d1aaa4-b0d4-42df-91ba-428cb6543ee8",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/vonage/software-engineer-vonage-870b49?utm_source=reddit",
       "postedAt": "2026-11-27T11:46:12.000Z",
       "notable": 3
-    },
-    {
-      "id": "bdcc3998-7f30-4aba-b400-dbf8ff4235eb",
-      "title": "Freelance English into Mongolian - Technical Marketing",
-      "company": "TransPerfect",
-      "place": "Remote",
-      "category": "Marketing",
-      "jobType": "freelance",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://transperfect.com/o/freelance-english-into-mongolian-technical-marketing",
-      "firstJobbyUrl": "https://firstjobby.com/companies/transperfect/freelance-english-into-mongolian-technical-marketing-transperfect-3a59d4?utm_source=reddit",
-      "postedAt": "2026-11-27T11:37:43.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
