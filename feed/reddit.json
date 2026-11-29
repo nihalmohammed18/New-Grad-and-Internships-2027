@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T10:40:33.819Z",
+  "generatedAt": "2026-11-29T11:07:54.734Z",
   "jobs": [
     {
       "id": "e2f3ddff-d206-4130-9b48-af38a49413d2",
@@ -323,6 +323,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/record-videos-at-home-for-ai-dollar70-one-time-task-mindrift-2fdb25?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "ce6fd0fd-c282-456c-8f7b-b79f3c6bbc8a",
+      "title": "Motion Designer - Remote - RTG (Immediate Hire)",
+      "company": "robusta",
+      "place": "Remote",
+      "category": "Design",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/9A30574E04",
+      "firstJobbyUrl": "https://firstjobby.com/companies/robusta/motion-designer-remote-rtg-immediate-hire-robusta-cd1617?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 0
     },
     {
       "id": "cdadcdf0-e102-492f-8541-e95d349fb4a1",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/Netcompany1/744000164013745",
       "firstJobbyUrl": "https://firstjobby.com/companies/netcompany1/junior-software-engineerconsultant-netcompany-181056?utm_source=reddit",
       "postedAt": "2026-11-27T11:24:51.535Z",
-      "notable": 3
-    },
-    {
-      "id": "68d2bb92-37bf-4803-85ea-5c40ca071f28",
-      "title": "Software Engineer (Product) - London",
-      "company": "Teton.ai",
-      "place": "London, United Kingdom",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/teton/d4a01efe-7629-4f65-b299-231f26b8d123",
-      "firstJobbyUrl": "https://firstjobby.com/companies/teton/software-engineer-product-london-tetonai-5241aa?utm_source=reddit",
-      "postedAt": "2026-11-27T11:21:54.279Z",
       "notable": 3
     }
   ],
