@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T01:19:14.787Z",
+  "generatedAt": "2026-11-29T02:14:19.549Z",
   "jobs": [
     {
       "id": "c6c4cd22-af62-43d6-b6c6-5c5b2a01da64",
@@ -17,6 +17,25 @@
       "season": null,
       "applyUrl": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/London-UK/Inside-Sales-Representative_332818-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/spgiorwd5orspgicareers/inside-sales-representative-kensho-d82100?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "8b90df62-e543-4070-9ef1-6f363428ce09",
+      "title": "Operations Specialist, Asset Services, Corporate Action (6 month contract)",
+      "company": "Ocbc",
+      "place": "Singapore",
+      "category": "Operations",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://ocbc.wd102.myworkdayjobs.com/External/job/OCBC-Singapore/Operations-Specialist--Asset-Services--Corporate-Action--6-month-contract-_JR00012927",
+      "firstJobbyUrl": "https://firstjobby.com/companies/ocbcorwd102orexternal/operations-specialist-asset-services-corporate-action-6-month-contract-ocbc-c78789?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 2
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/reolink/jobs/4525126009",
       "firstJobbyUrl": "https://firstjobby.com/companies/reolink/technical-seo-or-aeo-and-geo-engine-optimization-reolink-aead28?utm_source=reddit",
       "postedAt": "2026-11-27T08:26:21.000Z",
-      "notable": 3
-    },
-    {
-      "id": "59769e6a-b9c9-4ed3-a1f4-976f15fdde4a",
-      "title": "Estimators – Infrastructure – North East & Yorkshire",
-      "company": "Turner & Townsend",
-      "place": "Newcastle upon Tyne, United Kingdom",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/TurnerTownsend/744000163980684",
-      "firstJobbyUrl": "https://firstjobby.com/companies/turnertownsend/estimators-infrastructure-north-east-and-yorkshire-turner-and-townsend-ab315b?utm_source=reddit",
-      "postedAt": "2026-11-27T08:24:28.472Z",
       "notable": 3
     }
   ],
