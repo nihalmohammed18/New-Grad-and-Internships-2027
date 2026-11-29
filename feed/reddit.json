@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:55:36.118Z",
+  "generatedAt": "2026-11-29T08:07:22.170Z",
   "jobs": [
     {
       "id": "a8ec735d-54f4-48d6-999d-cc337882f19a",
@@ -207,6 +207,25 @@
       "season": null,
       "applyUrl": "https://ummc.wd5.myworkdayjobs.com/UMCCareers/job/Jackson-MS/Intelligence-Analyst-Senior--Division-of-Information-Systems--Full-time_R00055171-2",
       "firstJobbyUrl": "https://firstjobby.com/companies/ummcorwd5orumccareers/intelligence-analyst-senior-division-of-information-systems-full-time-university-d00fd7?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "6fd3509d-0298-4096-82c8-be89edeff97c",
+      "title": "Experience Analyst Digital Quality",
+      "company": "Johnson & Johnson",
+      "place": "India",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jj.wd5.myworkdayjobs.com/JJ/job/Mumbai-India/Experience-Analyst-Digital-Quality_R-113165",
+      "firstJobbyUrl": "https://firstjobby.com/companies/jjorwd5orjj/experience-analyst-digital-quality-johnson-and-johnson-4e2c7d?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 2
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000163983559",
       "firstJobbyUrl": "https://firstjobby.com/companies/grab-smartrecruiters/software-engineer-mobile-android-grab-133911?utm_source=reddit",
       "postedAt": "2026-11-27T08:35:50.782Z",
-      "notable": 3
-    },
-    {
-      "id": "fae9a8a9-dd69-4d08-a90d-43bd037f6e95",
-      "title": "Associate, Digital Sales",
-      "company": "Delivery Hero",
-      "place": "Budapest, Hungary",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000163983339",
-      "firstJobbyUrl": "https://firstjobby.com/companies/deliveryhero/associate-digital-sales-delivery-hero-9438a2?utm_source=reddit",
-      "postedAt": "2026-11-27T08:35:02.422Z",
       "notable": 3
     }
   ],
