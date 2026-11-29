@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:38:45.019Z",
+  "generatedAt": "2026-11-29T20:49:19.315Z",
   "jobs": [
     {
       "id": "f6ee72ab-e40d-46e5-bd78-65cccb3181f3",
@@ -399,6 +399,44 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/keppelorwd3orkeppelcareers/keppel-internship-programme-2027-intern-dataai-engineering-june-dec-2027-keppel-53fe27?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "11f659b9-4c96-47b1-ad13-b9dda1e9681d",
+      "title": "Technical Consulting Engineer-Splunk",
+      "company": "Cisco",
+      "place": "Minato, Japan",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Minato-Japan/Technical-Consulting-Engineer-Splunk_2029519",
+      "firstJobbyUrl": "https://firstjobby.com/companies/ciscoorwd5orciscocareers/technical-consulting-engineer-splunk-cisco-2323c2?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "b2813e72-408e-4f23-a26b-4b5fbf36f796",
+      "title": "KYC Analyst",
+      "company": "Sopra Steria",
+      "place": "Belgium",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/SopraSteria1/744000164185959-kyc-analyst",
+      "firstJobbyUrl": "https://firstjobby.com/companies/soprasteria1/kyc-analyst-sopra-steria-77f267?utm_source=reddit",
+      "postedAt": "2026-11-29T19:01:46.670Z",
+      "notable": 3
     },
     {
       "id": "9913024e-8c9d-4105-8f62-3cc88ffb2e6b",
@@ -2827,7 +2865,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Jeddah-Makkah-Saudi-Arabia/Sales-Representative_R70634",
+      "applyUrl": "https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/Jeddah-Makkah-Saudi-Arabia/Sales-Representative_R70634",
       "firstJobbyUrl": "https://firstjobby.com/companies/medtronicorwd1ormedtroniccareers/sales-representative-diabetes-medtronic-d931f9?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 2
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/equipmentsharecom/territory-account-manager-equipmentshare-64de27?utm_source=reddit",
       "postedAt": "2026-11-27T15:36:47.000Z",
       "notable": 5
-    },
-    {
-      "id": "f381e60c-ec80-4109-b348-074f8e2ed761",
-      "title": "Territory Account Manager",
-      "company": "EquipmentShare",
-      "place": "Niagara Falls, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$30.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://www.equipmentshare.com/careers/openings/?gh_jid=8420885",
-      "firstJobbyUrl": "https://firstjobby.com/companies/equipmentsharecom/territory-account-manager-equipmentshare-93aacd?utm_source=reddit",
-      "postedAt": "2026-11-27T15:36:00.000Z",
-      "notable": 5
-    },
-    {
-      "id": "0a674fbd-2387-486b-a381-cf69a4e5d40a",
-      "title": "Civil Engineering Staff Professional",
-      "company": "GeoTek Operations Limited",
-      "place": "Las Vegas, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$75.0K-$85.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://www.geotekusa.com/careers/5495501008?gh_jid=5495501008",
-      "firstJobbyUrl": "https://firstjobby.com/companies/geotekoperationslimited/civil-engineering-staff-professional-geotek-operations-limited-138fd1?utm_source=reddit",
-      "postedAt": "2026-11-27T15:34:38.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
