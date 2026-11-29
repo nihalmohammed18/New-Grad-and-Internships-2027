@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:13:42.580Z",
+  "generatedAt": "2026-11-29T20:38:45.019Z",
   "jobs": [
     {
       "id": "f6ee72ab-e40d-46e5-bd78-65cccb3181f3",
@@ -2071,6 +2071,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/record-videos-at-home-for-ai-dollar70-one-time-task-mindrift-809174?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "9d12453a-f25e-4624-b43a-eac2adbdc880",
+      "title": "Junior/Associate Data Engineer (Platform and Reliability)",
+      "company": "Dexcom",
+      "place": "Bengaluru, India",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Bengaluru-India/Junior-Associate-Data-Engineer--Platform-and-Reliability-_JR122156",
+      "firstJobbyUrl": "https://firstjobby.com/companies/dexcomorwd1ordexcom/juniorassociate-data-engineer-platform-and-reliability-dexcom-a18d2c?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "9cf19d48-d756-4a4b-ab0b-0fdf7a69a8c2",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/geotekoperationslimited/civil-engineering-staff-professional-geotek-operations-limited-138fd1?utm_source=reddit",
       "postedAt": "2026-11-27T15:34:38.000Z",
       "notable": 2
-    },
-    {
-      "id": "c26a12a0-fe18-45e3-80bf-9d1b9e283119",
-      "title": "New Business Sales Executive - Belfast - £29k OTE £50k + per annum",
-      "company": "Yell Ltd",
-      "place": "Belfast, United Kingdom",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "£29.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/YellLtd/744000164057604",
-      "firstJobbyUrl": "https://firstjobby.com/companies/yellltd/new-business-sales-executive-belfast-pound29k-ote-pound50k-per-annum-yell-ltd-f62a73?utm_source=reddit",
-      "postedAt": "2026-11-27T15:33:30.985Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
