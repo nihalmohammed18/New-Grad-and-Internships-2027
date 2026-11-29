@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:48:33.274Z",
+  "generatedAt": "2026-11-29T07:01:44.664Z",
   "jobs": [
     {
       "id": "34760c42-04ad-455a-847c-3096e94e51a9",
@@ -110,7 +110,7 @@
       "pay": null,
       "minYears": 1,
       "season": null,
-      "applyUrl": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/London-UK/Inside-Sales-Representative_332818-1",
+      "applyUrl": "https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/London-UK/Inside-Sales-Representative_332818-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/spgiorwd5orspgicareers/inside-sales-representative-kensho-d82100?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 2
@@ -188,6 +188,25 @@
       "season": null,
       "applyUrl": "https://ummc.wd5.myworkdayjobs.com/UMCCareers/job/Jackson-MS/Intelligence-Analyst-Senior--Division-of-Information-Systems--Full-time_R00055171-2",
       "firstJobbyUrl": "https://firstjobby.com/companies/ummcorwd5orumccareers/intelligence-analyst-senior-division-of-information-systems-full-time-university-d00fd7?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "2e6f3796-ebab-4f6b-974d-00f4f2550f26",
+      "title": "Modeling Analyst- Assistant Economist",
+      "company": "Kensho",
+      "place": "Mexico City, Mexico",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mexico-City-MX/Modeling-Analyst--Assistant-Economist_332926-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/spgiorwd5orspgicareers/modeling-analyst-assistant-economist-kensho-f2424d?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 2
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/BESIX/744000163984362",
       "firstJobbyUrl": "https://firstjobby.com/companies/besix/project-coordinator-waterandheat-besix-6b71db?utm_source=reddit",
       "postedAt": "2026-11-27T08:42:54.880Z",
-      "notable": 3
-    },
-    {
-      "id": "5703fef8-3860-4766-9714-b60a56dd9ae9",
-      "title": "Project Engineer, Waste to Energy and Bioenergy",
-      "company": "Ramboll",
-      "place": "Melbourne, Australia",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Ramboll3/744000163985829",
-      "firstJobbyUrl": "https://firstjobby.com/companies/ramboll3/project-engineer-waste-to-energy-and-bioenergy-ramboll-b70dd9?utm_source=reddit",
-      "postedAt": "2026-11-27T08:42:47.160Z",
       "notable": 3
     }
   ],
