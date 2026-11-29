@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:32:29.393Z",
+  "generatedAt": "2026-11-29T18:52:10.386Z",
   "jobs": [
     {
       "id": "9913024e-8c9d-4105-8f62-3cc88ffb2e6b",
@@ -190,6 +190,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/m-kopa-ashby/sales-executive-ganmo-amoyo-m-kopa-633025?utm_source=reddit",
       "postedAt": "2026-11-29T15:29:28.251Z",
       "notable": 3
+    },
+    {
+      "id": "e9203499-4d40-424a-b94e-cb105b317274",
+      "title": "Sales Support Coordinator",
+      "company": "Bradken",
+      "place": "Australia",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.eu.greenhouse.io/bradken/jobs/5052587101",
+      "firstJobbyUrl": "https://firstjobby.com/companies/bradken/sales-support-coordinator-bradken-c1ac20?utm_source=reddit",
+      "postedAt": "2026-11-29T14:53:01.000Z",
+      "notable": 2
     },
     {
       "id": "4b901a33-f0d9-4937-89c7-0fc8632c78bb",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/feverup/event-coordinator-graz-feverup-aa4b75?utm_source=reddit",
       "postedAt": "2026-11-27T14:51:18.000Z",
       "notable": 3
-    },
-    {
-      "id": "4010e0bf-c969-4435-bd1a-b6e95ce71e5d",
-      "title": "Service Monteur / Service Engineer (Utrecht Area)",
-      "company": "Aquablu B.V",
-      "place": "Remote",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "€38.0K-€44.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://aquablu.recruitee.com/o/service-monteur-service-engineer-utrecht-area",
-      "firstJobbyUrl": "https://firstjobby.com/companies/aquablu/service-monteur-service-engineer-utrecht-area-aquablu-bv-512634?utm_source=reddit",
-      "postedAt": "2026-11-27T14:49:41.000Z",
-      "notable": 4
     }
   ],
   "fakeEntryLevel": {
