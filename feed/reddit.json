@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:28:17.828Z",
+  "generatedAt": "2026-11-29T13:34:27.399Z",
   "jobs": [
     {
       "id": "020dd0a2-b612-48f1-8c06-f8384ee9d525",
@@ -37,6 +37,25 @@
       "applyUrl": "https://ontarget.recruitee.com/o/technical-writer-enterprise-software",
       "firstJobbyUrl": "https://firstjobby.com/companies/ontarget/technical-writer-enterprise-software-ontarget-communications-6c43fb?utm_source=reddit",
       "postedAt": "2026-11-29T11:02:00.000Z",
+      "notable": 1
+    },
+    {
+      "id": "dcd73b9d-b581-44f6-afcf-e0b781a2ba17",
+      "title": "Business Development Representative (BDR)",
+      "company": "Mend.io",
+      "place": "Israel",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/mend-io/0f8cf12e-f48b-4b8d-9b5b-3f16d9564256",
+      "firstJobbyUrl": "https://firstjobby.com/companies/mend-io/business-development-representative-bdr-mendio-023377?utm_source=reddit",
+      "postedAt": "2026-11-29T10:51:17.875Z",
       "notable": 1
     },
     {
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/stage-data-reviewer-controllo-processi-eurofins-30b95f?utm_source=reddit",
       "postedAt": "2026-11-27T11:31:45.372Z",
       "notable": 5
-    },
-    {
-      "id": "f5ca1562-b79a-457f-91bd-04f01fb853c3",
-      "title": "Field Sales Representative (Mandarin Speaking) - South West",
-      "company": "Deliveroo ",
-      "place": "Bristol, United Kingdom",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/deliveroo/jobs/8420446",
-      "firstJobbyUrl": "https://firstjobby.com/companies/deliveroo/field-sales-representative-mandarin-speaking-south-west-deliveroo-341eb1?utm_source=reddit",
-      "postedAt": "2026-11-27T11:25:24.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
