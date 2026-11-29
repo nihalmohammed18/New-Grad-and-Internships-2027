@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-11-29T03:25:18.647Z",
+  "generatedAt": "2026-11-29T05:56:27.163Z",
   "jobs": [
+    {
+      "id": "8efd1b96-d2d2-439a-a497-991d382ef3ea",
+      "title": "Electrical Engineer",
+      "company": "Aurelius Systems",
+      "place": "San Francisco, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "us_person",
+      "pay": "$130.0K-$170.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/aureliussystems/8c8f823b-e603-4b01-8a95-30166bb21560",
+      "firstJobbyUrl": "https://firstjobby.com/companies/aureliussystems/electrical-engineer-aurelius-systems-b6ceac?utm_source=reddit",
+      "postedAt": "2026-11-29T01:30:31.215Z",
+      "notable": 3
+    },
     {
       "id": "c6c4cd22-af62-43d6-b6c6-5c5b2a01da64",
       "title": "Inside Sales Representative",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.ashbyhq.com/blp-digital/e07eacdb-8dfd-4c54-bee1-85180cf53a33",
       "firstJobbyUrl": "https://firstjobby.com/companies/blp-digital/junior-project-manager-erp-automation-blp-digital-ag-53f68b?utm_source=reddit",
       "postedAt": "2026-11-27T08:27:30.115Z",
-      "notable": 3
-    },
-    {
-      "id": "d5ba0aeb-7700-42ca-97ac-fa9b87ee5563",
-      "title": "Dołącz do naszej bazy talentów: Sales Development Representative - POLISH",
-      "company": "Ayming",
-      "place": "Lisboa, Portugal",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Ayming/744000163982079",
-      "firstJobbyUrl": "https://firstjobby.com/companies/ayming/dolacz-do-naszej-bazy-talentow-sales-development-representative-polish-ayming-9bb281?utm_source=reddit",
-      "postedAt": "2026-11-27T08:27:12.631Z",
       "notable": 3
     }
   ],
