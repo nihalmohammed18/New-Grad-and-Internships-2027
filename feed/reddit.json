@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T06:21:15.269Z",
+  "generatedAt": "2026-11-29T06:35:22.036Z",
   "jobs": [
     {
       "id": "8e72e4e0-384b-4f9a-9a9e-bfe7fecbbea1",
@@ -93,6 +93,25 @@
       "season": null,
       "applyUrl": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/London-UK/Inside-Sales-Representative_332818-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/spgiorwd5orspgicareers/inside-sales-representative-kensho-d82100?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "babc3d52-a9a9-4d29-9ec4-7143ca77e7ac",
+      "title": "Social Worker, Tennessee Memory Care Assessment Network-100% Onsite",
+      "company": "Vanderbilt Health",
+      "place": "Nashville, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://vumc.wd1.myworkdayjobs.com/vumccareers/job/Nashville-TN/Social-Worker--Tennessee-Memory-Care-Assessment-Network-100--Onsite_R-72656-2",
+      "firstJobbyUrl": "https://firstjobby.com/companies/vumcorwd1orvumccareers/social-worker-tennessee-memory-care-assessment-network-100percent-onsite-vanderb-829fd3?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 2
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000163983339",
       "firstJobbyUrl": "https://firstjobby.com/companies/deliveryhero/associate-digital-sales-delivery-hero-9438a2?utm_source=reddit",
       "postedAt": "2026-11-27T08:35:02.422Z",
-      "notable": 3
-    },
-    {
-      "id": "c511950d-496f-4509-aa56-b117ab3a869f",
-      "title": "Analytics Engineer Östersund",
-      "company": "Sopra Steria",
-      "place": "Östersund, Sweden",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/SopraSteria1/744000163979714",
-      "firstJobbyUrl": "https://firstjobby.com/companies/soprasteria1/analytics-engineer-ostersund-sopra-steria-c03ee8?utm_source=reddit",
-      "postedAt": "2026-11-27T08:31:18.716Z",
       "notable": 3
     }
   ],
