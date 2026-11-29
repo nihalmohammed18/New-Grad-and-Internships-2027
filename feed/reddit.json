@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:23:45.225Z",
+  "generatedAt": "2026-11-29T19:56:56.408Z",
   "jobs": [
     {
       "id": "f6ee72ab-e40d-46e5-bd78-65cccb3181f3",
@@ -513,6 +513,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/clera/software-engineer-voice-ai-backend-clera-709f39?utm_source=reddit",
       "postedAt": "2026-11-29T17:04:29.731Z",
       "notable": 6
+    },
+    {
+      "id": "14c82a11-6e57-4108-8f53-08437fd79aa8",
+      "title": "React.js frontend developer",
+      "company": "Capco",
+      "place": "Bengaluru, India",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/capco/jobs/8028031",
+      "firstJobbyUrl": "https://firstjobby.com/companies/capco/reactjs-frontend-developer-capco-5ed38d?utm_source=reddit",
+      "postedAt": "2026-11-29T16:43:18.000Z",
+      "notable": 3
     },
     {
       "id": "48a09f47-6bad-47e2-943c-aa7d145bc557",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/YellLtd/744000164062085",
       "firstJobbyUrl": "https://firstjobby.com/companies/yellltd/new-business-sales-executive-belfast-pound29k-ote-pound50k-per-annum-yell-ltd-f08b1e?utm_source=reddit",
       "postedAt": "2026-11-27T15:32:14.815Z",
-      "notable": 3
-    },
-    {
-      "id": "974b675b-238c-4011-86fc-929bc7516e63",
-      "title": "Telesales Account Manager  - Belfast",
-      "company": "Yell Ltd",
-      "place": "Belfast, United Kingdom",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "£29.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/YellLtd/744000164062669",
-      "firstJobbyUrl": "https://firstjobby.com/companies/yellltd/telesales-account-manager-belfast-yell-ltd-35c49e?utm_source=reddit",
-      "postedAt": "2026-11-27T15:31:51.395Z",
       "notable": 3
     }
   ],
