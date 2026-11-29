@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:41:50.318Z",
+  "generatedAt": "2026-11-29T14:47:14.402Z",
   "jobs": [
     {
       "id": "8e17c08a-844d-41ca-9b16-be8b51c92132",
@@ -1482,6 +1482,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/record-videos-at-home-for-ai-dollar70-one-time-task-mindrift-8c6511?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "11a777d7-18da-41fa-9d3c-34c5b7e0d245",
+      "title": "Social Media Specialist",
+      "company": "Bayut | dubizzle",
+      "place": "Muscat, Oman",
+      "category": "Marketing",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/17E67AD5B4",
+      "firstJobbyUrl": "https://firstjobby.com/companies/bayutdubizzle/social-media-specialist-bayut-or-dubizzle-b52ae5?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "0f94d8b0-cae9-43b1-966c-f893ce34aed9",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/thesocialhub/marketing-and-activations-intern-the-social-hub-1dbb11?utm_source=reddit",
       "postedAt": "2026-11-27T11:49:11.000Z",
       "notable": 5
-    },
-    {
-      "id": "bd3ec693-5110-483f-a6b2-f4388e5d62c2",
-      "title": "Software Engineer",
-      "company": "Vonage",
-      "place": "Remote from Spain",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/vonage/jobs/8870136002",
-      "firstJobbyUrl": "https://firstjobby.com/companies/vonage/software-engineer-vonage-870b49?utm_source=reddit",
-      "postedAt": "2026-11-27T11:46:12.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
