@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:17:00.030Z",
+  "generatedAt": "2026-11-29T21:39:16.677Z",
   "jobs": [
     {
       "id": "f6ee72ab-e40d-46e5-bd78-65cccb3181f3",
@@ -19,6 +19,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/keppelorwd3orkeppelcareers/keppel-internship-programme-2027-intern-it-project-management-office-june-dec-20-b51848?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "f4422a9b-8324-45e1-910c-ae1ddaf503c4",
+      "title": "Supply Chain and Project Coordinator",
+      "company": "ABB",
+      "place": "Auckland, New Zealand",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Auckland-Auckland-New-Zealand/Supply-Chain-and-Project-Coordinator_JR00053806",
+      "firstJobbyUrl": "https://firstjobby.com/companies/abborwd3orexternalcareerpage/supply-chain-and-project-coordinator-abb-525a12?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "efb0af85-b849-4df4-a9e0-98de8813b3e2",
@@ -680,7 +699,7 @@
       "pay": null,
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/PolygonTechnology/744000164177459-project-coordinator",
+      "applyUrl": "https://jobs.smartrecruiters.com/PolygonTechnology/744000164177459",
       "firstJobbyUrl": "https://firstjobby.com/companies/polygontechnology/project-coordinator-polygon-technology-bd657b?utm_source=reddit",
       "postedAt": "2026-11-29T13:37:24.328Z",
       "notable": 0
@@ -699,7 +718,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/PolygonTechnology/744000164177189-intern-project-coordinator",
+      "applyUrl": "https://jobs.smartrecruiters.com/PolygonTechnology/744000164177189",
       "firstJobbyUrl": "https://firstjobby.com/companies/polygontechnology/intern-project-coordinator-polygon-technology-cab910?utm_source=reddit",
       "postedAt": "2026-11-29T13:26:04.243Z",
       "notable": 0
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/equipmentsharecom/territory-account-manager-pump-power-and-hvac-equipmentshare-76d8e2?utm_source=reddit",
       "postedAt": "2026-11-27T15:39:00.000Z",
       "notable": 5
-    },
-    {
-      "id": "d2f65a2c-0268-4842-92fd-6b149a2cffc4",
-      "title": "(Junior) Performance Marketing Manager - PPC (m/w/d)",
-      "company": "Scalable GmbH",
-      "place": "Berlin, Germany",
-      "category": "Marketing",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/ScalableGmbH/744000164063968",
-      "firstJobbyUrl": "https://firstjobby.com/companies/scalablegmbh/junior-performance-marketing-manager-ppc-mwd-scalable-gmbh-ecbb52?utm_source=reddit",
-      "postedAt": "2026-11-27T15:38:42.904Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
