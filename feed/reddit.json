@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:53:11.405Z",
+  "generatedAt": "2026-11-29T15:56:26.402Z",
   "jobs": [
     {
       "id": "4b901a33-f0d9-4937-89c7-0fc8632c78bb",
@@ -114,6 +114,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/mend-io/business-development-representative-bdr-mendio-023377?utm_source=reddit",
       "postedAt": "2026-11-29T10:51:17.875Z",
       "notable": 1
+    },
+    {
+      "id": "27c45b68-95f9-4092-97b2-4897cac3868a",
+      "title": "Software Engineer in Physics Simulation (IT-CE-PSE-2026-167-GRAP)",
+      "company": "CERN",
+      "place": "Geneva, Switzerland",
+      "category": "Engineering",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "CHF 6.4K-CHF 7.0K/mo",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/CERN/744000164173869-software-engineer-in-physics-simulation-it-ce-pse-2026-167-grap-",
+      "firstJobbyUrl": "https://firstjobby.com/companies/cern/software-engineer-in-physics-simulation-it-ce-pse-2026-167-grap-cern-1fc786?utm_source=reddit",
+      "postedAt": "2026-11-29T09:54:41.590Z",
+      "notable": 5
     },
     {
       "id": "e2f3ddff-d206-4130-9b48-af38a49413d2",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://job-boards.eu.greenhouse.io/feverup/jobs/5053683101",
       "firstJobbyUrl": "https://firstjobby.com/companies/feverup/event-coordinator-frankfurt-feverup-dcdabd?utm_source=reddit",
       "postedAt": "2026-11-27T14:30:45.000Z",
-      "notable": 3
-    },
-    {
-      "id": "57c2e4eb-7dc8-4cd3-9802-8b3eaf06d508",
-      "title": "Pessoa Estagiária de BI",
-      "company": "WPP Media",
-      "place": "São Paulo, Brazil",
-      "category": "Data",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/wppmedia/jobs/5495437008",
-      "firstJobbyUrl": "https://firstjobby.com/companies/wppmedia/pessoa-estagiaria-de-bi-wpp-media-2f064a?utm_source=reddit",
-      "postedAt": "2026-11-27T14:26:37.000Z",
       "notable": 3
     }
   ],
