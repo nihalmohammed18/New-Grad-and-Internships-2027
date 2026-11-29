@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-11-29T07:12:29.479Z",
+  "generatedAt": "2026-11-29T07:55:36.118Z",
   "jobs": [
+    {
+      "id": "a8ec735d-54f4-48d6-999d-cc337882f19a",
+      "title": "SAP Security Specialist",
+      "company": "North Point Technology",
+      "place": "Pune, India",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/northpointtechnology/jobs/8964627002",
+      "firstJobbyUrl": "https://firstjobby.com/companies/northpointtechnology/sap-security-specialist-north-point-technology-44cdfe?utm_source=reddit",
+      "postedAt": "2026-11-29T05:19:52.000Z",
+      "notable": 3
+    },
     {
       "id": "34760c42-04ad-455a-847c-3096e94e51a9",
       "title": "Energy Billing Analyst",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000163983339",
       "firstJobbyUrl": "https://firstjobby.com/companies/deliveryhero/associate-digital-sales-delivery-hero-9438a2?utm_source=reddit",
       "postedAt": "2026-11-27T08:35:02.422Z",
-      "notable": 3
-    },
-    {
-      "id": "c511950d-496f-4509-aa56-b117ab3a869f",
-      "title": "Analytics Engineer Östersund",
-      "company": "Sopra Steria",
-      "place": "Östersund, Sweden",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/SopraSteria1/744000163979714",
-      "firstJobbyUrl": "https://firstjobby.com/companies/soprasteria1/analytics-engineer-ostersund-sopra-steria-c03ee8?utm_source=reddit",
-      "postedAt": "2026-11-27T08:31:18.716Z",
       "notable": 3
     }
   ],
