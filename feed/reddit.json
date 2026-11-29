@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:58:33.762Z",
+  "generatedAt": "2026-11-29T21:17:00.030Z",
   "jobs": [
     {
       "id": "f6ee72ab-e40d-46e5-bd78-65cccb3181f3",
@@ -3857,6 +3857,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/record-videos-at-home-for-ai-dollar70-one-time-task-mindrift-8c6511?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "16f591df-9b7f-46d6-9944-2a9d1f44052b",
+      "title": "application Engineer",
+      "company": "3M",
+      "place": "Mumbai, India",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://3m.wd1.myworkdayjobs.com/Search/job/IN-Maharashtra-Mumbai/application-Engineer_R01174793",
+      "firstJobbyUrl": "https://firstjobby.com/companies/3morwd1orsearch/application-engineer-3m-25ff34?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "15e35d07-d5af-4433-9637-cd7f895c2877",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/scalablegmbh/junior-performance-marketing-manager-ppc-mwd-scalable-gmbh-ecbb52?utm_source=reddit",
       "postedAt": "2026-11-27T15:38:42.904Z",
       "notable": 3
-    },
-    {
-      "id": "55d7aa87-3907-41d2-94e7-1105a79abb02",
-      "title": "Founders Associate (Growth)",
-      "company": "Dex",
-      "place": "London, United Kingdom",
-      "category": "Marketing",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/dex/7713fde0-0313-4000-bf21-a187e1c1a0f6",
-      "firstJobbyUrl": "https://firstjobby.com/companies/dex/founders-associate-growth-dex-3bf763?utm_source=reddit",
-      "postedAt": "2026-11-27T15:38:36.868Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
