@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:43:07.493Z",
+  "generatedAt": "2026-11-29T15:53:11.405Z",
   "jobs": [
     {
       "id": "4b901a33-f0d9-4937-89c7-0fc8632c78bb",
@@ -1387,6 +1387,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/record-videos-at-home-for-ai-dollar70-one-time-task-mindrift-809174?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "9cf19d48-d756-4a4b-ab0b-0fdf7a69a8c2",
+      "title": "Account Executive",
+      "company": "RayzeBio",
+      "place": "Tianjin, China",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Tianjin---CN/Account-Executive_R1608488",
+      "firstJobbyUrl": "https://firstjobby.com/companies/bristolmyerssquibborwd5orbms/account-executive-rayzebio-718c8b?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "9cc0a784-ffd6-426f-8a49-d8b17a3df306",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/wppmedia/jobs/5495437008",
       "firstJobbyUrl": "https://firstjobby.com/companies/wppmedia/pessoa-estagiaria-de-bi-wpp-media-2f064a?utm_source=reddit",
       "postedAt": "2026-11-27T14:26:37.000Z",
-      "notable": 3
-    },
-    {
-      "id": "fa1f6185-5485-4ca9-b53c-46d48a9ae1d1",
-      "title": "Event Coordinator - Mannheim",
-      "company": "FeverUp",
-      "place": "Germany",
-      "category": "Operations",
-      "jobType": "part-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://job-boards.eu.greenhouse.io/feverup/jobs/5053676101",
-      "firstJobbyUrl": "https://firstjobby.com/companies/feverup/event-coordinator-mannheim-feverup-1e2a71?utm_source=reddit",
-      "postedAt": "2026-11-27T14:26:26.000Z",
       "notable": 3
     }
   ],
