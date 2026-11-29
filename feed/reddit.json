@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-11-29T11:07:54.734Z",
+  "generatedAt": "2026-11-29T12:08:35.852Z",
   "jobs": [
+    {
+      "id": "d7316b66-3afb-49f2-8dbc-41ef6b4a49d2",
+      "title": "Technical Writer - Enterprise Software",
+      "company": "OnTarget Communications",
+      "place": "Galway, Ireland",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://ontarget.recruitee.com/o/technical-writer-enterprise-software",
+      "firstJobbyUrl": "https://firstjobby.com/companies/ontarget/technical-writer-enterprise-software-ontarget-communications-6c43fb?utm_source=reddit",
+      "postedAt": "2026-11-29T11:02:00.000Z",
+      "notable": 1
+    },
     {
       "id": "e2f3ddff-d206-4130-9b48-af38a49413d2",
       "title": "Sales Analyst (Singapore Salues Unit)",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/hmgroup/sales-advisor-or-cc-parque-santiago-tenerife-or-part-time-24h-or-temporal-handm--4021fc?utm_source=reddit",
       "postedAt": "2026-11-27T11:25:19.132Z",
       "notable": 2
-    },
-    {
-      "id": "5ee3a8cd-96ca-4ddb-9051-d824196d57ed",
-      "title": "Junior Software Engineer/Consultant",
-      "company": "Netcompany",
-      "place": "Athens, Greece",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Netcompany1/744000164013745",
-      "firstJobbyUrl": "https://firstjobby.com/companies/netcompany1/junior-software-engineerconsultant-netcompany-181056?utm_source=reddit",
-      "postedAt": "2026-11-27T11:24:51.535Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
