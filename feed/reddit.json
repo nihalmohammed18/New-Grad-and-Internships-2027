@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-11-29T06:41:53.845Z",
+  "generatedAt": "2026-11-29T06:48:33.274Z",
   "jobs": [
+    {
+      "id": "34760c42-04ad-455a-847c-3096e94e51a9",
+      "title": "Energy Billing Analyst",
+      "company": "Budderfly",
+      "place": "Shelton, United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$63.0K-$68.0K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://www.budderfly.com/open-positions/?gh_jid=4732539006",
+      "firstJobbyUrl": "https://firstjobby.com/companies/budderfly/energy-billing-analyst-budderfly-f8bb51?utm_source=reddit",
+      "postedAt": "2026-11-29T05:03:51.000Z",
+      "notable": 3
+    },
     {
       "id": "8e72e4e0-384b-4f9a-9a9e-bfe7fecbbea1",
       "title": "Founding Creative & Videographer",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/Ramboll3/744000163985829",
       "firstJobbyUrl": "https://firstjobby.com/companies/ramboll3/project-engineer-waste-to-energy-and-bioenergy-ramboll-b70dd9?utm_source=reddit",
       "postedAt": "2026-11-27T08:42:47.160Z",
-      "notable": 3
-    },
-    {
-      "id": "b648572d-3fe2-4ad9-98fb-cca0a03bb99b",
-      "title": "Software Engineer, Mobile (Android)",
-      "company": "Grab",
-      "place": "Petaling Jaya, Malaysia",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000163983559",
-      "firstJobbyUrl": "https://firstjobby.com/companies/grab-smartrecruiters/software-engineer-mobile-android-grab-133911?utm_source=reddit",
-      "postedAt": "2026-11-27T08:35:50.782Z",
       "notable": 3
     }
   ],
