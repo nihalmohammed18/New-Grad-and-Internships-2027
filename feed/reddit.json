@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:23:50.549Z",
+  "generatedAt": "2026-11-30T04:38:45.457Z",
   "jobs": [
     {
       "id": "9f86df26-88c4-496d-a4fc-1a276bdb7fdd",
@@ -418,6 +418,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/keppelorwd3orkeppelcareers/keppel-internship-programme-2027-intern-cybersecurity-analyst-june-dec-2027-kepp-25f646?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "ee840ad6-a77a-4f55-b2c7-92d8aa98f7f8",
+      "title": "Installation Coordinator & Service Coordinator",
+      "company": "Virtual Staff 365",
+      "place": "Remote",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/2FAE1BCCC1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/virtual-staff-365/installation-coordinator-and-service-coordinator-virtual-staff-365-78df35?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 1
     },
     {
       "id": "eaf69d4f-44c1-45ca-bac9-e7ac2a07709f",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/gehcorwd5orgehcexternalsite/sales-leader-ge-healthcare-d69630?utm_source=reddit",
       "postedAt": "2026-11-28T00:00:00.000Z",
       "notable": 2
-    },
-    {
-      "id": "4ada8e58-4bb7-4684-9ca0-dfd428f0c484",
-      "title": "US Adult with Health Insurance - Freelance AI Data Contributor",
-      "company": "Mindrift",
-      "place": "Remote from United States",
-      "category": "Data",
-      "jobType": "freelance",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$5/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/BD833B0C60",
-      "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/us-adult-with-health-insurance-freelance-ai-data-contributor-mindrift-41370f?utm_source=reddit",
-      "postedAt": "2026-11-28T00:00:00.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
