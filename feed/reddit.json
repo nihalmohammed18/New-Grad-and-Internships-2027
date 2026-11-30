@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:38:45.457Z",
+  "generatedAt": "2026-11-30T06:00:33.094Z",
   "jobs": [
     {
       "id": "9f86df26-88c4-496d-a4fc-1a276bdb7fdd",
@@ -399,6 +399,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/amatorwd1orexternal/cmp-iteam-customer-engineer-c2-applied-materials-331d2f?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 3
+    },
+    {
+      "id": "f07be4da-ad34-4e68-98a8-fe90ee3dd65e",
+      "title": "Mobile Banker",
+      "company": "BOQ Finance",
+      "place": "Sydney, Australia",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://boq.wd3.myworkdayjobs.com/Careers-at-BOQGroup/job/Sydney-Office---George-Street/Mobile-Banker_JR102276",
+      "firstJobbyUrl": "https://firstjobby.com/companies/boqorwd3orcareers-at-boqgroup/mobile-banker-boq-finance-9f3362?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "efb0af85-b849-4df4-a9e0-98de8813b3e2",
@@ -9479,25 +9498,6 @@
       "season": null,
       "applyUrl": "https://vumc.wd1.myworkdayjobs.com/vumccareers/job/Nashville-TN/Data-Quality-Engineer_R-73203-2",
       "firstJobbyUrl": "https://firstjobby.com/companies/vumcorwd1orvumccareers/data-quality-engineer-vanderbilt-health-8b89c6?utm_source=reddit",
-      "postedAt": "2026-11-28T00:00:00.000Z",
-      "notable": 2
-    },
-    {
-      "id": "4ae64791-07d3-492b-9d86-5567222c8010",
-      "title": "Sales Leader",
-      "company": "GE HealthCare",
-      "place": "Remote from United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Sales-Leader_R4050227-1",
-      "firstJobbyUrl": "https://firstjobby.com/companies/gehcorwd5orgehcexternalsite/sales-leader-ge-healthcare-d69630?utm_source=reddit",
       "postedAt": "2026-11-28T00:00:00.000Z",
       "notable": 2
     }
