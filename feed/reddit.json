@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:36:37.744Z",
+  "generatedAt": "2026-11-30T10:39:46.801Z",
   "jobs": [
     {
       "id": "63d60884-1ad5-4a5a-bebf-6ae94110edd4",
@@ -3154,6 +3154,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/learning-operations-associate-accenture-e18d8c?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "d31708e8-9499-4841-8261-47aae670b082",
+      "title": "Compliance Account Manager",
+      "company": "Biffa Waste Services",
+      "place": "Stratford-upon-Avon, United Kingdom",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/49D2AF3688",
+      "firstJobbyUrl": "https://firstjobby.com/companies/biffa/compliance-account-manager-biffa-waste-services-4f4990?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "d2770068-0649-4d0f-9a55-1dbcabd0ed6f",
@@ -9479,25 +9498,6 @@
       "season": null,
       "applyUrl": "https://apply.workable.com/j/74C17B3552",
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/insured-us-adult-freelance-document-data-contributor-mindrift-e6ad6f?utm_source=reddit",
-      "postedAt": "2026-11-29T00:00:00.000Z",
-      "notable": 5
-    },
-    {
-      "id": "9e724032-151b-40b4-b6b2-8da5e1820c37",
-      "title": "iPhone Video Data Collection - Paid Task ($70)",
-      "company": "Mindrift",
-      "place": "Remote from United States",
-      "category": "Data",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$70/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/742F0A1D8B",
-      "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/iphone-video-data-collection-paid-task-dollar70-mindrift-985bea?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
     }
