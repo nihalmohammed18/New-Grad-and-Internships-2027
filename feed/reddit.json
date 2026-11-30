@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:00:25.672Z",
+  "generatedAt": "2026-11-30T04:02:23.106Z",
   "jobs": [
     {
       "id": "9f86df26-88c4-496d-a4fc-1a276bdb7fdd",
@@ -2871,6 +2871,25 @@
       "notable": 2
     },
     {
+      "id": "cf7256b7-ef6d-4e5d-b89b-991a39d6e570",
+      "title": "Business Development Representative",
+      "company": "talentpluto",
+      "place": "New York, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$70.0K-$80.0K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/88D4047F84",
+      "firstJobbyUrl": "https://firstjobby.com/companies/talentpluto/business-development-representative-talentpluto-7aa4d6?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 5
+    },
+    {
       "id": "ce6fd0fd-c282-456c-8f7b-b79f3c6bbc8a",
       "title": "Motion Designer - Remote - RTG (Immediate Hire)",
       "company": "robusta",
@@ -4007,6 +4026,25 @@
       "season": null,
       "applyUrl": "https://apply.workable.com/j/494B72E352",
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/earn-dollar70-recording-videos-at-home-for-ai-mindrift-0a1dd6?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 5
+    },
+    {
+      "id": "a06fa542-0193-4beb-89f7-ee7a42efc8c4",
+      "title": "Mid-Level Software Engineer",
+      "company": "talentpluto",
+      "place": "New York, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$140.0K-$180.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/8D16F1E9A7",
+      "firstJobbyUrl": "https://firstjobby.com/companies/talentpluto/mid-level-software-engineer-talentpluto-716b2d?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
     },
@@ -9460,44 +9498,6 @@
       "season": null,
       "applyUrl": "https://apply.workable.com/j/BD833B0C60",
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/us-adult-with-health-insurance-freelance-ai-data-contributor-mindrift-41370f?utm_source=reddit",
-      "postedAt": "2026-11-28T00:00:00.000Z",
-      "notable": 5
-    },
-    {
-      "id": "48b84f4c-403c-48cb-a968-28d5851345f4",
-      "title": "US Adult with Health Insurance - Freelance AI Data Contributor",
-      "company": "Mindrift",
-      "place": "Remote from United States",
-      "category": "Data",
-      "jobType": "freelance",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$5-$20/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/29CC74E45A",
-      "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/us-adult-with-health-insurance-freelance-ai-data-contributor-mindrift-a2a0ca?utm_source=reddit",
-      "postedAt": "2026-11-28T00:00:00.000Z",
-      "notable": 5
-    },
-    {
-      "id": "48707e2e-7758-4902-8820-40c99a294241",
-      "title": "US Adult with Health Insurance - Freelance AI Data Contributor",
-      "company": "Mindrift",
-      "place": "Remote from United States",
-      "category": "Data",
-      "jobType": "freelance",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$5-$20/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/4E5B09C971",
-      "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/us-adult-with-health-insurance-freelance-ai-data-contributor-mindrift-10328c?utm_source=reddit",
       "postedAt": "2026-11-28T00:00:00.000Z",
       "notable": 5
     }
