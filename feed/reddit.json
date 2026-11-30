@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:31:58.633Z",
+  "generatedAt": "2026-11-30T02:40:58.134Z",
   "jobs": [
     {
       "id": "b6f7e1c2-a933-4498-800d-b58957bc5eac",
@@ -1180,6 +1180,25 @@
       "notable": 1
     },
     {
+      "id": "fd5b996f-3d6a-418f-8662-01d4022d1bf9",
+      "title": "New College Grad - Product Applications Engineer",
+      "company": "Micron Technology",
+      "place": "United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$101.0K-$215.0K/yr",
+      "minYears": 0,
+      "season": null,
+      "applyUrl": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Product-Applications-Engineer_JR118104-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/micronorwd1orexternal/new-college-grad-product-applications-engineer-micron-technology-f5b896?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 4
+    },
+    {
       "id": "fd3ab12d-34da-4891-b8d9-2e412ca0c4e1",
       "title": "Practical Engineering Student for Intel Kiryat Gat",
       "company": "Intel",
@@ -1881,6 +1900,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/record-videos-at-home-for-ai-dollar70-one-time-task-mindrift-2fdb25?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "d240a5f9-d588-49ea-82c7-e1697e02b9c2",
+      "title": "Intern - Product Development AI",
+      "company": "Micron Technology",
+      "place": "Boise, United States",
+      "category": "Data",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871",
+      "firstJobbyUrl": "https://firstjobby.com/companies/micronorwd1orexternal/intern-product-development-ai-micron-technology-e3aaba?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "ce6fd0fd-c282-456c-8f7b-b79f3c6bbc8a",
@@ -9461,44 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/geniussportssn/jobs/8218489003",
       "firstJobbyUrl": "https://firstjobby.com/companies/geniussportssn/sports-data-collector-ice-hockey-bakersfield-california-usa-genius-sports-statis-4e346a?utm_source=reddit",
       "postedAt": "2026-11-27T20:50:40.000Z",
-      "notable": 5
-    },
-    {
-      "id": "be24e43d-97d8-4551-af6e-575fae50b145",
-      "title": "Sports Data Collector (Ice Hockey) - Charlotte, North Carolina, USA",
-      "company": "Genius Sports Statistician Network",
-      "place": "Charlotte, United States",
-      "category": "Data",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "€100/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/geniussportssn/jobs/8218488003",
-      "firstJobbyUrl": "https://firstjobby.com/companies/geniussportssn/sports-data-collector-ice-hockey-charlotte-north-carolina-usa-genius-sports-stat-fd6a02?utm_source=reddit",
-      "postedAt": "2026-11-27T20:47:27.000Z",
-      "notable": 5
-    },
-    {
-      "id": "d94d95a6-4a12-4ce8-985a-501cf7638453",
-      "title": "Sports Data Collector (Ice Hockey) - Austin, Texas, USA",
-      "company": "Genius Sports Statistician Network",
-      "place": "Austin, United States",
-      "category": "Data",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "€100/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/geniussportssn/jobs/8218487003",
-      "firstJobbyUrl": "https://firstjobby.com/companies/geniussportssn/sports-data-collector-ice-hockey-austin-texas-usa-genius-sports-statistician-net-1e8b5a?utm_source=reddit",
-      "postedAt": "2026-11-27T20:43:51.000Z",
       "notable": 5
     }
   ],
