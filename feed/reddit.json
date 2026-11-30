@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:00:33.094Z",
+  "generatedAt": "2026-11-30T06:06:29.422Z",
   "jobs": [
     {
       "id": "9f86df26-88c4-496d-a4fc-1a276bdb7fdd",
@@ -1119,6 +1119,25 @@
       "season": "June - Dec 2027",
       "applyUrl": "https://keppel.wd3.myworkdayjobs.com/KeppelCareers/job/Singapore/XMLNAME--Keppel-Internship-Programme-2027--Intern--Data---Digital--June---Dec-2027-_10016289",
       "firstJobbyUrl": "https://firstjobby.com/companies/keppelorwd3orkeppelcareers/keppel-internship-programme-2027-intern-data-and-digital-june-dec-2027-keppel-21a2c8?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "8b4c5219-fc47-448a-a9e1-84c22763f492",
+      "title": "Customer Service Rep",
+      "company": "Mercury Marine",
+      "place": "Auckland, New Zealand",
+      "category": "Customer Support",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://brunswick.wd1.myworkdayjobs.com/search/job/Auckland-New-Zealand/Customer-Service-Rep_JR-052224",
+      "firstJobbyUrl": "https://firstjobby.com/companies/brunswickorwd1orsearch/customer-service-rep-mercury-marine-40c249?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 2
     },
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/health-insurance-card-images-freelance-ai-data-contributor-mindrift-59475a?utm_source=reddit",
       "postedAt": "2026-11-28T00:00:00.000Z",
       "notable": 5
-    },
-    {
-      "id": "516202ac-21f8-4315-a40c-ffa1b531c967",
-      "title": "Data Quality Engineer",
-      "company": "Vanderbilt Health",
-      "place": "Remote from United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://vumc.wd1.myworkdayjobs.com/vumccareers/job/Nashville-TN/Data-Quality-Engineer_R-73203-2",
-      "firstJobbyUrl": "https://firstjobby.com/companies/vumcorwd1orvumccareers/data-quality-engineer-vanderbilt-health-8b89c6?utm_source=reddit",
-      "postedAt": "2026-11-28T00:00:00.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
