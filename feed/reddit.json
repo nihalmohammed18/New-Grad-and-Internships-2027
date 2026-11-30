@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:17:54.474Z",
+  "generatedAt": "2026-11-30T00:23:31.213Z",
   "jobs": [
     {
       "id": "f6ee72ab-e40d-46e5-bd78-65cccb3181f3",
@@ -458,6 +458,44 @@
       "notable": 1
     },
     {
+      "id": "b966b3d7-925f-4fca-9276-f0c9debb2f88",
+      "title": "Helpdesk Analyst",
+      "company": "Deloitte NZ",
+      "place": "Christchurch, New Zealand",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/DeloitteNZ/6000000001613541-helpdesk-analyst",
+      "firstJobbyUrl": "https://firstjobby.com/companies/deloittenz/helpdesk-analyst-deloitte-nz-bcf90c?utm_source=reddit",
+      "postedAt": "2026-11-29T22:24:22.051Z",
+      "notable": 3
+    },
+    {
+      "id": "7a3e1e5a-4d22-4d5b-b45b-eeb54f9562ca",
+      "title": "Asbestos Analyst",
+      "company": "Eurofins",
+      "place": "Auckland, New Zealand",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/Eurofins/744000164188059-asbestos-analyst",
+      "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/asbestos-analyst-eurofins-f7e2e0?utm_source=reddit",
+      "postedAt": "2026-11-29T21:12:40.936Z",
+      "notable": 3
+    },
+    {
       "id": "85c36d42-8622-42f2-bc76-352be51b64e3",
       "title": "Commercial Account Executive, Mid-Market",
       "company": "Mach9",
@@ -528,7 +566,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AccorHotel/744000164184169-it-coordinator",
+      "applyUrl": "https://jobs.smartrecruiters.com/AccorHotel/744000164184169",
       "firstJobbyUrl": "https://firstjobby.com/companies/accorhotel/it-coordinator-accorhotel-62d12a?utm_source=reddit",
       "postedAt": "2026-11-29T17:48:01.707Z",
       "notable": 3
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/strigofr/technicienne-aux-operations-de-serviceservice-operations-technician-terrestar-st-06c930?utm_source=reddit",
       "postedAt": "2026-11-27T19:42:00.000Z",
       "notable": 1
-    },
-    {
-      "id": "50d4c4d5-dd59-441c-9d0b-d33a11a497b0",
-      "title": "2027 Business Operations Intern",
-      "company": "LA Clippers",
-      "place": "Inglewood, United States",
-      "category": "Operations",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$20/hr",
-      "minYears": null,
-      "season": "Summer 2027",
-      "applyUrl": "https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4732385006",
-      "firstJobbyUrl": "https://firstjobby.com/companies/laclippers/2027-business-operations-intern-la-clippers-c0fcc7?utm_source=reddit",
-      "postedAt": "2026-11-27T19:31:27.000Z",
-      "notable": 5
-    },
-    {
-      "id": "0b58f394-dbd5-4468-a4f4-ca9fbf1c0a88",
-      "title": "2027 Business Operations Intern - Sustainability",
-      "company": "LA Clippers",
-      "place": "Inglewood, United States",
-      "category": "Operations",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$20/hr",
-      "minYears": null,
-      "season": "Summer 2027",
-      "applyUrl": "https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4732392006",
-      "firstJobbyUrl": "https://firstjobby.com/companies/laclippers/2027-business-operations-intern-sustainability-la-clippers-02903b?utm_source=reddit",
-      "postedAt": "2026-11-27T19:30:58.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
