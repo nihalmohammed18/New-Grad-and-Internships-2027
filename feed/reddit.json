@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:02:41.951Z",
+  "generatedAt": "2026-11-30T02:17:24.704Z",
   "jobs": [
     {
       "id": "b6f7e1c2-a933-4498-800d-b58957bc5eac",
@@ -264,6 +264,25 @@
       "season": null,
       "applyUrl": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/Sydney-Branch/Analyst--Credit--12-month-fixed-term-contract-_10080491-WD",
       "firstJobbyUrl": "https://firstjobby.com/companies/mufguborwd3ormufg-careers/analyst-credit-12-month-fixed-term-contract-mufg-a2c3ea?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "aa0ec3ba-3b60-4e9b-8d43-b08a7f6da5bb",
+      "title": "Assistant Service Engineer",
+      "company": "Johnson Controls",
+      "place": "Singapore, Singapore",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jci.wd5.myworkdayjobs.com/JCI/job/Singapore-Singapore-Singapore/Assistant-Service-Engineer_WD30274300",
+      "firstJobbyUrl": "https://firstjobby.com/companies/jciorwd5orjci/assistant-service-engineer-johnson-controls-79ec7e?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 2
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://stripe.com/jobs/search?gh_jid=8421434",
       "firstJobbyUrl": "https://firstjobby.com/companies/stripe/software-engineer-stripe-f0ed49?utm_source=reddit",
       "postedAt": "2026-11-27T20:33:03.000Z",
-      "notable": 5
-    },
-    {
-      "id": "4e34f745-28ff-4ba5-b195-219f920f84c3",
-      "title": "Business Operations",
-      "company": "Stripe",
-      "place": "United States",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$124.0K-$186.0K/yr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8421413",
-      "firstJobbyUrl": "https://firstjobby.com/companies/stripe/business-operations-stripe-5e4ce1?utm_source=reddit",
-      "postedAt": "2026-11-27T20:16:14.000Z",
       "notable": 5
     }
   ],
