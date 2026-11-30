@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T04:17:30.598Z",
+  "generatedAt": "2026-11-30T04:21:29.297Z",
   "jobs": [
     {
       "id": "9f86df26-88c4-496d-a4fc-1a276bdb7fdd",
@@ -2166,6 +2166,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/budderfly/energy-billing-analyst-budderfly-f8bb51?utm_source=reddit",
       "postedAt": "2026-11-29T05:03:51.000Z",
       "notable": 3
+    },
+    {
+      "id": "f67cd57d-f3d1-4d88-bf6f-065ecce14e38",
+      "title": "AS/400 Developer",
+      "company": "VAM Systems",
+      "place": "Doha, Qatar",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/VAMSystems/744000164164309-as-400-developer",
+      "firstJobbyUrl": "https://firstjobby.com/companies/vamsystems/as400-developer-vam-systems-74269c?utm_source=reddit",
+      "postedAt": "2026-11-29T03:50:11.495Z",
+      "notable": 1
     },
     {
       "id": "8e72e4e0-384b-4f9a-9a9e-bfe7fecbbea1",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/adult-with-own-lab-test-results-freelance-ai-data-contributor-mindrift-9d1551?utm_source=reddit",
       "postedAt": "2026-11-28T00:00:00.000Z",
       "notable": 5
-    },
-    {
-      "id": "53c2c4fb-e3fd-4abe-a1c2-9f9b619a0df7",
-      "title": "Full Time - Sales Associate - Paint - Closing",
-      "company": "Lowe's",
-      "place": "Fernley, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Fernley-NV-2661/Full-Time---Sales-Associate---Paint---Closing_JR-02721506",
-      "firstJobbyUrl": "https://firstjobby.com/companies/lowesorwd5orlwsexternalcs/full-time-sales-associate-paint-closing-lowes-822144?utm_source=reddit",
-      "postedAt": "2026-11-28T00:00:00.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
