@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-11-30T01:27:26.787Z",
+  "generatedAt": "2026-11-30T01:37:53.701Z",
   "jobs": [
+    {
+      "id": "b6f7e1c2-a933-4498-800d-b58957bc5eac",
+      "title": "Corporate PR Account Manager",
+      "company": "Ogilvy Australia",
+      "place": "Perth, Australia",
+      "category": "Sales",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/ogilvyaus/jobs/4759091005",
+      "firstJobbyUrl": "https://firstjobby.com/companies/ogilvyaus/corporate-pr-account-manager-ogilvy-australia-016583?utm_source=reddit",
+      "postedAt": "2026-11-30T01:29:47.000Z",
+      "notable": 1
+    },
     {
       "id": "f6ee72ab-e40d-46e5-bd78-65cccb3181f3",
       "title": "[Keppel Internship Programme 2027] Intern, IT Project Management Office (June - Dec 2027)",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/canadianhelicopters/technical-services-coordinator-canadian-helicopters-96868a?utm_source=reddit",
       "postedAt": "2026-11-27T19:52:02.112Z",
       "notable": 1
-    },
-    {
-      "id": "329a8f39-624b-439e-87a7-cef5a279d14a",
-      "title": "IT Administrators: Feedback on Employee Support Tools",
-      "company": "Terac",
-      "place": "Remote from United States",
-      "category": "Engineering",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$5/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/terac/3372e1ee-4f9b-4f70-8098-f0d86864b45c",
-      "firstJobbyUrl": "https://firstjobby.com/companies/terac/it-administrators-feedback-on-employee-support-tools-terac-eae3a3?utm_source=reddit",
-      "postedAt": "2026-11-27T19:47:36.194Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
