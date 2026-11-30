@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T10:39:46.801Z",
+  "generatedAt": "2026-11-30T10:54:58.805Z",
   "jobs": [
     {
       "id": "63d60884-1ad5-4a5a-bebf-6ae94110edd4",
@@ -6139,6 +6139,25 @@
       "notable": 2
     },
     {
+      "id": "259d7849-241f-4246-90a2-335523fce338",
+      "title": "Business Development Executive - Infrastructure",
+      "company": "RVT Group",
+      "place": "Dartford, United Kingdom",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/13A65D452A",
+      "firstJobbyUrl": "https://firstjobby.com/companies/rvt-group/business-development-executive-infrastructure-rvt-group-adfbb1?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "24d3277d-1299-4367-9f4d-c7a116af5397",
       "title": "Customer Service New Associate - Voice",
       "company": "Accenture",
@@ -9479,25 +9498,6 @@
       "season": null,
       "applyUrl": "https://apply.workable.com/j/455B4AA6B4",
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/iphone-video-data-collection-paid-task-dollar70-mindrift-fab463?utm_source=reddit",
-      "postedAt": "2026-11-29T00:00:00.000Z",
-      "notable": 5
-    },
-    {
-      "id": "9f2c673e-12eb-4e90-881e-1f5582fc6610",
-      "title": "Insured US Adult - Freelance Document Data Contributor",
-      "company": "Mindrift",
-      "place": "Remote from United States",
-      "category": "Data",
-      "jobType": "freelance",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$5/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/74C17B3552",
-      "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/insured-us-adult-freelance-document-data-contributor-mindrift-e6ad6f?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
     }
