@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:12:31.472Z",
+  "generatedAt": "2026-11-30T00:07:41.238Z",
   "jobs": [
     {
       "id": "f6ee72ab-e40d-46e5-bd78-65cccb3181f3",
@@ -474,6 +474,25 @@
       "applyUrl": "https://jobs.smartrecruiters.com/SopraSteria1/744000164185959-kyc-analyst",
       "firstJobbyUrl": "https://firstjobby.com/companies/soprasteria1/kyc-analyst-sopra-steria-77f267?utm_source=reddit",
       "postedAt": "2026-11-29T19:01:46.670Z",
+      "notable": 3
+    },
+    {
+      "id": "95a0d307-930a-49d6-8fd7-4c1bd5cfadd3",
+      "title": "Market Research Analyst",
+      "company": "NielsenIQ",
+      "place": "Bogota, Colombia",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/NielsenIQ/744000164184509-market-research-analyst",
+      "firstJobbyUrl": "https://firstjobby.com/companies/nielseniq/market-research-analyst-nielseniq-ee8c6a?utm_source=reddit",
+      "postedAt": "2026-11-29T18:04:27.095Z",
       "notable": 3
     },
     {
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/usasurveyjob/work-from-home-customer-service-representative-usasurveyjob-4d19c9?utm_source=reddit",
       "postedAt": "2026-11-27T19:24:19.992Z",
       "notable": 3
-    },
-    {
-      "id": "d3333be9-b5a2-4b82-a708-291fffcae6ed",
-      "title": "Implementation Specialist",
-      "company": "Paystand",
-      "place": "Guadalajara, Mexico",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://paystand.com/job-listing/?gh_jid=8218477003",
-      "firstJobbyUrl": "https://firstjobby.com/companies/paystand/implementation-specialist-paystand-dce577?utm_source=reddit",
-      "postedAt": "2026-11-27T19:18:52.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
