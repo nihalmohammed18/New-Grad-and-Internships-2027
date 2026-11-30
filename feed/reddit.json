@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:24:06.461Z",
+  "generatedAt": "2026-11-30T02:31:58.633Z",
   "jobs": [
     {
       "id": "b6f7e1c2-a933-4498-800d-b58957bc5eac",
@@ -19,6 +19,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/ogilvyaus/corporate-pr-account-manager-ogilvy-australia-016583?utm_source=reddit",
       "postedAt": "2026-11-30T01:29:47.000Z",
       "notable": 1
+    },
+    {
+      "id": "aaa04cab-3c94-4834-b6c9-754b38b26d48",
+      "title": "GTM Data Analytics Engineer",
+      "company": "Together AI",
+      "place": "San Francisco, United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/togetherai/jobs/5309022007",
+      "firstJobbyUrl": "https://firstjobby.com/companies/togetherai/gtm-data-analytics-engineer-together-ai-96de81?utm_source=reddit",
+      "postedAt": "2026-11-30T00:49:54.000Z",
+      "notable": 2
     },
     {
       "id": "f6ee72ab-e40d-46e5-bd78-65cccb3181f3",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/geniussportssn/jobs/8218487003",
       "firstJobbyUrl": "https://firstjobby.com/companies/geniussportssn/sports-data-collector-ice-hockey-austin-texas-usa-genius-sports-statistician-net-1e8b5a?utm_source=reddit",
       "postedAt": "2026-11-27T20:43:51.000Z",
-      "notable": 5
-    },
-    {
-      "id": "e42206bc-669b-4ba6-842a-dad1acb05ccc",
-      "title": "Sports Data Collector (Ice Hockey) - Denver, Colorado, USA",
-      "company": "Genius Sports Statistician Network",
-      "place": "Denver, United States",
-      "category": "Data",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "€100/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/geniussportssn/jobs/8218486003",
-      "firstJobbyUrl": "https://firstjobby.com/companies/geniussportssn/sports-data-collector-ice-hockey-denver-colorado-usa-genius-sports-statistician--c08408?utm_source=reddit",
-      "postedAt": "2026-11-27T20:35:44.000Z",
       "notable": 5
     }
   ],
