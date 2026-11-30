@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:21:16.127Z",
+  "generatedAt": "2026-11-30T01:27:26.787Z",
   "jobs": [
     {
       "id": "f6ee72ab-e40d-46e5-bd78-65cccb3181f3",
@@ -38,6 +38,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/abborwd3orexternalcareerpage/supply-chain-and-project-coordinator-abb-525a12?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 3
+    },
+    {
+      "id": "f26f58b9-d449-4b99-9c0b-1dda4759d5b3",
+      "title": "Territory Account Executive",
+      "company": "Salesforce",
+      "place": "Sydney, Australia",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-Zealand---Auckland/Territory-Account-Executive_JR369403",
+      "firstJobbyUrl": "https://firstjobby.com/companies/salesforceorwd12orexternalcareersite/territory-account-executive-salesforce-1e3623?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "efb0af85-b849-4df4-a9e0-98de8813b3e2",
@@ -2510,6 +2529,25 @@
       "notable": 5
     },
     {
+      "id": "b10911b9-4ef7-4415-9dac-7e037d03a2af",
+      "title": "Machine Learning Engineer - MTS",
+      "company": "Salesforce",
+      "place": "San Francisco, United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$117.2K-$176.7K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439",
+      "firstJobbyUrl": "https://firstjobby.com/companies/salesforceorwd12orexternalcareersite/machine-learning-engineer-mts-salesforce-9db066?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 4
+    },
+    {
       "id": "b04f5cc7-282f-41e1-9907-8253c752da96",
       "title": "iPhone Video Data Collection - Paid Task ($70)",
       "company": "Mindrift",
@@ -3610,6 +3648,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/insured-us-adult-freelance-document-data-contributor-mindrift-9c4cc9?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 3
+    },
+    {
+      "id": "7f254e15-6306-4c03-943f-fd81ec26cf1d",
+      "title": "Practice Operations Intern - MCW Medical Group",
+      "company": "Mcw",
+      "place": "Milwaukee, United States",
+      "category": "Operations",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://mcw.wd503.myworkdayjobs.com/ExternalCareers/job/Milwaukee-WI/Practice-Operations-Intern---MCW-Medical-Group_JR104362",
+      "firstJobbyUrl": "https://firstjobby.com/companies/mcworwd503orexternalcareers/practice-operations-intern-mcw-medical-group-mcw-c0adb9?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "7e23528a-d0ea-469b-ae7c-c390d7fce355",
@@ -9443,63 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/terac/it-administrators-feedback-on-employee-support-tools-terac-eae3a3?utm_source=reddit",
       "postedAt": "2026-11-27T19:47:36.194Z",
       "notable": 5
-    },
-    {
-      "id": "91501c57-3324-4d94-b15b-627c4a8dafcb",
-      "title": "QA Analyst",
-      "company": "PolicyMe",
-      "place": "Remote from Canada",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "CA",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "CA$66.0K-CA$88.0K/yr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/policyme/e7b671c5-24b3-4a8b-8798-b4203e413b85",
-      "firstJobbyUrl": "https://firstjobby.com/companies/policyme/qa-analyst-policyme-833fd4?utm_source=reddit",
-      "postedAt": "2026-11-27T19:44:39.582Z",
-      "notable": 3
-    },
-    {
-      "id": "4608dae3-3fee-4161-aff6-443f8e924930",
-      "title": "Software Engineer, Reporting Platform",
-      "company": "Stripe",
-      "place": "United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$190.4K-$285.6K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8421367",
-      "firstJobbyUrl": "https://firstjobby.com/companies/stripe/software-engineer-reporting-platform-stripe-c676eb?utm_source=reddit",
-      "postedAt": "2026-11-27T19:44:36.000Z",
-      "notable": 5
-    },
-    {
-      "id": "3e8c285c-0b6d-47be-91b8-e90378d8dddc",
-      "title": "Technical Support Engineer",
-      "company": "Magnet Forensics",
-      "place": "Waterloo, Canada",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "CA",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "CA$77.0K-CA$90.0K/yr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/magnetforensics/12b14267-06c2-4f35-916a-7684426c31c9",
-      "firstJobbyUrl": "https://firstjobby.com/companies/magnetforensics/technical-support-engineer-magnet-forensics-94794e?utm_source=reddit",
-      "postedAt": "2026-11-27T19:44:34.738Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
