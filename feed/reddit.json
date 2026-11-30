@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:23:31.213Z",
+  "generatedAt": "2026-11-30T00:43:36.967Z",
   "jobs": [
     {
       "id": "f6ee72ab-e40d-46e5-bd78-65cccb3181f3",
@@ -5930,6 +5930,25 @@
       "notable": 5
     },
     {
+      "id": "02f9210d-4fea-4dce-837a-1504dcadef04",
+      "title": "Supply Chain & Project Logistics Specialist | Specialista projektové logistiky",
+      "company": "Valeo",
+      "place": "Czech Republic",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Rakovnik/LOGISTIK--pro-pedsriovou-vrobu-_REQ2026083427",
+      "firstJobbyUrl": "https://firstjobby.com/companies/valeoorwd3orvaleojobs/supply-chain-and-project-logistics-specialist-or-specialista-projektove-logistik-c0a49c?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "0166b004-cf3d-4ceb-bc91-762769df6a8b",
       "title": "Health Lab Test Results - Freelance Document Data Contributor",
       "company": "Mindrift",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/magnetforensics/technical-support-engineer-magnet-forensics-94794e?utm_source=reddit",
       "postedAt": "2026-11-27T19:44:34.738Z",
       "notable": 3
-    },
-    {
-      "id": "e7015399-234a-4332-9977-0ab515afeb78",
-      "title": "Technicien.ne aux opérations de service/Service Operations Technician",
-      "company": "Terrestar - Strigo",
-      "place": "Montréal, Canada",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "CA",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/strigofr/jobs/5495562008",
-      "firstJobbyUrl": "https://firstjobby.com/companies/strigofr/technicienne-aux-operations-de-serviceservice-operations-technician-terrestar-st-06c930?utm_source=reddit",
-      "postedAt": "2026-11-27T19:42:00.000Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
