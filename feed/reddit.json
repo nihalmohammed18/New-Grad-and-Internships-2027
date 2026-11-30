@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:08:47.341Z",
+  "generatedAt": "2026-11-30T12:11:57.165Z",
   "jobs": [
     {
       "id": "63d60884-1ad5-4a5a-bebf-6ae94110edd4",
@@ -4539,6 +4539,25 @@
       "season": null,
       "applyUrl": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Pune/Procurement-Operations-Associate_AIOC-S01676055-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/procurement-operations-associate-accenture-cc2015?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "9f40ba12-648e-4c88-8f06-419883c14aea",
+      "title": "Design Engineer II ( Layout Design )",
+      "company": "Cadence",
+      "place": "Hyderabad, India",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/HYDERABAD/Design-Engineer-II---Layout-Design--_R53984",
+      "firstJobbyUrl": "https://firstjobby.com/companies/cadenceorwd1orexternalcareers/design-engineer-ii-layout-design-cadence-776db3?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 2
     },
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/iphone-video-data-collection-paid-task-dollar70-mindrift-1acf46?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
-    },
-    {
-      "id": "c987669e-fa40-486b-8dec-8ac857dbcd1c",
-      "title": "Supply Chain Specialist I",
-      "company": "Thermo Fisher Scientific",
-      "place": "Ferentino, Italy",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/Ferentino-Italy/Supply-Chain-Specialist-I_R-01375087",
-      "firstJobbyUrl": "https://firstjobby.com/companies/thermofisherorwd5orthermofishercareers/supply-chain-specialist-i-thermo-fisher-scientific-a7699f?utm_source=reddit",
-      "postedAt": "2026-11-29T00:00:00.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
