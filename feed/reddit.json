@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:34:04.383Z",
+  "generatedAt": "2026-11-30T07:39:53.199Z",
   "jobs": [
     {
       "id": "678ce6d1-869b-4842-8314-6d8235f48937",
@@ -76,6 +76,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/qualtrics/enterprise-product-support-specialist-qualtrics-1015bf?utm_source=reddit",
       "postedAt": "2026-11-30T05:49:15.000Z",
       "notable": 3
+    },
+    {
+      "id": "725db3a0-feee-4787-b8e6-378c5559f944",
+      "title": "Animator (Marketing)",
+      "company": "Tripledot Studios",
+      "place": "Indonesia",
+      "category": "Design",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://job-boards.eu.greenhouse.io/tripledotstudios/jobs/5051928101",
+      "firstJobbyUrl": "https://firstjobby.com/companies/tripledotstudios/animator-marketing-tripledot-studios-65e051?utm_source=reddit",
+      "postedAt": "2026-11-30T05:47:14.000Z",
+      "notable": 2
     },
     {
       "id": "06a0d8cd-7428-4a45-a963-e8a5899278a5",
@@ -1879,6 +1898,25 @@
       "season": "May - Aug/Dec 2027",
       "applyUrl": "https://keppel.wd3.myworkdayjobs.com/KeppelCareers/job/Singapore/XMLNAME--Keppel-Internship-Programme-2027--Intern--Business-Development--DER--May---Aug-Dec-2027-_10016359",
       "firstJobbyUrl": "https://firstjobby.com/companies/keppelorwd3orkeppelcareers/keppel-internship-programme-2027-intern-business-development-der-may-augdec-2027-3b7f36?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "5ab6db40-084a-48fa-9810-abb2541d817c",
+      "title": "Group Account Executive",
+      "company": "Fuku",
+      "place": "Singapore",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/B6E8EEB60A",
+      "firstJobbyUrl": "https://firstjobby.com/companies/fuku/group-account-executive-fuku-bc8f8b?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 2
     },
@@ -9460,44 +9498,6 @@
       "season": null,
       "applyUrl": "https://apply.workable.com/j/954CADF1C1",
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/us-adult-with-health-insurance-freelance-ai-data-contributor-mindrift-aed9cd?utm_source=reddit",
-      "postedAt": "2026-11-28T00:00:00.000Z",
-      "notable": 5
-    },
-    {
-      "id": "bd3122f8-c069-491e-8b24-e9f721d81630",
-      "title": "Health Insurance Card Holder - Freelance AI Data Contributor",
-      "company": "Mindrift",
-      "place": "Remote from United States",
-      "category": "Data",
-      "jobType": "freelance",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$5/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/F11D36EDAC",
-      "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/health-insurance-card-holder-freelance-ai-data-contributor-mindrift-399467?utm_source=reddit",
-      "postedAt": "2026-11-28T00:00:00.000Z",
-      "notable": 5
-    },
-    {
-      "id": "bbfe9a47-da2b-4453-83be-7f6d0ceee8f2",
-      "title": "Medical Lab Report Holder - Freelance AI Data Contributor",
-      "company": "Mindrift",
-      "place": "Remote from United Kingdom, Canada, Ireland, Germany, Switzerland, Poland, Portugal, Brazil, Turkey, Norway, Indonesia, United Arab Emirates, Israel, Spain",
-      "category": "Data",
-      "jobType": "freelance",
-      "type": "Entry",
-      "region": "CA",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$10/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/51E1D04ACC",
-      "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/medical-lab-report-holder-freelance-ai-data-contributor-mindrift-2da598?utm_source=reddit",
       "postedAt": "2026-11-28T00:00:00.000Z",
       "notable": 5
     }
