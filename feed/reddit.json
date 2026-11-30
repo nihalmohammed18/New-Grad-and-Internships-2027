@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:22:01.921Z",
+  "generatedAt": "2026-11-30T03:28:13.502Z",
   "jobs": [
     {
       "id": "23be7341-dec9-4045-91ea-f7cb90c08c83",
@@ -1081,6 +1081,25 @@
       "season": "Summer 2027",
       "applyUrl": "https://keppel.wd3.myworkdayjobs.com/KeppelCareers/job/Singapore/XMLNAME--Keppel-Internship-Programme-2027--Intern--Enterprise-IT--May---Aug-2027-_10016284",
       "firstJobbyUrl": "https://firstjobby.com/companies/keppelorwd3orkeppelcareers/keppel-internship-programme-2027-intern-enterprise-it-may-aug-2027-keppel-7acb94?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "2f48a022-2b81-476b-8f31-57652b321530",
+      "title": "Business Development Executive, MSE, GBS",
+      "company": "Gartner",
+      "place": "Barcelona, Spain",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Barcelona/Business-Development-Executive--MSE--GBS_115828",
+      "firstJobbyUrl": "https://firstjobby.com/companies/gartnerorwd5orext/business-development-executive-mse-gbs-gartner-cb683a?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 2
     },
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/health-insurance-card-holder-freelance-ai-data-contributor-mindrift-665aac?utm_source=reddit",
       "postedAt": "2026-11-28T00:00:00.000Z",
       "notable": 5
-    },
-    {
-      "id": "2fdb87e6-1576-4cf4-8862-e679b4039e6c",
-      "title": "Customer Success Partner with Slovenian",
-      "company": "Atlean World",
-      "place": "Sofia, Bulgaria",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/50BF67E483",
-      "firstJobbyUrl": "https://firstjobby.com/companies/atleanworld/customer-success-partner-with-slovenian-atlean-world-6dc989?utm_source=reddit",
-      "postedAt": "2026-11-28T00:00:00.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
