@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:17:24.704Z",
+  "generatedAt": "2026-11-30T02:24:06.461Z",
   "jobs": [
     {
       "id": "b6f7e1c2-a933-4498-800d-b58957bc5eac",
@@ -4579,6 +4579,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/health-lab-report-documents-freelance-ai-data-contributor-mindrift-89849b?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "5598d02a-00ff-4b61-a7b2-a4c83e78f5c9",
+      "title": "Controls Engineer",
+      "company": "Huhtamaki",
+      "place": "Hammond, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://huhtamaki.wd103.myworkdayjobs.com/External/job/Hammond-IN-USA/Controls-Engineer_R046861",
+      "firstJobbyUrl": "https://firstjobby.com/companies/huhtamakiorwd103orexternal/controls-engineer-huhtamaki-ee2675?utm_source=reddit",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "notable": 0
     },
     {
       "id": "5437d2c2-7804-466e-a71d-89296264baf7",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/geniussportssn/jobs/8218486003",
       "firstJobbyUrl": "https://firstjobby.com/companies/geniussportssn/sports-data-collector-ice-hockey-denver-colorado-usa-genius-sports-statistician--c08408?utm_source=reddit",
       "postedAt": "2026-11-27T20:35:44.000Z",
-      "notable": 5
-    },
-    {
-      "id": "c09484ee-9295-40af-9ad4-136b5caf9692",
-      "title": "Software Engineer",
-      "company": "Stripe",
-      "place": "United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$190.4K-$285.6K/yr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8421434",
-      "firstJobbyUrl": "https://firstjobby.com/companies/stripe/software-engineer-stripe-f0ed49?utm_source=reddit",
-      "postedAt": "2026-11-27T20:33:03.000Z",
       "notable": 5
     }
   ],
