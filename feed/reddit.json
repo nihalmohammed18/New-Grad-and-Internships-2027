@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:49:56.809Z",
+  "generatedAt": "2026-11-30T12:01:38.956Z",
   "jobs": [
     {
       "id": "63d60884-1ad5-4a5a-bebf-6ae94110edd4",
@@ -2643,6 +2643,25 @@
       "notable": 5
     },
     {
+      "id": "eb936bf4-7423-4269-b8fe-c94a7f4fdcee",
+      "title": "Vehicle Management System Software Engineer",
+      "company": "Boeing",
+      "place": "Hazelwood, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": "wont_sponsor",
+      "citizenship": "us_person",
+      "pay": "$99.5K-$134.6K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Hazelwood-MO/Vehicle-Management-System-Software-Engineer_JR2026526855-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/boeingorwd1orexternalsubsidiary/vehicle-management-system-software-engineer-boeing-148088?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 5
+    },
+    {
       "id": "eb799a49-b856-479e-89af-56400a32b41c",
       "title": "Executive - Customer Service",
       "company": "Azura",
@@ -3608,6 +3627,25 @@
       "season": null,
       "applyUrl": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Tokyo-Tokyo-Japan/Technical-support-engineer_R0110830-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/hitachiorwd1orhitachi/disability-hiring-technical-support-engineer-hv-hitachi-dc037f?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "c7feec72-6895-42ed-b998-bb37cc8ed15a",
+      "title": "IT Assistant",
+      "company": "Unhcr",
+      "place": "Pretoria, South Africa",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://unhcr.wd3.myworkdayjobs.com/FormerStaff/job/Pretoria-South-Africa/IT-Assistant_JR2669854",
+      "firstJobbyUrl": "https://firstjobby.com/companies/unhcrorwd3orformerstaff/it-assistant-unhcr-8b75a6?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 2
     },
@@ -9460,44 +9498,6 @@
       "season": null,
       "applyUrl": "https://apply.workable.com/j/562D4E7DAE",
       "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/health-lab-report-documents-freelance-ai-data-contributor-mindrift-be179b?utm_source=reddit",
-      "postedAt": "2026-11-29T00:00:00.000Z",
-      "notable": 5
-    },
-    {
-      "id": "c432e0e5-a1d6-4d59-af47-a91df703053a",
-      "title": "Earn $70 Recording Videos at Home for AI",
-      "company": "Mindrift",
-      "place": "Remote from United States",
-      "category": "Data",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$70/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/F999A469FB",
-      "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/earn-dollar70-recording-videos-at-home-for-ai-mindrift-3810ed?utm_source=reddit",
-      "postedAt": "2026-11-29T00:00:00.000Z",
-      "notable": 5
-    },
-    {
-      "id": "c3de1cfb-02b2-4f52-95c4-742443398004",
-      "title": "Health Lab Report Documents - Freelance AI Data Contributor",
-      "company": "Mindrift",
-      "place": "Remote from United Kingdom, Canada, Ireland, Germany, Switzerland, Poland, Portugal, Brazil, Spain, Turkey, Norway, Indonesia, United Arab Emirates, Israel",
-      "category": "Data",
-      "jobType": "freelance",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$10/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/C123964408",
-      "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/health-lab-report-documents-freelance-ai-data-contributor-mindrift-b2b7ae?utm_source=reddit",
       "postedAt": "2026-11-29T00:00:00.000Z",
       "notable": 5
     }
