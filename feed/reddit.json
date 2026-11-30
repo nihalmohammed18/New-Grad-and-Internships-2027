@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:37:53.701Z",
+  "generatedAt": "2026-11-30T01:43:22.007Z",
   "jobs": [
     {
       "id": "b6f7e1c2-a933-4498-800d-b58957bc5eac",
@@ -531,6 +531,25 @@
       "applyUrl": "https://jobs.smartrecruiters.com/Eurofins/744000164188059-asbestos-analyst",
       "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/asbestos-analyst-eurofins-f7e2e0?utm_source=reddit",
       "postedAt": "2026-11-29T21:12:40.936Z",
+      "notable": 3
+    },
+    {
+      "id": "e81b3817-7137-4a25-b772-61db9b1cbd9c",
+      "title": "Inside Sales Account Executive",
+      "company": "Fulcrum",
+      "place": "Sydney, Australia",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "A$90.0K-A$110.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/Fulcrum/56d65f5f-5883-4aaf-ba52-88132d82d669",
+      "firstJobbyUrl": "https://firstjobby.com/companies/fulcrum/inside-sales-account-executive-fulcrum-2ac149?utm_source=reddit",
+      "postedAt": "2026-11-29T20:51:08.044Z",
       "notable": 3
     },
     {
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/chipping-concrete/full-time-inbound-sales-closer-chipping-concrete-847c5e?utm_source=reddit",
       "postedAt": "2026-11-27T20:08:00.114Z",
       "notable": 2
-    },
-    {
-      "id": "7057c4a3-044a-4fa7-b7c2-aaf0b9a66f22",
-      "title": "Technical Services Coordinator",
-      "company": "Canadian Helicopters",
-      "place": "Les Cèdres, Canada",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "CA",
-      "visa": "wont_sponsor",
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/CanadianHelicopters/744000164088660",
-      "firstJobbyUrl": "https://firstjobby.com/companies/canadianhelicopters/technical-services-coordinator-canadian-helicopters-96868a?utm_source=reddit",
-      "postedAt": "2026-11-27T19:52:02.112Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
