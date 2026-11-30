@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:07:41.238Z",
+  "generatedAt": "2026-11-30T00:17:54.474Z",
   "jobs": [
     {
       "id": "f6ee72ab-e40d-46e5-bd78-65cccb3181f3",
@@ -437,6 +437,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/ciscoorwd5orciscocareers/technical-consulting-engineer-splunk-cisco-2323c2?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "7dc87ec5-0851-428d-9127-c80c326613c5",
+      "title": "Hotwire PR - Account Manager",
+      "company": "Enero",
+      "place": "Sydney, Australia",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/Enero/6000000001613800-hotwire-pr-account-manager",
+      "firstJobbyUrl": "https://firstjobby.com/companies/enero/hotwire-pr-account-manager-enero-da8da9?utm_source=reddit",
+      "postedAt": "2026-11-29T23:20:45.811Z",
+      "notable": 1
     },
     {
       "id": "85c36d42-8622-42f2-bc76-352be51b64e3",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/laclippers/2027-business-operations-intern-sustainability-la-clippers-02903b?utm_source=reddit",
       "postedAt": "2026-11-27T19:30:58.000Z",
       "notable": 5
-    },
-    {
-      "id": "58683efb-ba8e-4502-8368-31b72bd9d515",
-      "title": "Work From Home Customer Service Representative",
-      "company": "Usasurveyjob",
-      "place": "Remote",
-      "category": "Customer Support",
-      "jobType": "part-time",
-      "type": "Entry",
-      "region": "CA",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/usasurveyjob/2e761bd7-2bcd-43b6-94b9-6d7acdb3e12b",
-      "firstJobbyUrl": "https://firstjobby.com/companies/usasurveyjob/work-from-home-customer-service-representative-usasurveyjob-4d19c9?utm_source=reddit",
-      "postedAt": "2026-11-27T19:24:19.992Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
