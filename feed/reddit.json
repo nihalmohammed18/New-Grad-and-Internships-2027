@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:56:09.293Z",
+  "generatedAt": "2026-11-30T02:02:41.951Z",
   "jobs": [
     {
       "id": "b6f7e1c2-a933-4498-800d-b58957bc5eac",
@@ -249,6 +249,25 @@
       "notable": 2
     },
     {
+      "id": "aaf12437-fecc-441c-80a4-3b840e895881",
+      "title": "Analyst, Credit (12 month fixed term contract)",
+      "company": "MUFG",
+      "place": "Sydney, Australia",
+      "category": "Data",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/Sydney-Branch/Analyst--Credit--12-month-fixed-term-contract-_10080491-WD",
+      "firstJobbyUrl": "https://firstjobby.com/companies/mufguborwd3ormufg-careers/analyst-credit-12-month-fixed-term-contract-mufg-a2c3ea?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "9ba444a2-4345-4361-bed2-32d26c35ec81",
       "title": "[Keppel Internship Programme 2027] Intern, Data Strategy (June - Dec 2027)",
       "company": "Keppel",
@@ -321,6 +340,25 @@
       "season": "Summer 2027",
       "applyUrl": "https://keppel.wd3.myworkdayjobs.com/KeppelCareers/job/Singapore/XMLNAME--Keppel-Internship-Programme-2027--Intern--Asset-Operations--May---Aug-Dec-2027-_10016348",
       "firstJobbyUrl": "https://firstjobby.com/companies/keppelorwd3orkeppelcareers/keppel-internship-programme-2027-intern-asset-operations-may-augdec-2027-keppel-1e4cf9?utm_source=reddit",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "7e580e3e-bdb4-4bff-a4de-d3925d1e9636",
+      "title": "Office Coordinator",
+      "company": "NVIDIA",
+      "place": "Helsinki, Finland",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Finland-Helsinki/Office-Coordinator_JR2030413",
+      "firstJobbyUrl": "https://firstjobby.com/companies/nvidiaorwd5ornvidiaexternalcareersite/office-coordinator-nvidia-6d1305?utm_source=reddit",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "notable": 2
     },
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/stripe/business-operations-stripe-5e4ce1?utm_source=reddit",
       "postedAt": "2026-11-27T20:16:14.000Z",
       "notable": 5
-    },
-    {
-      "id": "a98ac49c-3a3b-40a3-8749-9fe65807e8f9",
-      "title": "Sports Data Collector (Ice Hockey) - Rochester, New York, USA",
-      "company": "Genius Sports Statistician Network",
-      "place": "Rochester, United States",
-      "category": "Data",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "€100/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/geniussportssn/jobs/8218484003",
-      "firstJobbyUrl": "https://firstjobby.com/companies/geniussportssn/sports-data-collector-ice-hockey-rochester-new-york-usa-genius-sports-statistici-9e81b2?utm_source=reddit",
-      "postedAt": "2026-11-27T20:13:54.000Z",
-      "notable": 5
-    },
-    {
-      "id": "e5a7492f-73c9-4efd-8307-384cf5779980",
-      "title": "Full-Time Inbound Sales Closer",
-      "company": "Chipping Concrete",
-      "place": "Remote from Colombia, Argentina, Cuba, Ecuador, El Salvador, Guatemala, Honduras, Nicaragua, Panama, Paraguay, Peru, Uruguay, Venezuela",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/chipping-concrete/145ce275-845f-44a7-9941-284278408640",
-      "firstJobbyUrl": "https://firstjobby.com/companies/chipping-concrete/full-time-inbound-sales-closer-chipping-concrete-847c5e?utm_source=reddit",
-      "postedAt": "2026-11-27T20:08:00.114Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
