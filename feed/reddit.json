@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:43:09.518Z",
+  "generatedAt": "2026-12-01T05:50:47.574Z",
   "jobs": [
     {
       "id": "c73c3e57-bbd2-43df-b0c9-55f45f37f766",
@@ -95,6 +95,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/boschgroup/sxbsv-vn-market-research-intern-bosch-group-2ec99a?utm_source=reddit",
       "postedAt": "2026-12-01T03:15:41.714Z",
       "notable": 3
+    },
+    {
+      "id": "62ac5892-d988-4c7e-ae8d-cabec6f20c6f",
+      "title": "Graduate Analyst",
+      "company": "Alpha Financial Markets Consulting - Early Careers",
+      "place": "Singapore, Singapore",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "New Grad",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8966403002",
+      "firstJobbyUrl": "https://firstjobby.com/companies/alphafmcrolesearlycareers/graduate-analyst-alpha-financial-markets-consulting-early-careers-a1cf7f?utm_source=reddit",
+      "postedAt": "2026-12-01T02:43:16.000Z",
+      "notable": 1
     },
     {
       "id": "96c5f74a-e8c2-415b-8b10-a49c3128de8d",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/transperfect/devops-engineer-maynard-ma-transperfect-b9829c?utm_source=reddit",
       "postedAt": "2026-11-30T16:54:24.000Z",
       "notable": 2
-    },
-    {
-      "id": "249e676c-d84b-426b-9ade-f25693305593",
-      "title": "Care Coordinator, LSW (MSHO)",
-      "company": "Bluestone Physician Services",
-      "place": "Minneapolis, United States",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$65.0K-$75.0K/yr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/bluestone/jobs/4525843009",
-      "firstJobbyUrl": "https://firstjobby.com/companies/bluestone/care-coordinator-lsw-msho-bluestone-physician-services-60f36f?utm_source=reddit",
-      "postedAt": "2026-11-30T16:53:45.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
