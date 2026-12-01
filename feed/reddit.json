@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:51:37.326Z",
+  "generatedAt": "2026-12-01T08:56:21.273Z",
   "jobs": [
     {
       "id": "60cdb968-38a9-4a1c-9c67-43149aba36db",
@@ -19,6 +19,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/acommerce/associate-client-growth-manager-acommerce-b0bd23?utm_source=reddit",
       "postedAt": "2026-12-01T08:32:58.000Z",
       "notable": 3
+    },
+    {
+      "id": "dddcf32c-2230-4435-8256-c8945c63b7f5",
+      "title": "Intern - Business Insights & Analytics Consultant (gn)",
+      "company": "The Quality Group GmbH",
+      "place": "Hamburg, Germany",
+      "category": "Data",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.eu.greenhouse.io/thequalitygroupgmbh1/jobs/5055785101",
+      "firstJobbyUrl": "https://firstjobby.com/companies/thequalitygroupgmbh1/intern-business-insights-and-analytics-consultant-gn-the-quality-group-gmbh-a6fb66?utm_source=reddit",
+      "postedAt": "2026-12-01T08:20:01.000Z",
+      "notable": 0
     },
     {
       "id": "cf799364-bda1-488b-aedc-9c0348ba9991",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/ceg/venture-analyst-samlino-group-samlino-group-d82070?utm_source=reddit",
       "postedAt": "2026-11-30T18:45:41.000Z",
       "notable": 3
-    },
-    {
-      "id": "5299e02e-71dd-4b7c-aba5-d76a06631540",
-      "title": "HITL Engineer I",
-      "company": "Rocket Lab",
-      "place": "Long Beach, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "us_person",
-      "pay": "$82.4K-$113.3K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/rocketlab/jobs/8219680003",
-      "firstJobbyUrl": "https://firstjobby.com/companies/rocketlab/hitl-engineer-i-rocket-lab-corporation-a82e31?utm_source=reddit",
-      "postedAt": "2026-11-30T18:43:15.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
