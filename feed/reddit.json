@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:22:03.315Z",
+  "generatedAt": "2026-12-01T10:34:35.534Z",
   "jobs": [
     {
       "id": "c4ce5413-b2ed-46d2-b26a-7b68f039b43f",
@@ -2884,7 +2884,7 @@
       "pay": null,
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Palestine-Rawabi/Software-Engineer--DOCA-Networking_JR2030579",
+      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Palestine-Rawabi/Software-Engineer--DOCA-Networking_JR2030579",
       "firstJobbyUrl": "https://firstjobby.com/companies/nvidiaorwd5ornvidiaexternalcareersite/software-engineer-doca-networking-nvidia-3541c2?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 2
@@ -4410,6 +4410,25 @@
       "notable": 2
     },
     {
+      "id": "82a7b12d-fa39-4e14-8a21-eef345f1f8d3",
+      "title": "Analyst / Associate, Assistant Relationship Manager - Japanese Corporates",
+      "company": "MUFG",
+      "place": "Singapore, Singapore",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/Singapore-Office-Marina-One/Analyst---Associate--Assistant-Relationship-Manager_10081092-WD",
+      "firstJobbyUrl": "https://firstjobby.com/companies/mufguborwd3ormufg-careers/analyst-associate-assistant-relationship-manager-japanese-corporates-mufg-d7d6b5?utm_source=reddit",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "8040fdff-274b-4955-8737-4bc673e9bfad",
       "title": "Technical Operations Associate",
       "company": "Abbott",
@@ -5297,7 +5316,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Mixed-Signal-Analog-Circuit-Designer--RDSS-Intern-_JR2030365",
+      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Taiwan-Taipei/Mixed-Signal-Analog-Circuit-Designer--RDSS-Intern-_JR2030365",
       "firstJobbyUrl": "https://firstjobby.com/companies/nvidiaorwd5ornvidiaexternalcareersite/mixed-signal-analog-circuit-designer-rdss-intern-nvidia-1d9e15?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 2
@@ -5453,6 +5472,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/mksinstorwd1ormkscareersasia/customer-engineer-mechanical-mks-instruments-de53e7?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "30abfc57-921b-4a64-a761-aa8b1db9a4b0",
+      "title": "Junior Software Engineer – Data Analytics & Insights",
+      "company": "NCR Atleos",
+      "place": "Dundee, United Kingdom",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "£30.0K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/SW-Engineer-III---Data-Analytics---Insights_R1153861-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/ncratleosorwd1orextnonusalteos/junior-software-engineer-data-analytics-and-insights-ncr-atleos-f2d3c2?utm_source=reddit",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "notable": 4
     },
     {
       "id": "302d746b-87b0-42ca-9dbd-bebf7fca9988",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/anavationllc/computer-network-defense-analyst-anavation-llc-4e19f6?utm_source=reddit",
       "postedAt": "2026-11-30T20:25:58.505Z",
       "notable": 5
-    },
-    {
-      "id": "dbe6a02c-08fa-4ca9-aa77-df7d855cd573",
-      "title": "Software Engineer, Super Intelligence",
-      "company": "SpaceX",
-      "place": "Palo Alto, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "us_person",
-      "pay": "$140.0K-$225.0K/yr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8959567002?gh_jid=8959567002",
-      "firstJobbyUrl": "https://firstjobby.com/companies/spacex/software-engineer-super-intelligence-spacex-33f4ff?utm_source=reddit",
-      "postedAt": "2026-11-30T20:25:42.000Z",
-      "notable": 4
-    },
-    {
-      "id": "16adf8a5-69f8-481b-9036-f58a380f1a42",
-      "title": "Growth Marketing, Inbound",
-      "company": "DepthFirst",
-      "place": "San Francisco, United States",
-      "category": "Marketing",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/depthfirst/5d4b5282-06ca-4a5d-9bdf-4baba7b9cab0",
-      "firstJobbyUrl": "https://firstjobby.com/companies/depthfirst/growth-marketing-inbound-depthfirst-2e4d73?utm_source=reddit",
-      "postedAt": "2026-11-30T20:25:14.625Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
