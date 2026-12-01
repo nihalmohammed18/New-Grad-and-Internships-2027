@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:36:04.142Z",
+  "generatedAt": "2026-12-01T15:48:12.897Z",
   "jobs": [
     {
       "id": "b434f204-8f8f-4909-aa6c-db72d528d575",
@@ -7672,7 +7672,7 @@
       "pay": null,
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://silabs.wd1.myworkdayjobs.com/SiliconLabsCareers/job/Hyderabad/Engineer-I---Infrastructure-Software_21184-1",
+      "applyUrl": "https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Hyderabad/Engineer-I---Infrastructure-Software_21184-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/silabsorwd1orsiliconlabscareers/engineer-i-infrastructure-software-silicon-labs-4a551b?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 2
@@ -8495,6 +8495,25 @@
       "notable": 4
     },
     {
+      "id": "d28abf1d-2209-46bc-9c75-44a4d8c88093",
+      "title": "Academic Content Support Staff",
+      "company": "Binus",
+      "place": "Jakarta, Indonesia",
+      "category": "Marketing",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://binus.wd3.myworkdayjobs.com/lifeatbinus/job/Jakarta/Academic-Content-Support-Staff_JR2026128749",
+      "firstJobbyUrl": "https://firstjobby.com/companies/binusorwd3orlifeatbinus/academic-content-support-staff-binus-1fece1?utm_source=reddit",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "d24b30f1-b9d5-48be-b40f-8d0dca7e9acd",
       "title": "Strategic Account Executive",
       "company": "Omnissa",
@@ -8605,6 +8624,25 @@
       "season": null,
       "applyUrl": "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Jakarta-Jakarta-Raya/Retrofit-Sales-Engineer_JR-13924",
       "firstJobbyUrl": "https://firstjobby.com/companies/tranetechnologiesorwd12ortranetechnologiescareers/retrofit-sales-engineer-trane-technologies-b77ac4?utm_source=reddit",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "d0494c94-815f-4859-bc9b-33d61655b79b",
+      "title": "Ekspert izobraževanja in usposabljanja (d/ž/m) / Training & Learning Operations Expert (d/f/m)",
+      "company": "Sandoz",
+      "place": "Ljubljana, Slovenia",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://sandoz.wd103.myworkdayjobs.com/Sandoz_Careers/job/Ljubljana-Sandoz/Ekspert-izobraevanja-in-usposabljanja--d--m----Training---Learning-Operations-Expert--d-f-m-_REQ-10033616",
+      "firstJobbyUrl": "https://firstjobby.com/companies/sandozorwd103orsandozcareers/ekspert-izobrazevanja-in-usposabljanja-dzm-training-and-learning-operations-expe-a6ee0e?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 2
     },
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/macdonald-miller/project-engineer-energy-and-sustainable-solutions-macdonald-miller-facility-solu-509e71?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 5
-    },
-    {
-      "id": "b4d4e432-a432-4214-ad83-980c275ba7e2",
-      "title": "Junior Workplace Engineer",
-      "company": "Sword Group",
-      "place": "Aberdeen, United Kingdom",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/EB24A7DEBE",
-      "firstJobbyUrl": "https://firstjobby.com/companies/sword-group/junior-workplace-engineer-sword-group-0acb44?utm_source=reddit",
-      "postedAt": "2026-12-01T00:00:00.000Z",
-      "notable": 3
-    },
-    {
-      "id": "b44f526b-1929-4d06-aa95-3d4766f02cca",
-      "title": "Office and Facility Coordinator",
-      "company": "Flowserve",
-      "place": "Budapest, Hungary",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://flowserve.wd1.myworkdayjobs.com/applied/job/Budapest-Hungary/Office-and-Facility-Coordinator_R-22203",
-      "firstJobbyUrl": "https://firstjobby.com/companies/flowserveorwd1orapplied/office-and-facility-coordinator-flowserve-f040f8?utm_source=reddit",
-      "postedAt": "2026-12-01T00:00:00.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
