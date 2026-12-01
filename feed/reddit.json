@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:35:14.729Z",
+  "generatedAt": "2026-12-01T14:43:51.438Z",
   "jobs": [
     {
       "id": "052d5b54-a9de-47c7-9ff8-01671c827a6b",
@@ -6899,6 +6899,25 @@
       "notable": 2
     },
     {
+      "id": "fc5cc051-ed99-4ff5-b253-a47e3fd80a86",
+      "title": "Analyst, Data Engineering",
+      "company": "Cardinal Health",
+      "place": "India",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/IND07/Analyst--Data-Engineering_20190398",
+      "firstJobbyUrl": "https://firstjobby.com/companies/cardinalhealthorwd1orext/analyst-data-engineering-cardinal-health-2850c0?utm_source=reddit",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "fbff5bb5-63ac-41aa-8bcf-b24b92252fc8",
       "title": "Student Support – Data Management, Liquid Markets Operations (60–80%)",
       "company": "LGT Capital Partners",
@@ -9287,7 +9306,7 @@
       "pay": "$30-$49/hr",
       "minYears": 1,
       "season": null,
-      "applyUrl": "https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Medical-Laboratory-Scientist_JR-116749-1",
+      "applyUrl": "https://brownhealth.wd12.myworkdayjobs.com/external_careers/job/Rhode-Island-Hospital/Medical-Laboratory-Scientist_JR-116749-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/brownhealthorwd12orexternalcareers/medical-laboratory-scientist-brown-university-health-9eae4f?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 4
@@ -9407,6 +9426,25 @@
       "notable": 3
     },
     {
+      "id": "a77ac91f-97a0-4567-b311-2db91684a85f",
+      "title": "Master Data Analyst",
+      "company": "Victaulic",
+      "place": "Dubai, United Arab Emirates",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://victaulic.wd1.myworkdayjobs.com/victaulic_careers/job/Dubai-United-Arab-Emrates/Master-Data-Analyst_R0006535-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/victaulicorwd1orvictauliccareers/master-data-analyst-victaulic-ce951a?utm_source=reddit",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "a702f37e-1732-4b7e-9a40-1ca31e6f6d84",
       "title": "Order Management Analyst",
       "company": "Acquire BPO",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/abbottorwd5orabbottcareers/qara-specialist-abbott-783ed9?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 3
-    },
-    {
-      "id": "a604c74d-fd15-46bd-a855-0533cd60f2be",
-      "title": "Backend Engineer Intern (AI Agent)",
-      "company": "LIGHTSPEED STUDIOS",
-      "place": "Singapore",
-      "category": "Engineering",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Backend-Engineer-Intern--AI-Agent-_R108442",
-      "firstJobbyUrl": "https://firstjobby.com/companies/tencentorwd1ortencentcareers/backend-engineer-intern-ai-agent-lightspeed-studios-4064dd?utm_source=reddit",
-      "postedAt": "2026-12-01T00:00:00.000Z",
-      "notable": 2
-    },
-    {
-      "id": "a4e4b707-b800-400f-a1f4-2bd928df8144",
-      "title": "Sales Pipeline & Deal Support Apprentice",
-      "company": "Genesys",
-      "place": "Paris, France",
-      "category": "Sales",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": "January 2027",
-      "applyUrl": "https://genesys.wd1.myworkdayjobs.com/Genesys/job/Paris-France/Sales-Pipeline---Deal-Support-Apprentice_JR113175",
-      "firstJobbyUrl": "https://firstjobby.com/companies/genesysorwd1orgenesys/sales-pipeline-and-deal-support-apprentice-genesys-431f67?utm_source=reddit",
-      "postedAt": "2026-12-01T00:00:00.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
