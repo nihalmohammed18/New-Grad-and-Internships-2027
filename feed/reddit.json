@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:47:43.343Z",
+  "generatedAt": "2026-12-01T04:59:51.788Z",
   "jobs": [
     {
       "id": "15b9f97c-2b1d-4d9d-98d0-f40dc3cd7dac",
@@ -667,6 +667,25 @@
       "notable": 2
     },
     {
+      "id": "b8351847-f9d9-4a13-8d85-477616464cf8",
+      "title": "System Implementation Specialist",
+      "company": "Theapexgroup",
+      "place": "Serbia",
+      "category": "Customer Support",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://theapexgroup.wd3.myworkdayjobs.com/apexgroupcareers/job/Belgrade/System-Implementation-Specialist_JR-0027887",
+      "firstJobbyUrl": "https://firstjobby.com/companies/theapexgrouporwd3orapexgroupcareers/system-implementation-specialist-theapexgroup-40939e?utm_source=reddit",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "b5fe9c7d-e041-4181-b6ec-b3527bbd8b42",
       "title": "Intern - Logistics",
       "company": "Thermo Fisher Scientific",
@@ -929,6 +948,25 @@
       "season": null,
       "applyUrl": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Bengaluru-IN/Engineer-Software-Testing_R00271602-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/magnaorwd3ormagna/engineer-software-testing-magna-c5735c?utm_source=reddit",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "835795a4-5a89-465d-8f1e-882a78c1f2d7",
+      "title": "Customer Service Executive",
+      "company": "Theapexgroup",
+      "place": "Wellington, New Zealand",
+      "category": "Customer Support",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://theapexgroup.wd3.myworkdayjobs.com/apexgroupcareers/job/Wellington/Customer-Service-Executive_JR-0026702",
+      "firstJobbyUrl": "https://firstjobby.com/companies/theapexgrouporwd3orapexgroupcareers/customer-service-executive-theapexgroup-46dc41?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 2
     },
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/wavestone1/ai-for-software-cloud-and-operations-stage-de-fin-detudes-hf-wavestone-f0ca8b?utm_source=reddit",
       "postedAt": "2026-11-30T16:22:55.662Z",
       "notable": 3
-    },
-    {
-      "id": "6c27227b-ef6e-485a-b5b0-a9618354f2fb",
-      "title": "AI Strategy and Governance - Stage de fin d'études (H/F)",
-      "company": "Wavestone",
-      "place": "Puteaux, France",
-      "category": "Data",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Wavestone1/744000164349354",
-      "firstJobbyUrl": "https://firstjobby.com/companies/wavestone1/ai-strategy-and-governance-stage-de-fin-detudes-hf-wavestone-351e5e?utm_source=reddit",
-      "postedAt": "2026-11-30T16:22:49.997Z",
-      "notable": 3
-    },
-    {
-      "id": "fc5b6bfc-71ce-4a34-bf28-0ee7f1472910",
-      "title": "Account Executive, B2B Tech",
-      "company": "Interdependence",
-      "place": "Remote",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/interdependence/jobs/5496434008",
-      "firstJobbyUrl": "https://firstjobby.com/companies/interdependence/account-executive-b2b-tech-interdependence-bd0a46?utm_source=reddit",
-      "postedAt": "2026-11-30T16:21:06.000Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
