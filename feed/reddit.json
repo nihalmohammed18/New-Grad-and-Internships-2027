@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:21:56.752Z",
+  "generatedAt": "2026-12-01T07:33:15.831Z",
   "jobs": [
     {
       "id": "0f78ce80-133a-48fe-a3eb-7d1956b6e7b1",
@@ -40,6 +40,25 @@
       "notable": 3
     },
     {
+      "id": "7d8368ea-1ff5-4cc2-89e4-6e0541a9efc5",
+      "title": "Account Manager",
+      "company": "Zeller",
+      "place": "Melbourne, Australia",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://jobs.lever.co/Zeller/eaa956ff-eb34-4d3c-b295-09b78558de9c",
+      "firstJobbyUrl": "https://firstjobby.com/companies/zeller/account-manager-zeller-dbc07c?utm_source=reddit",
+      "postedAt": "2026-12-01T05:20:42.152Z",
+      "notable": 1
+    },
+    {
       "id": "c73c3e57-bbd2-43df-b0c9-55f45f37f766",
       "title": "Product Marketing Intern, Indices and Syntax Direct",
       "company": "Syntax",
@@ -76,6 +95,44 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/boschgroup/sxbsv-vn-embedded-android-intern-bosch-group-f211e6?utm_source=reddit",
       "postedAt": "2026-12-01T05:01:33.522Z",
       "notable": 3
+    },
+    {
+      "id": "4cbb7e94-cbc1-477f-aab5-fdc480d4daaa",
+      "title": "Account Manager - Retention",
+      "company": "Myob 2",
+      "place": "Sydney, Australia",
+      "category": "Sales",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.lever.co/myob-2/e83d7c48-65c9-4f58-bd42-33ca75040001",
+      "firstJobbyUrl": "https://firstjobby.com/companies/myob-2/account-manager-retention-myob-2-7c88c2?utm_source=reddit",
+      "postedAt": "2026-12-01T04:55:23.106Z",
+      "notable": 3
+    },
+    {
+      "id": "1506328c-ea06-493c-92c8-459a472bab3d",
+      "title": "Offline CB Ops Associate- Noida",
+      "company": "Paytm Payments",
+      "place": "Noida, India",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 0,
+      "season": null,
+      "applyUrl": "https://jobs.lever.co/paytmpayments/25d976e9-283a-4880-8f65-82b2f0eeda8a",
+      "firstJobbyUrl": "https://firstjobby.com/companies/paytmpayments/offline-cb-ops-associate-noida-paytm-payments-d1fd14?utm_source=reddit",
+      "postedAt": "2026-12-01T04:47:25.401Z",
+      "notable": 2
     },
     {
       "id": "735ae0ea-8c0b-4717-ae86-f600d0fcf82a",
@@ -6095,10 +6152,10 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Enero/6000000001616379-hotwire-pr-account-manager",
+      "applyUrl": "https://jobs.smartrecruiters.com/Enero/6000000001616379",
       "firstJobbyUrl": "https://firstjobby.com/companies/enero/hotwire-pr-account-manager-enero-7f817a?utm_source=reddit",
       "postedAt": "2026-11-30T20:55:50.219Z",
-      "notable": 3
+      "notable": 1
     },
     {
       "id": "1c99c982-5158-4f9b-89f0-aeb572b84320",
@@ -7672,7 +7729,7 @@
       "pay": null,
       "minYears": 1,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/SibyllineLtd/744000164384654-embedded-security-operations-center-operator",
+      "applyUrl": "https://jobs.smartrecruiters.com/sibyllineltd/744000164384654",
       "firstJobbyUrl": "https://firstjobby.com/companies/sibyllineltd/embedded-security-operations-center-operator-sibylline-ltd-e54d0b?utm_source=reddit",
       "postedAt": "2026-11-30T19:33:40.359Z",
       "notable": 3
@@ -8571,25 +8628,6 @@
       "notable": 5
     },
     {
-      "id": "b03d2adb-65dc-4803-8bbc-a5a08b424ef9",
-      "title": "Embedded Security Operator",
-      "company": "Sibylline Ltd",
-      "place": "Los Angeles, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/SibyllineLtd/744000164376363-embedded-security-operator-",
-      "firstJobbyUrl": "https://firstjobby.com/companies/sibyllineltd/embedded-security-operator-sibylline-ltd-3d8149?utm_source=reddit",
-      "postedAt": "2026-11-30T18:39:10.255Z",
-      "notable": 3
-    },
-    {
       "id": "49f5758a-3c84-4f2a-8722-163b0d79824c",
       "title": "Bilingual Strategic Cuisines Account Executive (Spanish) - North Bay, CA",
       "company": "Toast",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/equipmentsharecom/territory-account-manager-equipmentshare-76dbd0?utm_source=reddit",
       "postedAt": "2026-11-30T17:57:53.000Z",
       "notable": 5
-    },
-    {
-      "id": "b311c431-b495-4dab-be5e-3db7270ee09a",
-      "title": "Help Desk Technician- Arizona or Texas",
-      "company": "Davis Technology Management",
-      "place": "Remote from United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$50.0K-$60.0K/yr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/davistechnologymanagement/c79a994f-8d21-4076-bdda-f6b16fd24937",
-      "firstJobbyUrl": "https://firstjobby.com/companies/davistechnologymanagement/help-desk-technician-arizona-or-texas-davis-technology-management-f1f5a2?utm_source=reddit",
-      "postedAt": "2026-11-30T17:57:44.880Z",
-      "notable": 3
-    },
-    {
-      "id": "3733c3f1-d249-4adb-9175-ca9594f4f054",
-      "title": "Sample Receiving Technician, Eurofins Environment Testing, New Hampshire",
-      "company": "Eurofins",
-      "place": "Concord, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": "wont_sponsor",
-      "citizenship": "none",
-      "pay": "$21-$22/hr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Eurofins/744000164371239",
-      "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/sample-receiving-technician-eurofins-environment-testing-new-hampshire-eurofins-3e9ef9?utm_source=reddit",
-      "postedAt": "2026-11-30T17:57:37.108Z",
-      "notable": 6
     }
   ],
   "fakeEntryLevel": {
