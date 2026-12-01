@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:31:43.730Z",
+  "generatedAt": "2026-12-01T14:35:14.729Z",
   "jobs": [
     {
       "id": "052d5b54-a9de-47c7-9ff8-01671c827a6b",
@@ -7488,6 +7488,25 @@
       "notable": 2
     },
     {
+      "id": "e8c110ec-dcc1-4c52-b416-de214e91e775",
+      "title": "Account Manager Construction Dendermonde",
+      "company": "Bernergroup",
+      "place": "Lanaken, Belgium",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://bernergroup.wd3.myworkdayjobs.com/Careers_Berner_Group/job/Lanaken-Belgium/Account-Manager-Construction-Dendermonde_JR00005613",
+      "firstJobbyUrl": "https://firstjobby.com/companies/bernergrouporwd3orcareersbernergroup/account-manager-construction-dendermonde-bernergroup-07bc1c?utm_source=reddit",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "e895bf85-3948-42ae-9dfa-d814926f9636",
       "title": "Safety Engineer",
       "company": "Ecolab",
@@ -9479,25 +9498,6 @@
       "season": "January 2027",
       "applyUrl": "https://genesys.wd1.myworkdayjobs.com/Genesys/job/Paris-France/Sales-Pipeline---Deal-Support-Apprentice_JR113175",
       "firstJobbyUrl": "https://firstjobby.com/companies/genesysorwd1orgenesys/sales-pipeline-and-deal-support-apprentice-genesys-431f67?utm_source=reddit",
-      "postedAt": "2026-12-01T00:00:00.000Z",
-      "notable": 2
-    },
-    {
-      "id": "a4924bad-ed34-4b18-b766-7958dd74426d",
-      "title": "Engineer Gearset Design",
-      "company": "Magna",
-      "place": "Bengaluru, India",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://magna.wd3.myworkdayjobs.com/Magna/job/Bengaluru-IN/Engineer-Gearset-Design_R00271067",
-      "firstJobbyUrl": "https://firstjobby.com/companies/magnaorwd3ormagna/engineer-gearset-design-magna-dd849c?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 2
     }
