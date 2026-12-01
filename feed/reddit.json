@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T07:45:52.343Z",
+  "generatedAt": "2026-12-01T07:51:06.903Z",
   "jobs": [
     {
       "id": "f6eddc6e-54c4-43d2-a771-8f7421cb8d3e",
@@ -2810,6 +2810,25 @@
       "season": null,
       "applyUrl": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Jiangsu-China/Scientist_R-01375445",
       "firstJobbyUrl": "https://firstjobby.com/companies/thermofisherorwd5orthermofishercareers/scientist-thermo-fisher-scientific-c5d133?utm_source=reddit",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "9042e887-3793-4442-8708-a1a2ca5d3e58",
+      "title": "Total Customer Satisfaction Engineer",
+      "company": "Nissan",
+      "place": "Smyrna, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Smyrna-Tennessee---United-States-of-America/Total-Customer-Satisfaction-Engineer_R00216508",
+      "firstJobbyUrl": "https://firstjobby.com/companies/allianceorwd3ornissanjobs/total-customer-satisfaction-engineer-nissan-79929c?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 2
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://www.carvana.com/careers/apply?gh_jid=8420603",
       "firstJobbyUrl": "https://firstjobby.com/companies/carvana/customer-support-specialist-carvana-dd5d63?utm_source=reddit",
       "postedAt": "2026-11-30T18:10:04.000Z",
-      "notable": 6
-    },
-    {
-      "id": "2c748f83-abb4-4bf3-ba23-bb5d43f0b921",
-      "title": "Customer Service Representative / Customer Advocate",
-      "company": "Carvana",
-      "place": "Tempe, United States",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": "wont_sponsor",
-      "citizenship": "none",
-      "pay": "$20/hr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://www.carvana.com/careers/apply?gh_jid=8420602",
-      "firstJobbyUrl": "https://firstjobby.com/companies/carvana/customer-service-representative-customer-advocate-carvana-be1bfc?utm_source=reddit",
-      "postedAt": "2026-11-30T18:10:03.000Z",
       "notable": 6
     }
   ],
