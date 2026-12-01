@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:49:25.748Z",
+  "generatedAt": "2026-12-01T13:00:48.308Z",
   "jobs": [
     {
       "id": "5c501b8c-eb58-4d1c-a62c-e1e166791b3e",
@@ -6082,6 +6082,25 @@
       "notable": 2
     },
     {
+      "id": "dad7c2b5-decd-4beb-93e4-09d5d5b05e57",
+      "title": "Sales Specialist (Swedish/English Speaking)",
+      "company": "The Collecting Group",
+      "place": "Stockholm, Sweden",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/7F0BA16212",
+      "firstJobbyUrl": "https://firstjobby.com/companies/the-collecting-group/sales-specialist-swedishenglish-speaking-the-collecting-group-cce936?utm_source=reddit",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "notable": 1
+    },
+    {
       "id": "d970f0f4-ce9e-49f3-83a8-a2b50aa02762",
       "title": "Lead Generation Platform Engineering Intern",
       "company": "Johnson Controls",
@@ -6384,6 +6403,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/thermofisherorwd5orthermofishercareers/assoc-scientist-thermo-fisher-scientific-9a7ebd?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "c7037744-b141-479d-b0fa-690f2c25eb1b",
+      "title": "Junior Sales Specialist",
+      "company": "The Collecting Group",
+      "place": "London, United Kingdom",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/556A2D8A25",
+      "firstJobbyUrl": "https://firstjobby.com/companies/the-collecting-group/junior-sales-specialist-the-collecting-group-51f24d?utm_source=reddit",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "notable": 1
     },
     {
       "id": "c6d425e9-d51e-470d-aed9-2cbcd60bcb41",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/iheartmediaorwd5orexternalihm/b2b-marketing-events-and-content-intern-iheartmedia-23adf5?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 4
-    },
-    {
-      "id": "55139ca7-9b0d-4ff4-ab38-53d461e91a1f",
-      "title": "Home Security Camera Owner - Freelance Video Contributor",
-      "company": "Mindrift",
-      "place": "Remote from United States",
-      "category": "Engineering",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/B4779B4166",
-      "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/home-security-camera-owner-freelance-video-contributor-mindrift-96fc60?utm_source=reddit",
-      "postedAt": "2026-12-01T00:00:00.000Z",
-      "notable": 3
-    },
-    {
-      "id": "5425a56b-7dc7-4cc9-bd3f-7384aa3206d8",
-      "title": "Associate Global Product Manager (m/w/d)",
-      "company": "Interface",
-      "place": "Germany",
-      "category": "Product",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://interface.wd1.myworkdayjobs.com/interface/job/Weinheim/Associate-Global-Product-Manager--m-w-d-_R4379",
-      "firstJobbyUrl": "https://firstjobby.com/companies/interfaceorwd1orinterface/associate-global-product-manager-mwd-interface-de3ed4?utm_source=reddit",
-      "postedAt": "2026-12-01T00:00:00.000Z",
-      "notable": 0
     }
   ],
   "fakeEntryLevel": {
