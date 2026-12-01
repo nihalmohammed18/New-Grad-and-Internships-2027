@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:33:08.374Z",
+  "generatedAt": "2026-12-01T15:36:04.142Z",
   "jobs": [
     {
       "id": "b434f204-8f8f-4909-aa6c-db72d528d575",
@@ -8381,6 +8381,25 @@
       "notable": 1
     },
     {
+      "id": "da688cff-5f3e-4872-a705-b5a098d99476",
+      "title": "Product Sales Representative 2",
+      "company": "Smith+Nephew",
+      "place": "Westville, South Africa",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://smithnephew.wd5.myworkdayjobs.com/External/job/ZAF---Westville/Product-Sales-Representative-2_R93290",
+      "firstJobbyUrl": "https://firstjobby.com/companies/smithnepheworwd5orexternal/product-sales-representative-2-smithnephew-28fb68?utm_source=reddit",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "d970f0f4-ce9e-49f3-83a8-a2b50aa02762",
       "title": "Lead Generation Platform Engineering Intern",
       "company": "Johnson Controls",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/flowserveorwd1orapplied/office-and-facility-coordinator-flowserve-f040f8?utm_source=reddit",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "notable": 2
-    },
-    {
-      "id": "b3ab8b74-b29b-422f-ab89-d67a18ff9dc3",
-      "title": "Home Security Camera Owner - Freelance Video Contributor",
-      "company": "Mindrift",
-      "place": "Remote from United States",
-      "category": "Engineering",
-      "jobType": "freelance",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$3/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/FD86ADF011",
-      "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/home-security-camera-owner-freelance-video-contributor-mindrift-fa7993?utm_source=reddit",
-      "postedAt": "2026-12-01T00:00:00.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
