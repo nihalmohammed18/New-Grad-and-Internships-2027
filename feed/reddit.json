@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:41:39.099Z",
+  "generatedAt": "2026-12-02T07:51:54.281Z",
   "jobs": [
     {
       "id": "a51268bb-f264-4e8e-bf05-0cefce07b737",
@@ -1864,6 +1864,25 @@
       "notable": 2
     },
     {
+      "id": "fab082f2-a6e3-4649-98c2-d7ef9411fe4d",
+      "title": "Assistant Community Manager - Tradition at Stonewater",
+      "company": "Greystar",
+      "place": "Cary, United States",
+      "category": "Marketing",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$21-$23/hr",
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://greystar.wd1.myworkdayjobs.com/External/job/Tradition-at-Stonewater-Cary-NC/Assistant-Community-Manager---Tradition-at-Stonewater_R1226_0207654",
+      "firstJobbyUrl": "https://firstjobby.com/companies/greystarorwd1orexternal/assistant-community-manager-tradition-at-stonewater-greystar-1fa8a4?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 4
+    },
+    {
       "id": "f9f318e6-de79-417f-a03f-6556dfb1e2c1",
       "title": "Research Analyst Specialist - Survey Research and Compliance Reporting Specialist",
       "company": "Metro State University",
@@ -3551,6 +3570,25 @@
       "season": null,
       "applyUrl": "https://ingredion.wd1.myworkdayjobs.com/IngredionCareers/job/Kuala-Lumpur-SSC/Learning-Services-Analyst--E-Learning-Developer-_Req-40650",
       "firstJobbyUrl": "https://firstjobby.com/companies/ingredionorwd1oringredioncareers/learning-services-analyst-e-learning-developer-ingredion-42a305?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "452accbb-1230-452e-af18-1dfad3e181e0",
+      "title": "Talent Branding Intern",
+      "company": "Guidewire",
+      "place": "Bangalore, India",
+      "category": "Marketing",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://wd5.myworkdaysite.com/recruiting/guidewire/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361",
+      "firstJobbyUrl": "https://firstjobby.com/companies/guidewireorwd5orexternal/talent-branding-intern-guidewire-ebfd08?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
     },
@@ -9461,44 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/getfivestar/f1c5207b-328d-4251-a080-a153da438e06",
       "firstJobbyUrl": "https://firstjobby.com/companies/getfivestar/healthcare-customer-service-representative-getfivestar-328cde?utm_source=reddit",
       "postedAt": "2026-12-01T17:24:47.714Z",
-      "notable": 5
-    },
-    {
-      "id": "f8221571-bd69-4ca7-bfdf-c1aaabe85305",
-      "title": "Healthcare Customer Service Representative",
-      "company": "Getfivestar",
-      "place": "Remote from United States",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$14/hr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/getfivestar/cbfe47aa-1521-4045-80cb-e4557b70fd55",
-      "firstJobbyUrl": "https://firstjobby.com/companies/getfivestar/healthcare-customer-service-representative-getfivestar-a4baad?utm_source=reddit",
-      "postedAt": "2026-12-01T17:24:08.151Z",
-      "notable": 5
-    },
-    {
-      "id": "640265e9-d454-40bd-bab1-98f6f9b116b8",
-      "title": "Healthcare Customer Service Representative",
-      "company": "Getfivestar",
-      "place": "Remote from United States",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$14/hr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/getfivestar/b69466f5-5cec-45dd-a93d-9f258373d336",
-      "firstJobbyUrl": "https://firstjobby.com/companies/getfivestar/healthcare-customer-service-representative-getfivestar-023bea?utm_source=reddit",
-      "postedAt": "2026-12-01T17:22:36.002Z",
       "notable": 5
     }
   ],
