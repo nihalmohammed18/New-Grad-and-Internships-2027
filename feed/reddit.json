@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:48:03.957Z",
+  "generatedAt": "2026-12-02T13:51:57.618Z",
   "jobs": [
     {
       "id": "50f6e79d-c8ce-4224-a74c-da425c6fc98c",
@@ -5664,6 +5664,25 @@
       "notable": 2
     },
     {
+      "id": "e1d64317-7b4a-4da4-afd9-a0e423ea77af",
+      "title": "Account Manager",
+      "company": "Howdens",
+      "place": "Cheltenham, United Kingdom",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://howdenjoinerylimited.wd103.myworkdayjobs.com/HowdensCareers/job/Cheltenham-Gloucestershire-United-Kingdom/Territory-Representative_JR4224",
+      "firstJobbyUrl": "https://firstjobby.com/companies/howdenjoinerylimitedorwd103orhowdenscareers/account-manager-howdens-da848b?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 3
+    },
+    {
       "id": "e11f7d82-f4f2-4358-a230-bc9316722523",
       "title": "Data Engineer",
       "company": "Barclays",
@@ -6099,6 +6118,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/hunt-st/customer-service-ecommerce-support-assistant-012-606-hunt-st-685c21?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "d03bcaa7-32f7-433e-8cd7-e39de7f48261",
+      "title": "PC Software Engineer",
+      "company": "Halma",
+      "place": "United Kingdom",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://halma.wd3.myworkdayjobs.com/Halma/job/Barnsley/PC-Software-Engineer_JR26_001274",
+      "firstJobbyUrl": "https://firstjobby.com/companies/halmaorwd3orhalma/pc-software-engineer-halma-a7b121?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "d021213c-ebc8-441a-9c90-9ff60a63b1ec",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/fourseasonsorwd3orsearch/technology-innovation-and-data-officer-four-seasons-b3fb30?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 3
-    },
-    {
-      "id": "491a4a25-b5a4-442d-9d8e-0e5f1fd96221",
-      "title": "Account Executive",
-      "company": "UPS",
-      "place": "Australia",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://hcmportal.wd5.myworkdayjobs.com/Search/job/AU---BOTANY-AUPBO/Account-Executive_R26044792",
-      "firstJobbyUrl": "https://firstjobby.com/companies/hcmportalorwd5orsearch/account-executive-ups-b269ed?utm_source=reddit",
-      "postedAt": "2026-12-02T00:00:00.000Z",
-      "notable": 2
-    },
-    {
-      "id": "47ee5681-4e28-4373-9cf1-591085e9b740",
-      "title": "MIS Coordinator",
-      "company": "JLL",
-      "place": "Gurugram, India",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Gurugram-HR/MIS-Coordinator_REQ552634",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jllorwd1orjllcareers/mis-coordinator-jll-2ac108?utm_source=reddit",
-      "postedAt": "2026-12-02T00:00:00.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
