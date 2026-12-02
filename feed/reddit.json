@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:58:42.810Z",
+  "generatedAt": "2026-12-02T08:08:38.516Z",
   "jobs": [
     {
       "id": "a51268bb-f264-4e8e-bf05-0cefce07b737",
@@ -1978,6 +1978,25 @@
       "notable": 2
     },
     {
+      "id": "ef6687dc-8960-4cb4-825f-03f82af722ad",
+      "title": "Associate Program Manager, Continuous Improvement",
+      "company": "Epiq",
+      "place": "Hyderabad, India",
+      "category": "Product",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://epiqsystems.wd503.myworkdayjobs.com/Epiq_Careers/job/IND-Hyderabad-Sohini-Tech-Park-3rd-Floor-Financial-District/Associate-Program-Manager--Continuous-Improvement_R0035491",
+      "firstJobbyUrl": "https://firstjobby.com/companies/epiqsystemsorwd503orepiqcareers/associate-program-manager-continuous-improvement-epiq-8d47ce?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "edf45420-0aca-49a1-8305-cf7bcdd59d8b",
       "title": "Junior Engineer - Power electronics, Testing and Validation",
       "company": "Ohmium",
@@ -3705,6 +3724,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/synechronorwd1orsynechroncareers/api-software-engineer-with-pyspark-scala-synechron-6630d5?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 4
+    },
+    {
+      "id": "394caead-6e85-49ee-a2ec-c0e445b43e74",
+      "title": "Global Service Desk Analyst",
+      "company": "Theapexgroup",
+      "place": "Pune, India",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://theapexgroup.wd3.myworkdayjobs.com/apexgroupcareers/job/Pune---East/Global-Service-Desk-Analyst_JR-0023846",
+      "firstJobbyUrl": "https://firstjobby.com/companies/theapexgrouporwd3orapexgroupcareers/global-service-desk-analyst-theapexgroup-1f14e1?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "3939c92c-974e-4390-8160-41b0dc188da9",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/captiveaire/technical-sales-and-field-service-engineer-captiveaire-0ea393?utm_source=reddit",
       "postedAt": "2026-12-01T17:29:35.000Z",
       "notable": 6
-    },
-    {
-      "id": "6eb630ff-cb3c-4324-ac32-27801d1b641c",
-      "title": "Full Stack Engineer, Demos - R&D",
-      "company": "Quantexa",
-      "place": "London, United Kingdom",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/quantexa/da14010e-585f-416c-a3ac-8f5919d59fe0",
-      "firstJobbyUrl": "https://firstjobby.com/companies/quantexa/full-stack-engineer-demos-randd-quantexa-5ecfa2?utm_source=reddit",
-      "postedAt": "2026-12-01T17:27:46.178Z",
-      "notable": 1
-    },
-    {
-      "id": "b58b9093-513d-47d1-8cc6-427c461544dd",
-      "title": "Junior Analyst, Sales Operations",
-      "company": "Vestwell",
-      "place": "New York, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$55.0K-$65.0K/yr",
-      "minYears": 0,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/vestwell/jobs/8217064003",
-      "firstJobbyUrl": "https://firstjobby.com/companies/vestwell/junior-analyst-sales-operations-vestwell-e5ff11?utm_source=reddit",
-      "postedAt": "2026-12-01T17:27:26.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
