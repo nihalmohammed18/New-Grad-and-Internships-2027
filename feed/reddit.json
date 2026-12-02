@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:45:28.171Z",
+  "generatedAt": "2026-12-02T06:51:33.599Z",
   "jobs": [
     {
       "id": "0b3f7a6b-049d-48d4-b127-00f685d3c633",
@@ -382,6 +382,25 @@
       "notable": 4
     },
     {
+      "id": "cec286c7-1031-4efb-8cfc-d29cffd268cf",
+      "title": "Workstation Design Technician",
+      "company": "1X",
+      "place": "San Carlos, United States",
+      "category": "Design",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$28-$36/hr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/1x/a0e3ffb0-4868-4a9b-bc88-3fb180706a9d",
+      "firstJobbyUrl": "https://firstjobby.com/companies/1x/workstation-design-technician-1x-50afd0?utm_source=reddit",
+      "postedAt": "2026-12-02T05:47:06.448Z",
+      "notable": 5
+    },
+    {
       "id": "9ea42c33-c48a-4eb5-858c-50532a9d6fd6",
       "title": "AI Tutor, Biology - Temporary",
       "company": "SpaceX_Global",
@@ -475,6 +494,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/spacexglobal/ai-tutor-applied-math-temporary-spacexglobal-97741e?utm_source=reddit",
       "postedAt": "2026-12-02T05:38:03.000Z",
       "notable": 4
+    },
+    {
+      "id": "6a8844e9-4d4e-461e-85bc-b68695bf9136",
+      "title": "People Operations Coordinator",
+      "company": "1X",
+      "place": "San Carlos, United States",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$80.0K-$110.0K/yr",
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/1x/903dab29-308e-4138-b168-02dc81ca8363",
+      "firstJobbyUrl": "https://firstjobby.com/companies/1x/people-operations-coordinator-1x-052f73?utm_source=reddit",
+      "postedAt": "2026-12-02T05:13:51.770Z",
+      "notable": 5
     },
     {
       "id": "25fd3cfe-96fb-4113-b821-046aabbe27d4",
@@ -5285,7 +5323,7 @@
     },
     {
       "id": "c792c7a0-16c1-4f2a-b275-3b338558d527",
-      "title": "Inside Sales Representative (Remote)",
+      "title": "Inside Sales Representative",
       "company": "Trace3",
       "place": "Remote from United States",
       "category": "Sales",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/materials-analyst-tem-eurofins-52b0fc?utm_source=reddit",
       "postedAt": "2026-12-01T16:57:37.386Z",
       "notable": 3
-    },
-    {
-      "id": "ca482f28-3f72-4de2-9efe-cc20a5549965",
-      "title": "Account Manager I",
-      "company": "ZoomInfo Technologies LLC",
-      "place": "Bethesda, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$70.0K-$78.0K/yr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://www.zoominfo.com/careers?gh_jid=8967100002",
-      "firstJobbyUrl": "https://firstjobby.com/companies/zoominfo/account-manager-i-zoominfo-technologies-llc-d43b97?utm_source=reddit",
-      "postedAt": "2026-12-01T16:56:09.000Z",
-      "notable": 5
-    },
-    {
-      "id": "7cc112f7-f5f6-4ac9-90b2-0767900d97f6",
-      "title": "Healthcare Customer Service Representative",
-      "company": "Getfivestar",
-      "place": "Remote from United States",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$14/hr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/getfivestar/64e82b70-1762-44da-be67-9adbec1fcd77",
-      "firstJobbyUrl": "https://firstjobby.com/companies/getfivestar/healthcare-customer-service-representative-getfivestar-19972d?utm_source=reddit",
-      "postedAt": "2026-12-01T16:55:42.297Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
