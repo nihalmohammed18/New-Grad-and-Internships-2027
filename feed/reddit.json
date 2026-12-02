@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:13:19.820Z",
+  "generatedAt": "2026-12-02T08:17:17.006Z",
   "jobs": [
     {
       "id": "a51268bb-f264-4e8e-bf05-0cefce07b737",
@@ -8590,6 +8590,25 @@
       "notable": 5
     },
     {
+      "id": "bb4167e0-0616-4327-b94b-6178bcb92835",
+      "title": "Part-Time Customer Support Agent",
+      "company": "Finch Care",
+      "place": "Remote from United States",
+      "category": "Customer Support",
+      "jobType": "part-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/finch/182aa334-6953-45b2-ab02-82b6cf2e5f80",
+      "firstJobbyUrl": "https://firstjobby.com/companies/finch-ashby/part-time-customer-support-agent-finch-care-e1971c?utm_source=reddit",
+      "postedAt": "2026-12-01T18:25:43.498Z",
+      "notable": 1
+    },
+    {
       "id": "5b065782-ef1e-4dee-8df9-0a015d652008",
       "title": "Process Engineering Co-op",
       "company": "Veolia",
@@ -8739,6 +8758,25 @@
       "applyUrl": "https://jobs.smartrecruiters.com/AWPSafety/744000164627579",
       "firstJobbyUrl": "https://firstjobby.com/companies/awpsafety/operations-administrator-awp-safety-f4b4de?utm_source=reddit",
       "postedAt": "2026-12-01T18:18:00.033Z",
+      "notable": 3
+    },
+    {
+      "id": "54db8e22-a576-4004-a2e9-3d890a7c76ba",
+      "title": "Operations & People Associate (Part-Time)",
+      "company": "GoLinks",
+      "place": "San Jose, United States",
+      "category": "Operations",
+      "jobType": "part-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$20/hr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/golinks/cd362a01-a672-4e2d-86ea-fb9b52d390b1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/golinks/operations-and-people-associate-part-time-golinks-20d578?utm_source=reddit",
+      "postedAt": "2026-12-01T18:17:37.715Z",
       "notable": 3
     },
     {
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/klaviyo/sales-open-house-customer-growth-account-executives-1217-klaviyo-adbd2a?utm_source=reddit",
       "postedAt": "2026-12-01T17:40:05.000Z",
       "notable": 5
-    },
-    {
-      "id": "8717bf14-e593-4e9a-bad8-842a12d10963",
-      "title": "Electromechanical Engineer, Aircraft",
-      "company": "Anduril Industries",
-      "place": "Costa Mesa, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$101.0K-$175.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5308852007?gh_jid=5308852007",
-      "firstJobbyUrl": "https://firstjobby.com/companies/andurilindustries/electromechanical-engineer-aircraft-anduril-industries-c26c1f?utm_source=reddit",
-      "postedAt": "2026-12-01T17:39:38.000Z",
-      "notable": 5
-    },
-    {
-      "id": "70f4a475-8505-4f32-9be9-a7ca6b41baa6",
-      "title": "Customer Support Specialist",
-      "company": "Jobgether",
-      "place": "Remote from Brazil",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/2b333e34-d29f-45f1-a21c-7a568bdcea2c",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/customer-support-specialist-jobgether-2322b8?utm_source=reddit",
-      "postedAt": "2026-12-01T17:35:51.046Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
