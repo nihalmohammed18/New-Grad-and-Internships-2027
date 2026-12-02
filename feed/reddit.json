@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:12:44.676Z",
+  "generatedAt": "2026-12-02T14:20:12.252Z",
   "jobs": [
     {
       "id": "50f6e79d-c8ce-4224-a74c-da425c6fc98c",
@@ -4258,6 +4258,25 @@
       "notable": 3
     },
     {
+      "id": "1150d207-946d-41bf-a062-1b97cc42cb9c",
+      "title": "Data Engineer Backend",
+      "company": "Flagler Health",
+      "place": "NYC, United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$150.0K-$190.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/flaglerhealth/5ff01047-f43d-48e3-8ef5-65020e096399",
+      "firstJobbyUrl": "https://firstjobby.com/companies/flaglerhealth/data-engineer-backend-flagler-health-bcf4c7?utm_source=reddit",
+      "postedAt": "2026-12-02T01:30:42.414Z",
+      "notable": 3
+    },
+    {
       "id": "384d66c8-27fc-4b64-aeb1-b59159432974",
       "title": "Design Engineer",
       "company": "Method Financial",
@@ -7051,6 +7070,25 @@
       "notable": 3
     },
     {
+      "id": "abf29928-a805-41fb-a84b-d982e69b7f92",
+      "title": "RMA Failure Analysis Engineer",
+      "company": "Connect",
+      "place": "Georgetown, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "us_person",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://connect.wd1.myworkdayjobs.com/ztsystemscareers/job/Georgetown-TX/RMA-Failure-Analysis-Engineer_R-105758",
+      "firstJobbyUrl": "https://firstjobby.com/companies/connectorwd1orztsystemscareers/rma-failure-analysis-engineer-connect-99a464?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "ab649f6e-c1a1-4b2e-88fe-36621a9be8a6",
       "title": "Technical Support /Smart Home Automation Support Technician (021 - 1552)",
       "company": "Hunt St",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/ncrorwd1orextapac/customer-support-agent-l1-ncr-voyix-2cebe1?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
-    },
-    {
-      "id": "50aa0aa8-d52a-4f99-9692-0c4e9017327b",
-      "title": "Procure to Pay Operations Associate",
-      "company": "Accenture",
-      "place": "Chennai, India",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Chennai/Procure-to-Pay-Operations-Associate_AIOC-S01676597-1",
-      "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/procure-to-pay-operations-associate-accenture-451ef4?utm_source=reddit",
-      "postedAt": "2026-12-02T00:00:00.000Z",
-      "notable": 2
-    },
-    {
-      "id": "505a914d-d769-498f-b156-e974efca2781",
-      "title": "AI Integration and Application Development Intern",
-      "company": "ABB",
-      "place": "Xiamen, China",
-      "category": "Data",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Xiamen-Fujian-China/AI-Integration-and-Application-Development-Intern_JR00054840",
-      "firstJobbyUrl": "https://firstjobby.com/companies/abborwd3orexternalcareerpage/ai-integration-and-application-development-intern-abb-5064d0?utm_source=reddit",
-      "postedAt": "2026-12-02T00:00:00.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
