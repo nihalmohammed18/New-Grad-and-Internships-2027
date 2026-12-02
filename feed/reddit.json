@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T10:36:13.268Z",
+  "generatedAt": "2026-12-02T10:40:40.671Z",
   "jobs": [
     {
       "id": "8e574ace-9d52-428d-ac3d-3cd8c767910f",
@@ -3251,6 +3251,25 @@
       "notable": 2
     },
     {
+      "id": "d1125406-6531-42c5-b069-b19bcda8babf",
+      "title": "Customer Service / Ecommerce Support Assistant (012-606)",
+      "company": "Hunt St",
+      "place": "Remote",
+      "category": "Customer Support",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "A$1.5K-A$2.0K/mo",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/595C575E1B",
+      "firstJobbyUrl": "https://firstjobby.com/companies/hunt-st/customer-service-ecommerce-support-assistant-012-606-hunt-st-685c21?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 5
+    },
+    {
       "id": "d021213c-ebc8-441a-9c90-9ff60a63b1ec",
       "title": "Customer Service Representative for Technical Support",
       "company": "DXC Technology",
@@ -5398,6 +5417,25 @@
       "notable": 3
     },
     {
+      "id": "41e9c17f-eaf1-4fbd-8f88-1c59087814ae",
+      "title": "Web Developer / Digital Marketing Specialist (021 - 1553)",
+      "company": "Hunt St",
+      "place": "Remote from Philippines",
+      "category": "Engineering",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "A$1.8K-A$2.0K/mo",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/FA651FD3B6",
+      "firstJobbyUrl": "https://firstjobby.com/companies/hunt-st/web-developer-digital-marketing-specialist-021-1553-hunt-st-02a0b3?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 5
+    },
+    {
       "id": "3c59ff04-7993-49c8-ba6c-416721a3e97e",
       "title": "Specialist - SCM - Planning & After Sales 4B",
       "company": "Genpact",
@@ -5605,6 +5643,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/gehcorwd5orgehcexternalsite/sales-leader-ge-healthcare-74c57d?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "32324358-19b2-44a2-a628-4e64a9a4f061",
+      "title": "Curricular Internship Global Supply Chain",
+      "company": "BorgWarner",
+      "place": "Viana do Castelo, Portugal",
+      "category": "Operations",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Viana-do-Castelo-I---Portugal/Curricular-Internship-Global-Supply-Chain_R2026-4654",
+      "firstJobbyUrl": "https://firstjobby.com/companies/borgwarnerorwd5orborgwarnercareers/curricular-internship-global-supply-chain-borgwarner-138173?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "31508b8b-adea-4b63-a0ea-f2a582d7bbfe",
@@ -9443,63 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/astspacemobile/ate-associate-software-engineer-ast-spacemobile-1e3470?utm_source=reddit",
       "postedAt": "2026-12-01T19:41:10.000Z",
       "notable": 3
-    },
-    {
-      "id": "a29170f9-0e2a-4b04-9385-3bcb66f31bfc",
-      "title": "Accounts Payable Coordinator",
-      "company": "Frette",
-      "place": "New York, United States",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Frette/3743990017165296",
-      "firstJobbyUrl": "https://firstjobby.com/companies/frette/accounts-payable-coordinator-frette-6536f4?utm_source=reddit",
-      "postedAt": "2026-12-01T19:38:32.737Z",
-      "notable": 1
-    },
-    {
-      "id": "1c4f50b2-1e2c-4b03-8af8-0576f3037e63",
-      "title": "Machine Learning Engineer Intern (2027 Summer U.S.)",
-      "company": "Moloco",
-      "place": "Menlo Park, United States",
-      "category": "Data",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$10.4K-$171.1K/yr",
-      "minYears": null,
-      "season": "Summer 2027",
-      "applyUrl": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
-      "firstJobbyUrl": "https://firstjobby.com/companies/moloco/machine-learning-engineer-intern-2027-summer-us-moloco-71f60d?utm_source=reddit",
-      "postedAt": "2026-12-01T19:35:28.000Z",
-      "notable": 5
-    },
-    {
-      "id": "0aaca7ba-7573-49f3-957c-e6e317215c27",
-      "title": "Software Engineer Intern (2027 Summer U.S.)",
-      "company": "Moloco",
-      "place": "Menlo Park, United States",
-      "category": "Engineering",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$98.6K-$160.1K/yr",
-      "minYears": null,
-      "season": "Summer 2027",
-      "applyUrl": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
-      "firstJobbyUrl": "https://firstjobby.com/companies/moloco/software-engineer-intern-2027-summer-us-moloco-47a92a?utm_source=reddit",
-      "postedAt": "2026-12-01T19:35:16.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
