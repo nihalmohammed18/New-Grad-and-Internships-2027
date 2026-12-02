@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-02T10:22:13.371Z",
+  "generatedAt": "2026-12-02T10:32:48.259Z",
   "jobs": [
+    {
+      "id": "8e574ace-9d52-428d-ac3d-3cd8c767910f",
+      "title": "Compliance Analyst",
+      "company": "B2spin",
+      "place": "Gibraltar",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/b2spin/6217c23c-2eac-45de-bc1e-f4f77425673a",
+      "firstJobbyUrl": "https://firstjobby.com/companies/b2spin/compliance-analyst-b2spin-aff994?utm_source=reddit",
+      "postedAt": "2026-12-02T09:52:57.369Z",
+      "notable": 1
+    },
     {
       "id": "e11b502b-64bb-47bc-a27c-5406bb8b231a",
       "title": "Customer Support Associate I",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/monsterenergy/field-sales-representative-monster-energy-133913?utm_source=reddit",
       "postedAt": "2026-12-01T19:32:51.000Z",
       "notable": 5
-    },
-    {
-      "id": "99ebc0fd-0dcc-476a-8b69-0b07d6000ffd",
-      "title": "Network Operations Technician (Starlink)",
-      "company": "SpaceX",
-      "place": "Redmond, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "us_person",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8959363002?gh_jid=8959363002",
-      "firstJobbyUrl": "https://firstjobby.com/companies/spacex/network-operations-technician-starlink-spacex-0cecfc?utm_source=reddit",
-      "postedAt": "2026-12-01T19:30:07.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
