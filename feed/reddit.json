@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:56:34.060Z",
+  "generatedAt": "2026-12-02T07:58:42.810Z",
   "jobs": [
     {
       "id": "a51268bb-f264-4e8e-bf05-0cefce07b737",
@@ -1940,6 +1940,25 @@
       "notable": 3
     },
     {
+      "id": "f067a510-c326-4876-b6ad-6b2f40b5d8dd",
+      "title": "Video Doorbell Owner - Freelance AI Data Contributor",
+      "company": "Mindrift",
+      "place": "Rock Springs, United States",
+      "category": "Data",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/8AEF0A263E",
+      "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/video-doorbell-owner-freelance-ai-data-contributor-mindrift-a75a6e?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 3
+    },
+    {
       "id": "effeadd1-a081-4dcd-a574-54ddb311a324",
       "title": "Data Scientist - Internship/Co-op (Winter)",
       "company": "Intact",
@@ -3344,6 +3363,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/jciorwd5orjci/it-intern-johnson-controls-f4194a?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "58eb1fbb-3a85-40bc-84cd-872362c794ea",
+      "title": "Video Doorbell Owner - Freelance AI Data Contributor",
+      "company": "Mindrift",
+      "place": "Remote from United States",
+      "category": "Data",
+      "jobType": "freelance",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/277A86214E",
+      "firstJobbyUrl": "https://firstjobby.com/companies/toloka-ai/video-doorbell-owner-freelance-ai-data-contributor-mindrift-43cbc8?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "577cdac8-3655-4550-a620-0a999f789e34",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/vestwell/junior-analyst-sales-operations-vestwell-e5ff11?utm_source=reddit",
       "postedAt": "2026-12-01T17:27:26.000Z",
       "notable": 5
-    },
-    {
-      "id": "12d85d2b-b399-4b3d-a808-55bd11de93c1",
-      "title": "AZ - Inside Sales Representative - Industrial Distribution - Tempe, AZ",
-      "company": "SunSource",
-      "place": "Tempe, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/sunsrce/c08a76b1-2248-494d-9b34-f0717ccab741",
-      "firstJobbyUrl": "https://firstjobby.com/companies/sunsrce/az-inside-sales-representative-industrial-distribution-tempe-az-sunsource-7dabc7?utm_source=reddit",
-      "postedAt": "2026-12-01T17:26:51.597Z",
-      "notable": 3
-    },
-    {
-      "id": "f149ed57-226b-4a75-bbb8-11c99e1142fa",
-      "title": "Electrical Designer-Drafter I",
-      "company": "ICON",
-      "place": "Austin, United States",
-      "category": "Design",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/iconcareers/jobs/6275587004",
-      "firstJobbyUrl": "https://firstjobby.com/companies/iconcareers/electrical-designer-drafter-i-icon-73a5b1?utm_source=reddit",
-      "postedAt": "2026-12-01T17:26:09.000Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
