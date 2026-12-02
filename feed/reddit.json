@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:51:33.599Z",
+  "generatedAt": "2026-12-02T06:58:53.946Z",
   "jobs": [
     {
       "id": "0b3f7a6b-049d-48d4-b127-00f685d3c633",
@@ -1520,6 +1520,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/naborwd3ornabcareers/officer-deregistered-company-operations-nab-1a52ae?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "f9f318e6-de79-417f-a03f-6556dfb1e2c1",
+      "title": "Research Analyst Specialist - Survey Research and Compliance Reporting Specialist",
+      "company": "Metro State University",
+      "place": "United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": "wont_sponsor",
+      "citizenship": "us_person",
+      "pay": "$29-$42/hr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://minnstate.wd115.myworkdayjobs.com/Minnesota_State_Careers/job/St-Paul/Research-Analyst-Specialist---Survey-Research-and-Compliance-Reporting-Specialist_JR0000006183-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/minnstateorwd115orminnesotastatecareers/research-analyst-specialist-survey-research-and-compliance-reporting-specialist--9b095b?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 5
     },
     {
       "id": "f49771a7-b03f-404b-99fa-b5af3ac173ce",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.ashbyhq.com/thumbtack/eceb74c3-a09c-4d08-b8fe-303b28b85ceb",
       "firstJobbyUrl": "https://firstjobby.com/companies/thumbtack-ashby/software-engineer-aiml-infrastructure-thumbtack-aff726?utm_source=reddit",
       "postedAt": "2026-12-01T16:57:43.551Z",
-      "notable": 3
-    },
-    {
-      "id": "ec12b19b-3333-40a6-81aa-67ff00ebbf3f",
-      "title": "Materials Analyst, TEM",
-      "company": "Eurofins",
-      "place": "Milpitas, United States",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Eurofins/744000164613439",
-      "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/materials-analyst-tem-eurofins-52b0fc?utm_source=reddit",
-      "postedAt": "2026-12-01T16:57:37.386Z",
       "notable": 3
     }
   ],
