@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:42:46.494Z",
+  "generatedAt": "2026-12-02T09:52:39.807Z",
   "jobs": [
     {
       "id": "12f0b1c6-10b2-4819-a81e-440b54a85181",
@@ -76,6 +76,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/analytical-stability-testing-scientist-eurofins-a29671?utm_source=reddit",
       "postedAt": "2026-12-02T08:47:24.895Z",
       "notable": 4
+    },
+    {
+      "id": "2468d1ee-8adc-46d2-b6e6-95a8878a9cfd",
+      "title": "SRE Engineer",
+      "company": "Ebury",
+      "place": "Madrid, Spain",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.eu.greenhouse.io/ebury/jobs/5056793101",
+      "firstJobbyUrl": "https://firstjobby.com/companies/ebury/sre-engineer-ebury-ad8def?utm_source=reddit",
+      "postedAt": "2026-12-02T08:26:40.000Z",
+      "notable": 2
     },
     {
       "id": "883e87c6-ffa9-4e8a-843e-8445de38c520",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/guidepointsecurity/sales-operations-specialist-renewals-mid-atlantic-guidepoint-security-68398a?utm_source=reddit",
       "postedAt": "2026-12-01T18:48:23.000Z",
       "notable": 2
-    },
-    {
-      "id": "a476c6d2-65cc-4bf2-aa50-00fdf6a99722",
-      "title": "Part Time Customer Experience Agent",
-      "company": "Fanatics Betting & Gaming",
-      "place": "Remote",
-      "category": "Customer Support",
-      "jobType": "part-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$23/hr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/fanaticsfbg/jobs/4527091009",
-      "firstJobbyUrl": "https://firstjobby.com/companies/fanaticsfbg/part-time-customer-experience-agent-fanatics-betting-and-gaming-6e5755?utm_source=reddit",
-      "postedAt": "2026-12-01T18:48:03.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
