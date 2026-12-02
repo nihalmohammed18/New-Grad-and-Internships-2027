@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:24:27.048Z",
+  "generatedAt": "2026-12-02T11:30:36.022Z",
   "jobs": [
     {
       "id": "1936fc46-223c-4182-86b9-c6ae7e5e3a56",
@@ -3574,6 +3574,25 @@
       "notable": 2
     },
     {
+      "id": "d37b62bb-fbba-4f1c-8436-fe0b17085f3b",
+      "title": "Gen AI Engineer (Contractor role)",
+      "company": "Amlrightsource",
+      "place": "Noida, India",
+      "category": "Engineering",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://amlrightsource.wd1.myworkdayjobs.com/amlrightsource/job/Max-Square-Noida/Gen-AI-Engineer--Contractor-role-_R-103357",
+      "firstJobbyUrl": "https://firstjobby.com/companies/amlrightsourceorwd1oramlrightsource/gen-ai-engineer-contractor-role-amlrightsource-fe7d17?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "d2bb2400-f01e-4ece-8ddb-66c8f3bb49fd",
       "title": "Intern, Business Development, Distributed Energy Resources",
       "company": "Keppel",
@@ -4883,6 +4902,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/de034172-capital-markets-ops-analyst-accenture-e9b264?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "84ec1360-e3a4-456b-848c-bc5ec3260bdd",
+      "title": "Content Creator Intern (Art + Video)",
+      "company": "We Are Social",
+      "place": "Singapore",
+      "category": "Marketing",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/D33DE47160",
+      "firstJobbyUrl": "https://firstjobby.com/companies/we-are-social-1/content-creator-intern-art-video-we-are-social-ee8e20?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "844b8ce6-ca4f-4ee9-a700-4031a3e4c1fd",
@@ -7068,6 +7106,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/ifforwd5oriffcareers/junior-data-scientist-iff-ff6374?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "094f34ef-a78b-4583-beb5-8fd7df2de83d",
+      "title": "CHARGE D'ETUDES - DATA F/H",
+      "company": "Ag2rlamondiale",
+      "place": "Paris, France",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://ag2rlamondiale.wd3.myworkdayjobs.com/Candidats/job/PARIS/CHARGE-D-ETUDES---DATA-F-H_DP004503-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/ag2rlamondialeorwd3orcandidats/charge-detudes-data-fh-ag2rlamondiale-3863f5?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 0
     },
     {
       "id": "0833dad8-9afa-4a4a-970e-5e5e87fb1f13",
@@ -9443,63 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/bees/engineering-excellence-analyst-bees-d010f4?utm_source=reddit",
       "postedAt": "2026-12-01T20:52:20.000Z",
       "notable": 2
-    },
-    {
-      "id": "6c2bf500-0305-42c2-a1b4-c6a37e205187",
-      "title": "Quantitative Researcher, Deep Learning",
-      "company": "Tower Research Capital",
-      "place": "New York, United States",
-      "category": "Research",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$120.0K-$200.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://www.tower-research.com/open-positions/?gh_jid=8435162",
-      "firstJobbyUrl": "https://firstjobby.com/companies/towerresearchcapital/quantitative-researcher-deep-learning-tower-research-capital-4b5751?utm_source=reddit",
-      "postedAt": "2026-12-01T20:51:25.000Z",
-      "notable": 5
-    },
-    {
-      "id": "49f23409-cfb7-4223-9ea1-ffc28d135e2e",
-      "title": "Brand Ambassador Part-Time",
-      "company": "Enthuse-Marketing",
-      "place": "State College, United States",
-      "category": "Marketing",
-      "jobType": "part-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$500-$600/mo",
-      "minYears": null,
-      "season": "January–May 2027",
-      "applyUrl": "https://jobs.smartrecruiters.com/enthuse-marketing/744000164648674",
-      "firstJobbyUrl": "https://firstjobby.com/companies/enthuse-marketing/brand-ambassador-part-time-enthuse-marketing-93f71d?utm_source=reddit",
-      "postedAt": "2026-12-01T20:50:37.884Z",
-      "notable": 5
-    },
-    {
-      "id": "b0e22094-45a1-4ae7-841b-35045fc0da23",
-      "title": "Associate Project Manager",
-      "company": "Karya",
-      "place": "Bengaluru, India",
-      "category": "Product",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/karya/jobs/5498217008",
-      "firstJobbyUrl": "https://firstjobby.com/companies/karya/associate-project-manager-karya-f6b6ee?utm_source=reddit",
-      "postedAt": "2026-12-01T20:50:09.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
