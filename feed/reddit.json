@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:08:38.516Z",
+  "generatedAt": "2026-12-02T08:13:19.820Z",
   "jobs": [
     {
       "id": "a51268bb-f264-4e8e-bf05-0cefce07b737",
@@ -1902,6 +1902,25 @@
       "notable": 5
     },
     {
+      "id": "f8b7df31-67e0-4d27-a5a3-4850bca77be0",
+      "title": "Research Analyst",
+      "company": "Factset",
+      "place": "Manila, Philippines",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Philippines-Manila-One-Le-Grand-Tower-Manila---One-Le-Grand/Research-Analyst_R33742",
+      "firstJobbyUrl": "https://firstjobby.com/companies/factsetorwd108orfactsetcareers/research-analyst-factset-fd4098?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "f49771a7-b03f-404b-99fa-b5af3ac173ce",
       "title": "Supply Chain Operations Associate",
       "company": "Accenture",
@@ -2014,6 +2033,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/ohmiumorwd12orohmiumcareers/junior-engineer-power-electronics-testing-and-validation-ohmium-dd1f3f?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 0
+    },
+    {
+      "id": "ed2dfcd0-e98b-4b68-803b-3042cb89f833",
+      "title": "Sales Representative",
+      "company": "Acquireai",
+      "place": "Philippines",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://acquireai.wd102.myworkdayjobs.com/Acquire/job/Quezon-City/Sales-Representative_R13195",
+      "firstJobbyUrl": "https://firstjobby.com/companies/acquireaiorwd102oracquire/sales-representative-acquireai-c7b41a?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "eaa810a5-e395-4f07-b847-fe358a0085eb",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/customer-support-specialist-jobgether-2322b8?utm_source=reddit",
       "postedAt": "2026-12-01T17:35:51.046Z",
       "notable": 3
-    },
-    {
-      "id": "b6b7116c-c60c-4b2f-a4ea-638fa64facc4",
-      "title": "Civil Engineer",
-      "company": "AECOM",
-      "place": "Remote",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": "wont_sponsor",
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000164617814",
-      "firstJobbyUrl": "https://firstjobby.com/companies/aecom2/civil-engineer-aecom-1a15aa?utm_source=reddit",
-      "postedAt": "2026-12-01T17:33:43.903Z",
-      "notable": 4
-    },
-    {
-      "id": "16f05e1a-408b-4fda-a777-05b00c75e770",
-      "title": "Technical Sales and Field Service Engineer",
-      "company": "CaptiveAire",
-      "place": "Kansas City, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": "wont_sponsor",
-      "citizenship": "none",
-      "pay": "$70.0K-$100.0K/yr",
-      "minYears": 0,
-      "season": null,
-      "applyUrl": "https://www.captiveaire.com/Careers/Opening.asp?id=8967107002&gh_jid=8967107002",
-      "firstJobbyUrl": "https://firstjobby.com/companies/captiveaire/technical-sales-and-field-service-engineer-captiveaire-0ea393?utm_source=reddit",
-      "postedAt": "2026-12-01T17:29:35.000Z",
-      "notable": 6
     }
   ],
   "fakeEntryLevel": {
