@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:59:51.537Z",
+  "generatedAt": "2026-12-02T14:03:57.465Z",
   "jobs": [
     {
       "id": "50f6e79d-c8ce-4224-a74c-da425c6fc98c",
@@ -7982,6 +7982,25 @@
       "notable": 4
     },
     {
+      "id": "819a3f90-b0a7-4b2b-8ea8-fc573dcb0ef6",
+      "title": "Werkstudent im Leitstand (m/w/d) – Logistics Operations",
+      "company": "flaschenpost",
+      "place": "Münster, Germany",
+      "category": "Operations",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://flaschenpost.wd103.myworkdayjobs.com/flaschenpost/job/Office-Mnster/Werkstudent-im-Leitstand--m-w-d----Logistics-Operations_JR1329",
+      "firstJobbyUrl": "https://firstjobby.com/companies/flaschenpostorwd103orflaschenpost/werkstudent-im-leitstand-mwd-logistics-operations-flaschenpost-86ccaa?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "81905123-2edf-435f-8139-bb417c93da4b",
       "title": "Healthcare Sales Executive (육아휴직 대체 계약직)",
       "company": "UPS",
@@ -8761,6 +8780,25 @@
       "notable": 2
     },
     {
+      "id": "62c6c0df-10c7-4a24-b237-233a612b4ea5",
+      "title": "Merchant Cash Advance Sales Specialist",
+      "company": "Fiserv",
+      "place": "Remote from UK",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Remote-UK/Merchant-Cash-Advance-Sales-Specialist_R-10407964",
+      "firstJobbyUrl": "https://firstjobby.com/companies/fiservorwd5orext/merchant-cash-advance-sales-specialist-fiserv-a52cbb?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "623dfb80-76d4-4879-9a7e-ff0af814acc3",
       "title": "Research Scientist Intern - 2027",
       "company": "NVIDIA",
@@ -9460,44 +9498,6 @@
       "season": null,
       "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Software-Engineer--Networking_JR2030724-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/nvidiaorwd5ornvidiaexternalcareersite/software-engineer-networking-nvidia-66143d?utm_source=reddit",
-      "postedAt": "2026-12-02T00:00:00.000Z",
-      "notable": 2
-    },
-    {
-      "id": "4a13cc10-c333-4966-b0b2-299b2c31a4d8",
-      "title": "Procurement Practice New Associate",
-      "company": "Accenture",
-      "place": "Bengaluru, India",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 0,
-      "season": null,
-      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Bengaluru/Procurement-Practice-New-Associate_AIOC-S01676591-1",
-      "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/procurement-practice-new-associate-accenture-e460e5?utm_source=reddit",
-      "postedAt": "2026-12-02T00:00:00.000Z",
-      "notable": 2
-    },
-    {
-      "id": "49dd7b63-c97c-49b2-91bb-2816a767233a",
-      "title": "Planning Assistant (Real Time  Analyst)",
-      "company": "Ticketmaster",
-      "place": "Taguig City, Philippines",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://livenation.wd503.myworkdayjobs.com/TMExternalSite/job/Manila-Philippines/Planning-Assistant_JR-91647",
-      "firstJobbyUrl": "https://firstjobby.com/companies/livenationorwd503ortmexternalsite/planning-assistant-real-time-analyst-ticketmaster-0f2b3a?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
     }
