@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:43:19.702Z",
+  "generatedAt": "2026-12-02T01:58:27.663Z",
   "jobs": [
     {
       "id": "aa7c7aaa-497b-4aea-a21b-d0e302eba1da",
@@ -325,6 +325,25 @@
       "notable": 2
     },
     {
+      "id": "835f0a00-45f8-4024-8f5b-4a380159a6e4",
+      "title": "Sales Representative - vaccines",
+      "company": "GSK",
+      "place": "Sydney, Australia",
+      "category": "Sales",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Australia---NSW---Sydney-Metro/Sales-Representative---vaccines_452517",
+      "firstJobbyUrl": "https://firstjobby.com/companies/gskorwd5orgskcareers/sales-representative-vaccines-gsk-2eb770?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "7fd436b2-91e3-4182-80ab-ea48a881e5ff",
       "title": "Procurement Practice New Associate",
       "company": "Accenture",
@@ -549,6 +568,25 @@
       "season": null,
       "applyUrl": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Procurement-Practice-New-Associate_AIOC-S01676591-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/procurement-practice-new-associate-accenture-e460e5?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "491a4a25-b5a4-442d-9d8e-0e5f1fd96221",
+      "title": "Account Executive",
+      "company": "UPS",
+      "place": "Australia",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://hcmportal.wd5.myworkdayjobs.com/Search/job/AU---BOTANY-AUPBO/Account-Executive_R26044792",
+      "firstJobbyUrl": "https://firstjobby.com/companies/hcmportalorwd5orsearch/account-executive-ups-b269ed?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
     },
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/zscaler/account-executive-commercial-tampa-zscaler-7bb5e7?utm_source=reddit",
       "postedAt": "2026-12-01T13:47:20.000Z",
       "notable": 5
-    },
-    {
-      "id": "990cf35e-952d-4dd3-8910-df0e5a477aac",
-      "title": "Strategy & Operations Associate - Talent",
-      "company": "Inspira Education",
-      "place": "Remote",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/inspiraeducation/jobs/5497261008",
-      "firstJobbyUrl": "https://firstjobby.com/companies/inspiraeducation/strategy-and-operations-associate-talent-inspira-education-6afed9?utm_source=reddit",
-      "postedAt": "2026-12-01T13:46:47.000Z",
-      "notable": 1
-    },
-    {
-      "id": "8eb3e2d2-3152-4632-8bb6-5184a0a8b13f",
-      "title": "Image Procurement Specialist",
-      "company": "NielsenIQ",
-      "place": "Gurgaon, India",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/NielsenIQ/744000164558199-image-procurement-specialist",
-      "firstJobbyUrl": "https://firstjobby.com/companies/nielseniq/image-procurement-specialist-nielseniq-3886df?utm_source=reddit",
-      "postedAt": "2026-12-01T13:46:11.999Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
