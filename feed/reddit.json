@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:23:25.637Z",
+  "generatedAt": "2026-12-02T06:38:04.213Z",
   "jobs": [
     {
       "id": "0b3f7a6b-049d-48d4-b127-00f685d3c633",
@@ -2753,6 +2753,25 @@
       "season": null,
       "applyUrl": "https://newperkinelmer.wd1.myworkdayjobs.com/External/job/Yokohama/Lab-Computing-Analyst_REQ-059056",
       "firstJobbyUrl": "https://firstjobby.com/companies/newperkinelmerorwd1orexternal/lab-computing-analyst-perkinelmer-6a896d?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "1b3ecc01-8fbd-447c-9cce-da51944b1f5e",
+      "title": "Embedded Software Engineer",
+      "company": "Amentum",
+      "place": "Houston, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "us_citizen",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-TX-Houston/Embedded-Software-Engineer_R0174251-11",
+      "firstJobbyUrl": "https://firstjobby.com/companies/paeorwd1oramentumcareers/embedded-software-engineer-amentum-716036?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
     },
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/carvana/customer-service-delivery-advocate-charlotte-nc-carvana-c1c0ae?utm_source=reddit",
       "postedAt": "2026-12-01T16:49:40.000Z",
       "notable": 6
-    },
-    {
-      "id": "cfcc6ae2-497c-42a8-985d-3debfadaec5e",
-      "title": "Customer Service - Temporary",
-      "company": "Getfivestar",
-      "place": "Remote from United States",
-      "category": "Customer Support",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$15/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/getfivestar/251bce80-7142-4efb-9fdb-d4396f99ada4",
-      "firstJobbyUrl": "https://firstjobby.com/companies/getfivestar/customer-service-temporary-getfivestar-8828eb?utm_source=reddit",
-      "postedAt": "2026-12-01T16:48:21.027Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
