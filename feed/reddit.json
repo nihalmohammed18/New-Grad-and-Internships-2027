@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:26:18.609Z",
+  "generatedAt": "2026-12-02T20:42:40.733Z",
   "jobs": [
     {
       "id": "fd2a5bd0-b463-4cad-86bd-ecdb243b7c32",
@@ -57,6 +57,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/jciorwd5orjci/it-intern-johnson-controls-4a91df?utm_source=reddit",
       "postedAt": "2026-12-03T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "cbe79101-7539-4d14-be64-65a1241e9056",
+      "title": "Network Engineer",
+      "company": "Stripe",
+      "place": "United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://stripe.com/jobs/search?gh_jid=8407673",
+      "firstJobbyUrl": "https://firstjobby.com/companies/stripe/network-engineer-stripe-fcd613?utm_source=reddit",
+      "postedAt": "2026-12-02T20:05:03.000Z",
+      "notable": 3
     },
     {
       "id": "612ecc48-35f4-4798-ae4b-fde3717db380",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/spacex/ai-tutor-estonian-temporary-spacex-134c42?utm_source=reddit",
       "postedAt": "2026-12-02T05:25:45.000Z",
       "notable": 5
-    },
-    {
-      "id": "0fd15367-371c-4ab3-a301-2b5470d1372b",
-      "title": "AI Tutor, Chinese - Temporary",
-      "company": "SpaceX",
-      "place": "Remote from United States, United Kingdom, Canada, Australia",
-      "category": "Data",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "us_person",
-      "pay": "$35-$45/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8946169002?gh_jid=8946169002",
-      "firstJobbyUrl": "https://firstjobby.com/companies/spacex/ai-tutor-chinese-temporary-spacex-852471?utm_source=reddit",
-      "postedAt": "2026-12-02T05:25:04.000Z",
-      "notable": 4
     }
   ],
   "fakeEntryLevel": {
