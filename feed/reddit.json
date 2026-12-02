@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:39:53.593Z",
+  "generatedAt": "2026-12-02T05:50:56.917Z",
   "jobs": [
     {
       "id": "0db00306-e66f-49b7-bbb5-085766d2aa1c",
@@ -891,6 +891,25 @@
       "season": null,
       "applyUrl": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Gurugram/Customer-Service-Associate_AIOC-S01676263-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/customer-service-associate-accenture-ec1548?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "d2bb2400-f01e-4ece-8ddb-66c8f3bb49fd",
+      "title": "Intern, Business Development, Distributed Energy Resources",
+      "company": "Keppel",
+      "place": "Singapore",
+      "category": "Sales",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://keppel.wd3.myworkdayjobs.com/KeppelCareers/job/Singapore/Intern--Business-Development--Distributed-Energy-Resources_10016602",
+      "firstJobbyUrl": "https://firstjobby.com/companies/keppelorwd3orkeppelcareers/intern-business-development-distributed-energy-resources-keppel-2afd4a?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
     },
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/dhpace/service-technician-integrated-security-systems-dh-pace-f9a71e?utm_source=reddit",
       "postedAt": "2026-12-01T15:53:56.000Z",
       "notable": 3
-    },
-    {
-      "id": "a1fd930d-0c29-4eb2-a95e-bfe09f95252b",
-      "title": "Outside Sales Representative",
-      "company": "SPF Screens & Awnings",
-      "place": "United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.hunterdouglas.com/division/spf/job/8221056003?gh_jid=8221056003",
-      "firstJobbyUrl": "https://firstjobby.com/companies/spf/outside-sales-representative-spf-screens-and-awnings-cd195f?utm_source=reddit",
-      "postedAt": "2026-12-01T15:53:37.000Z",
-      "notable": 0
     }
   ],
   "fakeEntryLevel": {
