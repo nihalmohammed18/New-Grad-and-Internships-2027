@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:48:47.771Z",
+  "generatedAt": "2026-12-02T08:50:54.743Z",
   "jobs": [
     {
       "id": "c6efce58-e3ad-4c8a-853a-c4ad545d5b2d",
@@ -3726,6 +3726,25 @@
       "notable": 2
     },
     {
+      "id": "5e245141-764e-4c38-943c-6c932da1fa8a",
+      "title": "Business Sales Representative - Lancaster",
+      "company": "Race Communications",
+      "place": "Lancaster, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$70.0K-$80.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/28FA4D73EC",
+      "firstJobbyUrl": "https://firstjobby.com/companies/racecommunications/business-sales-representative-lancaster-race-communications-dd113d?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 3
+    },
+    {
       "id": "5ccda1a0-fe16-471a-8b75-30dc9833bc09",
       "title": "Regulatory Compliance Analyst",
       "company": "Accenture",
@@ -4560,6 +4579,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/syneoshealthorwd12orsyneoshealthexternalsite/safety-and-pv-coordinator-dalian-syneos-health-da39e8?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "0db99f28-1e09-4afe-af37-da49d6d45d2f",
+      "title": "Business Sales Representative - Yuba City",
+      "company": "Race Communications",
+      "place": "Yuba City, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$70.0K-$80.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/5308D9D464",
+      "firstJobbyUrl": "https://firstjobby.com/companies/racecommunications/business-sales-representative-yuba-city-race-communications-1d9447?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "0a4a87aa-e4a7-470e-bd9f-ebf4d95ef776",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/compeerfinancial/lending-client-coordinator-compeer-financial-da9fcf?utm_source=reddit",
       "postedAt": "2026-12-01T17:59:26.000Z",
       "notable": 5
-    },
-    {
-      "id": "147a81af-7834-42e7-abbe-46c14e701437",
-      "title": "Commercial Strategy & Ads Analyst - Spain",
-      "company": "Delivery Hero",
-      "place": "Madrid, Spain",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000164624169",
-      "firstJobbyUrl": "https://firstjobby.com/companies/deliveryhero/commercial-strategy-and-ads-analyst-spain-delivery-hero-02b5f0?utm_source=reddit",
-      "postedAt": "2026-12-01T17:59:12.083Z",
-      "notable": 3
-    },
-    {
-      "id": "f59cf450-e6b0-4f4e-9c31-f8ca4978a726",
-      "title": "Field Engineer, Commercial - Sydney",
-      "company": "SpaceX_Global",
-      "place": "Sydney, Australia",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/spacexglobal/jobs/8967077002",
-      "firstJobbyUrl": "https://firstjobby.com/companies/spacexglobal/field-engineer-commercial-sydney-spacexglobal-68b992?utm_source=reddit",
-      "postedAt": "2026-12-01T17:57:57.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
