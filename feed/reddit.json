@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:14:12.394Z",
+  "generatedAt": "2026-12-02T09:25:36.314Z",
   "jobs": [
     {
       "id": "12f0b1c6-10b2-4819-a81e-440b54a85181",
@@ -2356,6 +2356,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/supply-chain-operations-associate-accenture-3e63a1?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "f1baec8f-46cb-4639-a302-6a23375a904b",
+      "title": "Customer Experience and Growth Intern",
+      "company": "Stranger Soccer",
+      "place": "Singapore",
+      "category": "Customer Support",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$800/mo",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/5295587B23",
+      "firstJobbyUrl": "https://firstjobby.com/companies/stranger-soccer-1/customer-experience-and-growth-intern-stranger-soccer-3e74a0?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "f1247541-14bc-4c4b-8304-d4557dc3a0d6",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/rivianvwtech/suspension-controls-engineer-rivian-and-vw-group-technology-90eb3b?utm_source=reddit",
       "postedAt": "2026-12-01T18:27:36.529Z",
       "notable": 5
-    },
-    {
-      "id": "bb4167e0-0616-4327-b94b-6178bcb92835",
-      "title": "Part-Time Customer Support Agent",
-      "company": "Finch Care",
-      "place": "Remote from United States",
-      "category": "Customer Support",
-      "jobType": "part-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/finch/182aa334-6953-45b2-ab02-82b6cf2e5f80",
-      "firstJobbyUrl": "https://firstjobby.com/companies/finch-ashby/part-time-customer-support-agent-finch-care-e1971c?utm_source=reddit",
-      "postedAt": "2026-12-01T18:25:43.498Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
