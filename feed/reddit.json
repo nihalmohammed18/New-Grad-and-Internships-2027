@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:25:36.314Z",
+  "generatedAt": "2026-12-02T09:34:24.491Z",
   "jobs": [
     {
       "id": "12f0b1c6-10b2-4819-a81e-440b54a85181",
@@ -5018,6 +5018,25 @@
       "notable": 3
     },
     {
+      "id": "0d1ed71d-08c1-42b9-8de7-13fd2f7790ce",
+      "title": "Project Engineer",
+      "company": "GE Vernova",
+      "place": "Dubai, United Arab Emirates",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://gevernova.wd5.myworkdayjobs.com/Only_Confidential_Executive_Recruiting/job/Dubai/Project-Engineer_R5059818-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/gevernovaorwd5oronlyconfidentialexecutiverecruiting/project-engineer-ge-vernova-bc2e6b?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "0a4a87aa-e4a7-470e-bd9f-ebf4d95ef776",
       "title": "Associate Full-Stack Software Engineer",
       "company": "Manulife John Hancock",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/publicinput/quality-assurance-engineer-publicinput-9bf9cd?utm_source=reddit",
       "postedAt": "2026-12-01T18:27:37.000Z",
       "notable": 0
-    },
-    {
-      "id": "fece9cdd-fc89-4d99-b1d7-7fbe02d7cec8",
-      "title": "Suspension Controls Engineer",
-      "company": "Rivian and VW Group Technology",
-      "place": "Irvine, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$107.0K-$147.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/rivianvw.tech/8efde31f-9fab-4354-a7ab-8d69c3738e28",
-      "firstJobbyUrl": "https://firstjobby.com/companies/rivianvwtech/suspension-controls-engineer-rivian-and-vw-group-technology-90eb3b?utm_source=reddit",
-      "postedAt": "2026-12-01T18:27:36.529Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
