@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:51:54.281Z",
+  "generatedAt": "2026-12-02T07:56:34.060Z",
   "jobs": [
     {
       "id": "a51268bb-f264-4e8e-bf05-0cefce07b737",
@@ -2149,6 +2149,25 @@
       "notable": 2
     },
     {
+      "id": "db993c6e-fe2d-4cc3-8298-848e46a3cefe",
+      "title": "Ecommerce Growth Executive",
+      "company": "EPOS",
+      "place": "Singapore",
+      "category": "Marketing",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/8CE2738CD6",
+      "firstJobbyUrl": "https://firstjobby.com/companies/epos/ecommerce-growth-executive-epos-9e73ec?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 3
+    },
+    {
       "id": "d823249a-38cd-48e1-8e99-d2cf86f6535a",
       "title": "Procurement Operations Associate",
       "company": "Accenture",
@@ -3534,6 +3553,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/intelorwd1orexternal/process-and-equipment-engineer-intel-b61568?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "4920d818-a046-405b-82f1-be90ab6c2c8b",
+      "title": "Technology Innovation & Data Officer",
+      "company": "Four Seasons",
+      "place": "Kuala Lumpur, Malaysia",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": "wont_sponsor",
+      "citizenship": "us_person",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Hotel-Kuala-Lumpur/Technology-Innovation---Data-Officer_REQ10399663",
+      "firstJobbyUrl": "https://firstjobby.com/companies/fourseasonsorwd3orsearch/technology-innovation-and-data-officer-four-seasons-b3fb30?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "491a4a25-b5a4-442d-9d8e-0e5f1fd96221",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/iconcareers/electrical-designer-drafter-i-icon-73a5b1?utm_source=reddit",
       "postedAt": "2026-12-01T17:26:09.000Z",
       "notable": 1
-    },
-    {
-      "id": "375c5261-0cad-4490-9473-7bd1f73153a9",
-      "title": "Territory Account Manager (Pump, Power & HVAC)",
-      "company": "EquipmentShare",
-      "place": "Leetsdale, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$45.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://www.equipmentshare.com/careers/openings/?gh_jid=8434254",
-      "firstJobbyUrl": "https://firstjobby.com/companies/equipmentsharecom/territory-account-manager-pump-power-and-hvac-equipmentshare-539a8a?utm_source=reddit",
-      "postedAt": "2026-12-01T17:25:26.000Z",
-      "notable": 5
-    },
-    {
-      "id": "ed77747d-c3bf-4583-9d98-b238a6771ffd",
-      "title": "Healthcare Customer Service Representative",
-      "company": "Getfivestar",
-      "place": "Remote from United States",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$14/hr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/getfivestar/f1c5207b-328d-4251-a080-a153da438e06",
-      "firstJobbyUrl": "https://firstjobby.com/companies/getfivestar/healthcare-customer-service-representative-getfivestar-328cde?utm_source=reddit",
-      "postedAt": "2026-12-01T17:24:47.714Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
