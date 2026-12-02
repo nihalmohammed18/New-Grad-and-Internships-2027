@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:50:54.743Z",
+  "generatedAt": "2026-12-02T08:58:56.744Z",
   "jobs": [
     {
       "id": "c6efce58-e3ad-4c8a-853a-c4ad545d5b2d",
@@ -2168,6 +2168,25 @@
       "notable": 2
     },
     {
+      "id": "ef1b6a00-19de-4965-b647-5d3a96a260f7",
+      "title": "AI & Experience Design Specialist",
+      "company": "IQVIA",
+      "place": "Milan, Italy",
+      "category": "Design",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Milan-Italy/AI---Experience-Design-Specialist_R1583155",
+      "firstJobbyUrl": "https://firstjobby.com/companies/iqviaorwd1oriqvia/ai-and-experience-design-specialist-iqvia-144483?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "edf45420-0aca-49a1-8305-cf7bcdd59d8b",
       "title": "Junior Engineer - Power electronics, Testing and Validation",
       "company": "Ohmium",
@@ -2580,7 +2599,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Taipei--Taipei-City-Taiwan/Fieldwork-Support-Specialist_R1577525",
+      "applyUrl": "https://iqvia.wd1.myworkdayjobs.com/iqvia/job/Taipei--Taipei-City-Taiwan/Fieldwork-Support-Specialist_R1577525",
       "firstJobbyUrl": "https://firstjobby.com/companies/iqviaorwd1oriqvia/fieldwork-support-specialist-iqvia-19f416?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
@@ -3969,6 +3988,25 @@
       "season": null,
       "applyUrl": "https://kenvue.wd5.myworkdayjobs.com/kenvue/job/Asia-Pacific-Philippines-Metro-Manila-Taguig/Data-Science-Intern---Global-Consumer-Care_2607050331W",
       "firstJobbyUrl": "https://firstjobby.com/companies/kenvueorwd5orkenvue/data-science-intern-global-consumer-care-kenvue-a6a48e?utm_source=reddit",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "4dea4986-0ec9-41fa-b39d-663435a93b4c",
+      "title": "Factory Test Room Technician _ Power Transformer",
+      "company": "Hitachi",
+      "place": "Maneja, India",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Maneja-Gujarat-India/Factory-Test-Room-Technician---Power-Transformer_R0138618",
+      "firstJobbyUrl": "https://firstjobby.com/companies/hitachiorwd1orhitachi/factory-test-room-technician-power-transformer-hitachi-f32834?utm_source=reddit",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "notable": 2
     },
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/despegar/key-account-executive-medellin-reemplazo-por-licencia-de-maternidad-despegar-887c24?utm_source=reddit",
       "postedAt": "2026-12-01T18:07:10.552Z",
       "notable": 3
-    },
-    {
-      "id": "d1dfc539-db45-4434-8e4f-3df26201718e",
-      "title": "Embedded Software Engineer - University Graduate 2027",
-      "company": "Verkada",
-      "place": "San Mateo, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "New Grad",
-      "region": "US",
-      "visa": "sponsors",
-      "citizenship": "none",
-      "pay": "$120.0K-$140.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
-      "firstJobbyUrl": "https://firstjobby.com/companies/verkada/embedded-software-engineer-university-graduate-2027-verkada-07d5e6?utm_source=reddit",
-      "postedAt": "2026-12-01T18:04:16.000Z",
-      "notable": 6
-    },
-    {
-      "id": "9e59e54f-fa48-4960-8255-3e4bc055f676",
-      "title": "Lending Client Coordinator",
-      "company": "Compeer Financial",
-      "place": "Onalaska, United States",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$42.3K-$66.6K/yr",
-      "minYears": 0,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5471218008",
-      "firstJobbyUrl": "https://firstjobby.com/companies/compeerfinancial/lending-client-coordinator-compeer-financial-da9fcf?utm_source=reddit",
-      "postedAt": "2026-12-01T17:59:26.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
