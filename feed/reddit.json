@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:13:18.464Z",
+  "generatedAt": "2026-12-03T04:31:57.645Z",
   "jobs": [
     {
       "id": "409f4a91-cb50-4236-b5d9-17e530d05a15",
@@ -8381,6 +8381,25 @@
       "notable": 4
     },
     {
+      "id": "d2be94d4-8c29-4bb9-9c88-9e2b6e11ea3e",
+      "title": "Inside Sales Engineer",
+      "company": "Applied Mechanical Group",
+      "place": "United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/amg/jobs/5499075008",
+      "firstJobbyUrl": "https://firstjobby.com/companies/amg/inside-sales-engineer-applied-mechanical-group-0d8584?utm_source=reddit",
+      "postedAt": "2026-12-02T16:57:22.000Z",
+      "notable": 0
+    },
+    {
       "id": "7ff8a593-1375-47f5-af56-3005a6ee510a",
       "title": "Supply Chain Planner (IT)",
       "company": "SpaceX",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/recordedfuture/jobs/8966301002",
       "firstJobbyUrl": "https://firstjobby.com/companies/recordedfuture/business-development-representative-recorded-future-f1a6cc?utm_source=reddit",
       "postedAt": "2026-12-02T16:06:19.000Z",
-      "notable": 3
-    },
-    {
-      "id": "1465c000-5d15-4798-b37d-ceaaceddf877",
-      "title": "People and Culture Coordinator",
-      "company": "AccorHotel",
-      "place": "London, United Kingdom",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AccorHotel/744000164831439",
-      "firstJobbyUrl": "https://firstjobby.com/companies/accorhotel/people-and-culture-coordinator-accorhotel-add30a?utm_source=reddit",
-      "postedAt": "2026-12-02T16:03:30.437Z",
       "notable": 3
     }
   ],
