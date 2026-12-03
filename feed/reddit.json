@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:58:24.430Z",
+  "generatedAt": "2026-12-03T03:11:22.807Z",
   "jobs": [
     {
       "id": "6182bf1b-fcca-4962-97fa-b406cda6770e",
@@ -357,7 +357,7 @@
       "pay": null,
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://jj.wd5.myworkdayjobs.com/JJ/job/Chiyoda-Tokyo-Japan/XMLNAME--Innovative-Medicine--Experienced-Analyst--Data-Ops---Orchestration_R-111896",
+      "applyUrl": "https://jj.wd5.myworkdayjobs.com/jj/job/Chiyoda-Tokyo-Japan/XMLNAME--Innovative-Medicine--Experienced-Analyst--Data-Ops---Orchestration_R-111896",
       "firstJobbyUrl": "https://firstjobby.com/companies/jjorwd5orjj/innovative-medicine-experienced-analyst-data-ops-and-orchestration-johnson-and-j-db9cd1?utm_source=reddit",
       "postedAt": "2026-12-03T00:00:00.000Z",
       "notable": 2
@@ -1294,6 +1294,25 @@
       "notable": 2
     },
     {
+      "id": "38f5a48a-50d2-4c38-990a-0590b7310dbf",
+      "title": "Inventory Analyst I",
+      "company": "Jabil",
+      "place": "Malaysia",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Penang/Inventory-Analyst-I_J2461795",
+      "firstJobbyUrl": "https://firstjobby.com/companies/jabilorwd5orjabilcareers/inventory-analyst-i-jabil-facb73?utm_source=reddit",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "37414c81-ad0f-42cf-b904-f661ee35078d",
       "title": "Industrial Engineer (m/f/d)",
       "company": "Takraf",
@@ -1501,6 +1520,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/it-customer-service-associate-accenture-88693b?utm_source=reddit",
       "postedAt": "2026-12-03T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "278d1d3f-5e04-4612-b483-5c0e0ddb383b",
+      "title": "Assistant Officer (Global Intelligence and Strategy) - Office of Academic Strategy and Data Analytics",
+      "company": "Hkust",
+      "place": "Hong Kong",
+      "category": "Data",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://hkust.wd102.myworkdayjobs.com/HKUST/job/Clear-Water-Bay-Campus-Hong-Kong/Assistant-Officer--Global-Intelligence-and-Strategy----Office-of-Academic-Strategy-and-Data-Analytics_JR100781-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/hkustorwd102orhkust/assistant-officer-global-intelligence-and-strategy-office-of-academic-strategy-a-a071f1?utm_source=reddit",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "notable": 0
     },
     {
       "id": "22b2bd5c-70c1-412c-9118-7a0e1ff02334",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/toast/bilingual-strategic-cuisines-account-executive-smb-spanish-pomona-ca-toast-eca9d4?utm_source=reddit",
       "postedAt": "2026-12-02T15:16:22.000Z",
       "notable": 6
-    },
-    {
-      "id": "7d10d335-d053-491e-9d08-ddc8eb239f35",
-      "title": "Rental Coordinator",
-      "company": "EquipmentShare",
-      "place": "Baton Rouge, United States",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://www.equipmentshare.com/careers/openings/?gh_jid=8437856",
-      "firstJobbyUrl": "https://firstjobby.com/companies/equipmentsharecom/rental-coordinator-equipmentshare-b96fa5?utm_source=reddit",
-      "postedAt": "2026-12-02T15:15:43.000Z",
-      "notable": 3
-    },
-    {
-      "id": "9b4272a7-e562-41df-82a3-45f0e7829b41",
-      "title": "Software Engineer Graduate 2026/2027",
-      "company": "Arista Networks",
-      "place": "Dublin, Iran",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "New Grad",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AristaNetworks/744000164814840",
-      "firstJobbyUrl": "https://firstjobby.com/companies/aristanetworks/software-engineer-graduate-20262027-arista-networks-a3d999?utm_source=reddit",
-      "postedAt": "2026-12-02T15:15:26.101Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
