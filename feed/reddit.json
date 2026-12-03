@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:33:37.701Z",
+  "generatedAt": "2026-12-03T12:36:04.475Z",
   "jobs": [
     {
       "id": "0b2fbe65-cfd7-49ff-a2d8-c110d3041bb6",
@@ -3840,6 +3840,25 @@
       "notable": 3
     },
     {
+      "id": "e3eb5534-cb81-477f-9d4f-139a5252526b",
+      "title": "Service Engineer",
+      "company": "Videojet",
+      "place": "Beijing, China",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://veralto.wd1.myworkdayjobs.com/VideojetJobs/job/Beijing-Hebei-China/Service-Engineer_R10269992",
+      "firstJobbyUrl": "https://firstjobby.com/companies/veraltoorwd1orvideojetjobs/service-engineer-videojet-6ba239?utm_source=reddit",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "e1a3262a-4ff7-4372-8948-a4c00d3a7f52",
       "title": "AADC-Industry & Function-AI & Data-S&P AMBG - Analyst 6",
       "company": "Accenture",
@@ -7064,7 +7083,7 @@
       "pay": "$48.0K-$89.5K/yr",
       "minYears": 0,
       "season": null,
-      "applyUrl": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Wisconsin---Milwaukee-111-W-Pleasant-Street-Suite-200/Sales-Assistant---Group-Benefits_101376",
+      "applyUrl": "https://nationwide.wd1.myworkdayjobs.com/nationwide_career/job/Wisconsin---Milwaukee-111-W-Pleasant-Street-Suite-200/Sales-Assistant---Group-Benefits_101376",
       "firstJobbyUrl": "https://firstjobby.com/companies/nationwideorwd1ornationwidecareer/sales-assistant-group-benefits-nationwide-260973?utm_source=reddit",
       "postedAt": "2026-12-03T00:00:00.000Z",
       "notable": 4
@@ -8704,6 +8723,25 @@
       "notable": 2
     },
     {
+      "id": "3561c726-e26c-41ed-bc01-622304e783c9",
+      "title": "Sales Associate",
+      "company": "Rentokil Initial",
+      "place": "Saudi Arabia",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/2B279584F7",
+      "firstJobbyUrl": "https://firstjobby.com/companies/rentokil-initial/sales-associate-rentokil-initial-12c93c?utm_source=reddit",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "notable": 3
+    },
+    {
       "id": "354cb58f-c758-4529-b7ef-7e49ba0ce725",
       "title": "Quality Analyst (QA",
       "company": "Avanade",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/caiorwd5orcomputeraid/associate-it-analyst-data-protection-cai-68bf9a?utm_source=reddit",
       "postedAt": "2026-12-03T00:00:00.000Z",
       "notable": 2
-    },
-    {
-      "id": "1d5cca2d-644e-4654-b57a-9cca6bc591c5",
-      "title": "Data Engineer, Product 4A",
-      "company": "Genpact",
-      "place": "Kolkata, India",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Imagine-Tech-Park-Plot-no-6Kolkata/Data-Engineer--Product-4A_JR10035856",
-      "firstJobbyUrl": "https://firstjobby.com/companies/genpactorwd108orexternalcareers/data-engineer-product-4a-genpact-e6384e?utm_source=reddit",
-      "postedAt": "2026-12-03T00:00:00.000Z",
-      "notable": 2
-    },
-    {
-      "id": "1b167b81-d0af-45d3-8a6f-ada69466095f",
-      "title": "Eng Final Test I",
-      "company": "Axcelis",
-      "place": "South Korea",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "₩38.3M-₩57.5M/yr",
-      "minYears": 0,
-      "season": null,
-      "applyUrl": "https://axcelis.wd1.myworkdayjobs.com/Axcelis/job/Axcelis-Asia-Operations-Center-Korea/Eng-Final-Test-I_12232",
-      "firstJobbyUrl": "https://firstjobby.com/companies/axcelisorwd1oraxcelis/eng-final-test-i-axcelis-c18bed?utm_source=reddit",
-      "postedAt": "2026-12-03T00:00:00.000Z",
-      "notable": 4
     }
   ],
   "fakeEntryLevel": {
