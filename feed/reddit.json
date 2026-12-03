@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:29:55.491Z",
+  "generatedAt": "2026-12-03T05:38:21.339Z",
   "jobs": [
     {
       "id": "1c75aa5c-0776-4b84-8cfa-6d97be1b2482",
@@ -266,6 +266,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/nielseniq/data-design-specialist-nielseniq-6b051f?utm_source=reddit",
       "postedAt": "2026-12-03T01:25:50.904Z",
       "notable": 3
+    },
+    {
+      "id": "43e378f2-c41b-4e88-bb20-08b05ab855a6",
+      "title": "Software Engineer Intern, Summer 2027",
+      "company": "GoFundMe",
+      "place": "San Francisco, United States",
+      "category": "Engineering",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$35/hr",
+      "minYears": null,
+      "season": "Summer 2027",
+      "applyUrl": "https://job-boards.greenhouse.io/gofundme/jobs/8380406",
+      "firstJobbyUrl": "https://firstjobby.com/companies/gofundme/software-engineer-intern-summer-2027-gofundme-ebc73f?utm_source=reddit",
+      "postedAt": "2026-12-03T01:24:49.000Z",
+      "notable": 5
     },
     {
       "id": "fe57d06d-2b06-4609-a39f-5012c960a1a6",
@@ -2944,6 +2963,25 @@
       "applyUrl": "https://job-boards.greenhouse.io/personalisinc/jobs/8222622003",
       "firstJobbyUrl": "https://firstjobby.com/companies/personalisinc/software-quality-and-compliance-engineer-2-personalis-inc-746445?utm_source=reddit",
       "postedAt": "2026-12-02T23:51:25.000Z",
+      "notable": 3
+    },
+    {
+      "id": "d21da161-ef9b-4677-b916-99ac3245e063",
+      "title": "Sales Development Representative",
+      "company": "SewerAI Corporation",
+      "place": "Remote",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$60.0K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/sewer-ai/29058bd1-c5ae-4104-ab4d-b4822e59c7a8",
+      "firstJobbyUrl": "https://firstjobby.com/companies/sewer-ai/sales-development-representative-sewerai-corporation-0d4439?utm_source=reddit",
+      "postedAt": "2026-12-02T23:42:53.733Z",
       "notable": 3
     },
     {
@@ -7675,7 +7713,7 @@
       "applyUrl": "https://www.kkr.com/careers/student-careers/student-career-opportunities/post?gh_jid=6264028004",
       "firstJobbyUrl": "https://firstjobby.com/companies/staged/portfolio-monitoring-unit-2027-graduate-analyst-student-careers-at-kkr-7274c6?utm_source=reddit",
       "postedAt": "2026-12-02T18:01:50.000Z",
-      "notable": 3
+      "notable": 1
     },
     {
       "id": "8e85e82e-82a0-4dd2-a9c4-a7a3e4de6dbc",
@@ -7732,7 +7770,7 @@
       "applyUrl": "https://www.kkr.com/careers/student-careers/student-career-opportunities/post?gh_jid=6278187004",
       "firstJobbyUrl": "https://firstjobby.com/companies/staged/k-star-2027-graduate-analyst-student-careers-at-kkr-275f2e?utm_source=reddit",
       "postedAt": "2026-12-02T17:57:05.000Z",
-      "notable": 3
+      "notable": 1
     },
     {
       "id": "9e497978-cc7c-4297-bdcc-b326ffd08823",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/septeo/ai-engineer-hf-septeo-b02cd2?utm_source=reddit",
       "postedAt": "2026-12-02T16:53:16.733Z",
       "notable": 2
-    },
-    {
-      "id": "4fe321aa-ae4f-4bed-afc4-996952d54c2b",
-      "title": "Software Engineer, Modeling and Simulation",
-      "company": "Kairos Power",
-      "place": "Alameda, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$106.3K-$125.1K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/kairospower/jobs/6240950004",
-      "firstJobbyUrl": "https://firstjobby.com/companies/kairospower/software-engineer-modeling-and-simulation-kairos-power-546b17?utm_source=reddit",
-      "postedAt": "2026-12-02T16:51:46.000Z",
-      "notable": 5
-    },
-    {
-      "id": "5e8baf72-12e7-42be-8a90-26b7892fb1e8",
-      "title": "Environmental Scientist (m/w/d)",
-      "company": "AECOM",
-      "place": "Stuttgart, Germany",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000164843700",
-      "firstJobbyUrl": "https://firstjobby.com/companies/aecom2/environmental-scientist-mwd-aecom-77baeb?utm_source=reddit",
-      "postedAt": "2026-12-02T16:49:32.697Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
