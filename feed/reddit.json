@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:39:51.766Z",
+  "generatedAt": "2026-12-03T13:45:25.515Z",
   "jobs": [
     {
       "id": "4a9aa568-7963-4fce-b68b-8ef4effd00ff",
@@ -740,6 +740,25 @@
       "applyUrl": "https://www.janestreet.com/join-jane-street/apply/8959817002?gh_jid=8959817002",
       "firstJobbyUrl": "https://firstjobby.com/companies/janestreet/employee-compliance-analyst-jane-street-7e45f8?utm_source=reddit",
       "postedAt": "2026-12-03T09:44:35.000Z",
+      "notable": 3
+    },
+    {
+      "id": "a3503bb7-74a0-4291-a66e-11ca56fc67e4",
+      "title": "Client Operations Administrator- (4 Months FTC)",
+      "company": "Triple Point",
+      "place": "London, United Kingdom",
+      "category": "Operations",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.eu.greenhouse.io/triplepointllp/jobs/5057436101",
+      "firstJobbyUrl": "https://firstjobby.com/companies/triplepointllp/client-operations-administrator-4-months-ftc-triple-point-c51fba?utm_source=reddit",
+      "postedAt": "2026-12-03T09:44:20.000Z",
       "notable": 3
     },
     {
@@ -9479,25 +9498,6 @@
       "season": null,
       "applyUrl": "https://medline.wd5.myworkdayjobs.com/Medline/job/Pune/Analyst-Operations_R2621042",
       "firstJobbyUrl": "https://firstjobby.com/companies/medlineorwd5ormedline/analyst-operations-medline-545123?utm_source=reddit",
-      "postedAt": "2026-12-03T00:00:00.000Z",
-      "notable": 2
-    },
-    {
-      "id": "43bbf839-ffa7-4559-be9c-b7f9620e60f8",
-      "title": "Project Member - Information Security Management Office, Information Security & Privacy Governance Department (ISPD)",
-      "company": "Rakuten",
-      "place": "Tokyo, Japan",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://rakuten.wd1.myworkdayjobs.com/RakutenInc/job/Tokyo-Japan/Project-Member---Information-Security-Management-Office--Information-Security---Privacy-Governance-Department--ISPD-_1040156-159",
-      "firstJobbyUrl": "https://firstjobby.com/companies/rakutenorwd1orrakuteninc/project-member-information-security-management-office-information-security-and-p-5cfe1c?utm_source=reddit",
       "postedAt": "2026-12-03T00:00:00.000Z",
       "notable": 2
     }
