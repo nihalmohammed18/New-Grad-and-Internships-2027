@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:08:27.425Z",
+  "generatedAt": "2026-12-03T21:22:43.201Z",
   "jobs": [
     {
       "id": "079be2e8-f6d3-44e7-9ef4-b851b86f4618",
@@ -7963,6 +7963,25 @@
       "notable": 3
     },
     {
+      "id": "c215eb24-ae1f-44a8-b769-6d001ec70f71",
+      "title": "Forward Deployed Engineer",
+      "company": "Hatch",
+      "place": "New York City, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$144.0K-$200.0K/yr",
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/Hatch/8721b14c-a9f9-4c55-938c-5d6efc4933f2",
+      "firstJobbyUrl": "https://firstjobby.com/companies/hatch-ashby/forward-deployed-engineer-hatch-1d4b1b?utm_source=reddit",
+      "postedAt": "2026-12-03T11:15:07.406Z",
+      "notable": 3
+    },
+    {
       "id": "bf170796-a043-4dc9-aecb-1b9571f702fb",
       "title": "Payment Operations Junior Specialist (1 year fixed-term) (m/f/d)",
       "company": "Billie",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/jobgether/889285ec-05c8-4c30-b618-b62db759bddc",
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/full-stack-developer-snowflake-spcs-jobgether-504092?utm_source=reddit",
       "postedAt": "2026-12-03T09:49:05.907Z",
-      "notable": 3
-    },
-    {
-      "id": "f7f13400-0125-4522-ae8f-acd8f7e33ce6",
-      "title": "Full Stack Developer (Snowflake / SPCS)",
-      "company": "Jobgether",
-      "place": "Remote from EU",
-      "category": "Engineering",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": "January 2027",
-      "applyUrl": "https://jobs.lever.co/jobgether/7bc59c1a-74f1-48e4-97d6-e110174b8cb5",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/full-stack-developer-snowflake-spcs-jobgether-3d604e?utm_source=reddit",
-      "postedAt": "2026-12-03T09:48:51.167Z",
       "notable": 3
     }
   ],
