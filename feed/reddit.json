@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:05:51.157Z",
+  "generatedAt": "2026-12-03T21:08:27.425Z",
   "jobs": [
     {
       "id": "079be2e8-f6d3-44e7-9ef4-b851b86f4618",
@@ -75,6 +75,25 @@
       "applyUrl": "https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002",
       "firstJobbyUrl": "https://firstjobby.com/companies/databricks/associate-forward-deployed-engineer-fde-databricks-476db3?utm_source=reddit",
       "postedAt": "2026-12-03T20:35:21.000Z",
+      "notable": 3
+    },
+    {
+      "id": "43530bb1-c79a-49c0-8b9f-63e78763b58c",
+      "title": "Customer Experience Associate",
+      "company": "Silnahealth Com",
+      "place": "Remote",
+      "category": "Customer Support",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$26/hr",
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/silnahealth.com/40b732d1-0516-4a5d-a126-7c11dc7e7d2a",
+      "firstJobbyUrl": "https://firstjobby.com/companies/silnahealthcom/customer-experience-associate-silnahealth-com-591d8b?utm_source=reddit",
+      "postedAt": "2026-12-03T20:30:30.556Z",
       "notable": 3
     },
     {
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/jobgether/7bc59c1a-74f1-48e4-97d6-e110174b8cb5",
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/full-stack-developer-snowflake-spcs-jobgether-3d604e?utm_source=reddit",
       "postedAt": "2026-12-03T09:48:51.167Z",
-      "notable": 3
-    },
-    {
-      "id": "21709737-ba7f-44c2-a742-5cf4028dd22f",
-      "title": "Full Stack Developer (Snowflake / SPCS)",
-      "company": "Jobgether",
-      "place": "Remote from Spain",
-      "category": "Engineering",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": "January 2027",
-      "applyUrl": "https://jobs.lever.co/jobgether/2c05c7fc-4d87-459b-b412-659adfb4a71c",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/full-stack-developer-snowflake-spcs-jobgether-2ccf98?utm_source=reddit",
-      "postedAt": "2026-12-03T09:48:37.753Z",
       "notable": 3
     }
   ],
