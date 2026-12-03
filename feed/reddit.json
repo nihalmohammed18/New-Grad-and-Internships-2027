@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:15:52.461Z",
+  "generatedAt": "2026-12-03T13:20:14.367Z",
   "jobs": [
     {
       "id": "4a9aa568-7963-4fce-b68b-8ef4effd00ff",
@@ -7640,6 +7640,25 @@
       "notable": 2
     },
     {
+      "id": "79e76af8-d01f-4626-8c23-4a6c83d18141",
+      "title": "Robot Framework & Appium Automation Engineer-Eggplant",
+      "company": "Two95 International Inc.",
+      "place": "Kuala Lumpur, Malaysia",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/7A063126DF",
+      "firstJobbyUrl": "https://firstjobby.com/companies/two95-international-inc-3/robot-framework-and-appium-automation-engineer-eggplant-two95-international-inc-d3e5aa?utm_source=reddit",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "notable": 3
+    },
+    {
       "id": "79d596bb-adf5-4564-bbb3-ca8f49485a2b",
       "title": "Digital Core - Software Engineer",
       "company": "Accenture",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/axcelisorwd1oraxcelis/final-test-eng-axcelis-829f99?utm_source=reddit",
       "postedAt": "2026-12-03T00:00:00.000Z",
       "notable": 4
-    },
-    {
-      "id": "37e14e3c-f2b6-41ea-970b-7deb5f48ca56",
-      "title": "Greek Sales Advisor",
-      "company": "Atlean World",
-      "place": "Lisbon, Portugal",
-      "category": "Sales",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://apply.workable.com/j/C668077C48",
-      "firstJobbyUrl": "https://firstjobby.com/companies/atleanworld/greek-sales-advisor-atlean-world-f37395?utm_source=reddit",
-      "postedAt": "2026-12-03T00:00:00.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
