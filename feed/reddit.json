@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:00:40.548Z",
+  "generatedAt": "2026-12-03T06:11:06.070Z",
   "jobs": [
     {
       "id": "6deb2f85-a3a7-47fe-b1f1-9f8193767c09",
@@ -1408,6 +1408,25 @@
       "notable": 2
     },
     {
+      "id": "c4a18126-6dc9-47a4-ae5d-d2565767baa5",
+      "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+      "company": "Zebra",
+      "place": "Bengaluru, India",
+      "category": "Engineering",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 0,
+      "season": null,
+      "applyUrl": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104101",
+      "firstJobbyUrl": "https://firstjobby.com/companies/zebraorwd501orzebracareers/2027-6-month-internship-bengaluru-software-engineering-zebra-556baa?utm_source=reddit",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "c36ca70e-9dde-4128-b630-8fdd0c1317e3",
       "title": "IT Customer Service Associate",
       "company": "Accenture",
@@ -1670,6 +1689,25 @@
       "season": null,
       "applyUrl": "https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/China-Shanghai/Remote-Engineer_4038911",
       "firstJobbyUrl": "https://firstjobby.com/companies/agilentorwd5oragilentcareers/remote-engineer-agilent-57a090?utm_source=reddit",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "9ba6668e-c9ef-4990-a7c3-b003ae69bd54",
+      "title": "Dispute Analyst",
+      "company": "Visa",
+      "place": "Pasay, Philippines",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://visa.wd5.myworkdayjobs.com/Visa/job/PH---Pasay-Philippines---Manila/Dispute-Analyst_REF090750W-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/visaorwd5orvisa/dispute-analyst-visa-44106b?utm_source=reddit",
       "postedAt": "2026-12-03T00:00:00.000Z",
       "notable": 2
     },
@@ -2299,6 +2337,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/borgwarnerorwd5orborgwarnercareers/qms-engineer-borgwarner-65e0dc?utm_source=reddit",
       "postedAt": "2026-12-03T00:00:00.000Z",
       "notable": 3
+    },
+    {
+      "id": "52781745-7973-43cf-b96f-30cd8f0091e9",
+      "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+      "company": "Zebra",
+      "place": "Bengaluru, India",
+      "category": "Engineering",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": "2027 (6 Month) Internship",
+      "applyUrl": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104100-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/zebraorwd501orzebracareers/2027-6-month-internship-bengaluru-software-engineering-zebra-aeb9ab?utm_source=reddit",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "51e66ff0-f5db-41a5-a60d-555635079cf3",
@@ -8894,25 +8951,6 @@
       "notable": 3
     },
     {
-      "id": "8dab197b-4971-4065-a2db-444b369c0108",
-      "title": "Product Support Engineer",
-      "company": "Semperis",
-      "place": "Ramat Gan, Israel",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/semperis/ab374b87-8b60-4ede-a6b6-13c6289acab4",
-      "firstJobbyUrl": "https://firstjobby.com/companies/semperis/product-support-engineer-semperis-a2b7e4?utm_source=reddit",
-      "postedAt": "2026-12-02T17:14:02.857Z",
-      "notable": 1
-    },
-    {
       "id": "68522e46-3533-45c0-9e35-c3f53aa1beec",
       "title": "Platform Automation and Infrastructure Engineer",
       "company": "Kairos Power",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/d2l/product-support-analyst-6-month-contract-d2l-ba5210?utm_source=reddit",
       "postedAt": "2026-12-02T16:59:55.000Z",
       "notable": 1
-    },
-    {
-      "id": "0ec47746-2e4a-4d58-b2d9-72194dd7a169",
-      "title": "Account Executive, Mid-Market",
-      "company": "Mento",
-      "place": "Los Angeles, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$100.0K-$125.0K/yr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/mento/4e218836-e577-4313-96d7-9b7e33381e3c",
-      "firstJobbyUrl": "https://firstjobby.com/companies/mento-ashby/account-executive-mid-market-mento-7a116b?utm_source=reddit",
-      "postedAt": "2026-12-02T16:58:32.077Z",
-      "notable": 3
-    },
-    {
-      "id": "1d66fc41-3720-48ae-bda9-987a81bf53e1",
-      "title": "Production Test Technician",
-      "company": "Arc Boat Company",
-      "place": "Torrance, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$32-$39/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5497953008",
-      "firstJobbyUrl": "https://firstjobby.com/companies/arcboatcompany/production-test-technician-arc-boat-company-3fad6d?utm_source=reddit",
-      "postedAt": "2026-12-02T16:57:40.000Z",
-      "notable": 4
     }
   ],
   "fakeEntryLevel": {
