@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T22:20:28.704Z",
+  "generatedAt": "2026-12-03T22:33:01.147Z",
   "jobs": [
     {
       "id": "079be2e8-f6d3-44e7-9ef4-b851b86f4618",
@@ -380,6 +380,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/smithrx/patient-access-programs-operations-specialist-smithrx-826502?utm_source=reddit",
       "postedAt": "2026-12-03T19:38:33.000Z",
       "notable": 3
+    },
+    {
+      "id": "aa3840a7-f7e5-4770-a852-a72f63bca846",
+      "title": "EUD Infrastructure & Readiness Practitioner",
+      "company": "SteerBridge",
+      "place": "Washington, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$100.0K-$120.0K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.lever.co/steerbridge/8687fe87-80d5-4ebc-90f2-369c5257aaa7",
+      "firstJobbyUrl": "https://firstjobby.com/companies/steerbridge/eud-infrastructure-and-readiness-practitioner-steerbridge-2ba362?utm_source=reddit",
+      "postedAt": "2026-12-03T19:34:00.645Z",
+      "notable": 5
     },
     {
       "id": "ec82f8c0-e918-47ad-a909-837a5cc5dae6",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/SopraSteria1/744000164994689",
       "firstJobbyUrl": "https://firstjobby.com/companies/soprasteria1/preparateur-methodes-aeronautique-hf-sopra-steria-e41295?utm_source=reddit",
       "postedAt": "2026-12-03T09:55:12.889Z",
-      "notable": 3
-    },
-    {
-      "id": "4dbe015d-270f-4185-88e4-3e088bbb3ba1",
-      "title": "Creative (Motion Design)",
-      "company": "Jobgether",
-      "place": "Remote from France",
-      "category": "Design",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/6f9546e7-5f59-4e8f-8a33-44b1b2b5da37",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/creative-motion-design-jobgether-69602f?utm_source=reddit",
-      "postedAt": "2026-12-03T09:54:56.135Z",
       "notable": 3
     }
   ],
