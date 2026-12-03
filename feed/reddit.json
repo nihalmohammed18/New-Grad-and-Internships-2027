@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:08:01.471Z",
+  "generatedAt": "2026-12-03T05:17:46.697Z",
   "jobs": [
     {
       "id": "1c75aa5c-0776-4b84-8cfa-6d97be1b2482",
@@ -37,6 +37,25 @@
       "applyUrl": "https://jobs.smartrecruiters.com/SyngentaGroup/744000164949079-sales-executive-mekong-2",
       "firstJobbyUrl": "https://firstjobby.com/companies/syngentagroup/sales-executive-mekong-2-syngenta-group-9f1e61?utm_source=reddit",
       "postedAt": "2026-12-03T04:03:05.650Z",
+      "notable": 3
+    },
+    {
+      "id": "d1d0779f-567a-4039-aabd-c7331fd5ee87",
+      "title": "Closing Coordinator",
+      "company": "Better Tax Relief",
+      "place": "Irvine, United States",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$23-$26/hr",
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/bettertaxrelief/jobs/5315241007",
+      "firstJobbyUrl": "https://firstjobby.com/companies/bettertaxrelief/closing-coordinator-better-tax-relief-e65d95?utm_source=reddit",
+      "postedAt": "2026-12-03T03:56:19.000Z",
       "notable": 3
     },
     {
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/machinifyinc/jobs/4530660009",
       "firstJobbyUrl": "https://firstjobby.com/companies/machinifyinc/healthcare-customer-service-specialist-ii-sca-machinify-9e4c2d?utm_source=reddit",
       "postedAt": "2026-12-02T16:38:07.000Z",
-      "notable": 3
-    },
-    {
-      "id": "b4b29874-6cce-4986-bb6b-af2ed5c962aa",
-      "title": "Ingénieur NetDevOps / Automatisation Réseau (H/F)",
-      "company": "EVERIENCE",
-      "place": "Lyon, France",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/EVERIENCE/744000164841188",
-      "firstJobbyUrl": "https://firstjobby.com/companies/everience/ingenieur-netdevops-automatisation-reseau-hf-everience-467768?utm_source=reddit",
-      "postedAt": "2026-12-02T16:37:24.867Z",
       "notable": 3
     }
   ],
