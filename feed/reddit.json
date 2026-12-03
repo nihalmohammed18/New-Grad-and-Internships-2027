@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T22:46:18.435Z",
+  "generatedAt": "2026-12-03T23:05:21.346Z",
   "jobs": [
     {
       "id": "079be2e8-f6d3-44e7-9ef4-b851b86f4618",
@@ -1577,6 +1577,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/interdependence/content-writer-interdependence-b6f5dc?utm_source=reddit",
       "postedAt": "2026-12-03T17:57:59.000Z",
       "notable": 1
+    },
+    {
+      "id": "440d94b9-fce5-4940-ad69-2cfc0135c9e7",
+      "title": "Mid-Market Account Manager",
+      "company": "Flex",
+      "place": "New York, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$88.4K-$130.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/flex/jobs/4753696005",
+      "firstJobbyUrl": "https://firstjobby.com/companies/flex/mid-market-account-manager-flex-731e87?utm_source=reddit",
+      "postedAt": "2026-12-03T17:56:58.000Z",
+      "notable": 3
     },
     {
       "id": "8719993f-d438-4dcf-8dcf-a9c926e840a5",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/paddle-ashby/people-operations-specialist-paddle-9d9afd?utm_source=reddit",
       "postedAt": "2026-12-03T10:26:27.318Z",
       "notable": 1
-    },
-    {
-      "id": "99d3a0ae-7e39-4264-a9c9-de2b178a9190",
-      "title": "System Test Trainee",
-      "company": "Bosch Group",
-      "place": "Budapest, Hungary",
-      "category": "Engineering",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165002409",
-      "firstJobbyUrl": "https://firstjobby.com/companies/boschgroup/system-test-trainee-bosch-group-ceabe0?utm_source=reddit",
-      "postedAt": "2026-12-03T10:25:58.675Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
