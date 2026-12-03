@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:50:48.657Z",
+  "generatedAt": "2026-12-03T06:57:03.258Z",
   "jobs": [
     {
       "id": "6deb2f85-a3a7-47fe-b1f1-9f8193767c09",
@@ -265,6 +265,25 @@
       "applyUrl": "https://www.jumptrading.com/hr/job?gh_jid=8377367",
       "firstJobbyUrl": "https://firstjobby.com/companies/jumptrading/python-software-engineer-jump-trading-bc2527?utm_source=reddit",
       "postedAt": "2026-12-03T02:07:46.000Z",
+      "notable": 3
+    },
+    {
+      "id": "d24a4fc7-e74c-487d-b9f1-fbbdd55e6e15",
+      "title": "Sales Associate",
+      "company": "Lalamove",
+      "place": "Chicago, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://jobs.lever.co/lalamove/0c0f5c6a-4fe5-41c7-b482-6621fc2b1a28",
+      "firstJobbyUrl": "https://firstjobby.com/companies/lalamove/sales-associate-lalamove-281cf5?utm_source=reddit",
+      "postedAt": "2026-12-03T02:01:02.267Z",
       "notable": 3
     },
     {
@@ -4024,7 +4043,7 @@
       "pay": null,
       "minYears": 1,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Sutherland/744000164910168-customer-service-claims-and-life-insurance-advisor",
+      "applyUrl": "https://jobs.smartrecruiters.com/Sutherland/744000164910168",
       "firstJobbyUrl": "https://firstjobby.com/companies/sutherland/customer-service-claims-and-life-insurance-advisor-sutherland-ecce34?utm_source=reddit",
       "postedAt": "2026-12-02T22:48:53.672Z",
       "notable": 2
@@ -6285,7 +6304,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000164889429-logisitic-operations-assistant",
+      "applyUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000164889429",
       "firstJobbyUrl": "https://firstjobby.com/companies/deliveryhero/logisitic-operations-assistant-delivery-hero-3865d4?utm_source=reddit",
       "postedAt": "2026-12-02T20:32:43.319Z",
       "notable": 3
@@ -6608,7 +6627,7 @@
       "pay": null,
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AbbVie/3743990017198236-virtual-sales-rep-i",
+      "applyUrl": "https://jobs.smartrecruiters.com/AbbVie/3743990017198236",
       "firstJobbyUrl": "https://firstjobby.com/companies/abbvie/virtual-sales-rep-i-abbvie-5eb02f?utm_source=reddit",
       "postedAt": "2026-12-02T20:11:15.335Z",
       "notable": 3
@@ -7083,7 +7102,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/TurnerTownsend/744000164875149-assistant-project-manager-construction",
+      "applyUrl": "https://jobs.smartrecruiters.com/TurnerTownsend/744000164875149",
       "firstJobbyUrl": "https://firstjobby.com/companies/turnertownsend/assistant-project-manager-construction-turner-and-townsend-e35d8c?utm_source=reddit",
       "postedAt": "2026-12-02T19:35:40.475Z",
       "notable": 3
@@ -8299,7 +8318,7 @@
       "pay": null,
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AbbVie/3743990017193666-engineer-quality",
+      "applyUrl": "https://jobs.smartrecruiters.com/AbbVie/3743990017193666",
       "firstJobbyUrl": "https://firstjobby.com/companies/abbvie/engineer-quality-abbvie-65d25d?utm_source=reddit",
       "postedAt": "2026-12-02T18:11:01.813Z",
       "notable": 3
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/dhpace/jobs/5499113008",
       "firstJobbyUrl": "https://firstjobby.com/companies/dhpace/business-development-sales-representative-dh-pace-91bd1d?utm_source=reddit",
       "postedAt": "2026-12-02T17:11:52.000Z",
-      "notable": 3
-    },
-    {
-      "id": "f5709eec-7884-4a6e-9415-a018a823fa82",
-      "title": "Compliance Operations Assistant",
-      "company": "Convera",
-      "place": "Santa Ana, Costa Rica",
-      "category": "Operations",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.eu.greenhouse.io/convera/jobs/5057461101",
-      "firstJobbyUrl": "https://firstjobby.com/companies/convera/compliance-operations-assistant-convera-24b720?utm_source=reddit",
-      "postedAt": "2026-12-02T17:11:12.000Z",
       "notable": 3
     }
   ],
