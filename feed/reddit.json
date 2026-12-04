@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:00:31.684Z",
+  "generatedAt": "2026-12-04T04:03:41.708Z",
   "jobs": [
     {
       "id": "d4a7b675-c698-4b67-9a25-a323f57ca4dc",
@@ -38,6 +38,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/northwesternmedicine/medical-laboratory-scientist-chemistry-full-time-evenings-sign-on-bonus-offered--6041d1?utm_source=reddit",
       "postedAt": "2026-12-04T02:42:24.841Z",
       "notable": 3
+    },
+    {
+      "id": "118f065d-663e-4f5f-93fd-b2f9bbc99658",
+      "title": "Associate Research Partner, Frontier AI",
+      "company": "Turing",
+      "place": "Palo Alto, United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/turing/jobs/6279248004",
+      "firstJobbyUrl": "https://firstjobby.com/companies/turing/associate-research-partner-frontier-ai-turing-731f63?utm_source=reddit",
+      "postedAt": "2026-12-04T02:25:06.000Z",
+      "notable": 1
     },
     {
       "id": "e6dd0f44-0b03-4485-8e92-00f7cab398fc",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/software-engineer-i-fullstack-disputes-platform-jobgether-8738a5?utm_source=reddit",
       "postedAt": "2026-12-03T13:38:59.832Z",
       "notable": 5
-    },
-    {
-      "id": "7a330448-ffbc-4a0e-886b-847d10f678f2",
-      "title": "People Operations Associate",
-      "company": "Wayve",
-      "place": "London, United Kingdom",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": "wont_sponsor",
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/wayve/2a884c86-47b5-413b-a2f1-357a19df520a",
-      "firstJobbyUrl": "https://firstjobby.com/companies/wayve-ashby/people-operations-associate-wayve-ef25b3?utm_source=reddit",
-      "postedAt": "2026-12-03T13:38:26.561Z",
-      "notable": 4
     }
   ],
   "fakeEntryLevel": {
