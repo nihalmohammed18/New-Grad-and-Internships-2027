@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:29:28.726Z",
+  "generatedAt": "2026-12-04T00:46:12.187Z",
   "jobs": [
     {
       "id": "236c6157-0bf9-444e-b772-82348356bf33",
@@ -437,6 +437,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/sample-registration-support-technician-environment-testing-eurofins-05e81f?utm_source=reddit",
       "postedAt": "2026-12-03T21:29:05.087Z",
       "notable": 5
+    },
+    {
+      "id": "848cff77-e9a9-4dda-9d9e-aaa864d35f76",
+      "title": "AI Operations Intern",
+      "company": "Aptura",
+      "place": "London, United Kingdom",
+      "category": "Data",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/aptura/ebad3d70-496d-4e81-a790-8674b0e9d147",
+      "firstJobbyUrl": "https://firstjobby.com/companies/aptura/ai-operations-intern-aptura-bcf2ee?utm_source=reddit",
+      "postedAt": "2026-12-03T21:26:40.424Z",
+      "notable": 2
     },
     {
       "id": "9d756e42-4107-43df-a1e5-3afc5e0a7a1d",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/onetrust/jobs/8414879",
       "firstJobbyUrl": "https://firstjobby.com/companies/onetrust/sales-development-representative-spanish-speaking-onetrust-bb8be4?utm_source=reddit",
       "postedAt": "2026-12-03T11:41:30.000Z",
-      "notable": 3
-    },
-    {
-      "id": "1e1115eb-4d4a-4010-8d91-eafcc9637488",
-      "title": "Stationary Engineer",
-      "company": "City of New York",
-      "place": "New York City, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211391",
-      "firstJobbyUrl": "https://firstjobby.com/companies/cityofnewyork/stationary-engineer-city-of-new-york-2c100e?utm_source=reddit",
-      "postedAt": "2026-12-03T11:37:16.250Z",
       "notable": 3
     }
   ],
