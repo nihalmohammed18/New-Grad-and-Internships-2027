@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-04T01:43:41.392Z",
+  "generatedAt": "2026-12-04T01:48:19.149Z",
   "jobs": [
+    {
+      "id": "d01655d3-2843-4981-94fd-d985a5391e7e",
+      "title": "Network Operations Engineer (SpaceXSI/Starlink)",
+      "company": "SpaceX_Global",
+      "place": "Dublin, Ireland",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/spacexglobal/jobs/8969997002",
+      "firstJobbyUrl": "https://firstjobby.com/companies/spacexglobal/network-operations-engineer-spacexsistarlink-spacexglobal-a7d076?utm_source=reddit",
+      "postedAt": "2026-12-04T00:53:26.000Z",
+      "notable": 3
+    },
     {
       "id": "236c6157-0bf9-444e-b772-82348356bf33",
       "title": "Professional Designers: Original Design and AI Evaluation",
@@ -512,6 +531,25 @@
       "applyUrl": "https://job-boards.greenhouse.io/dhpace/jobs/5501648008",
       "firstJobbyUrl": "https://firstjobby.com/companies/dhpace/outside-commercial-sales-representative-must-have-integrated-security-systems-ex-75155e?utm_source=reddit",
       "postedAt": "2026-12-03T21:51:52.000Z",
+      "notable": 3
+    },
+    {
+      "id": "4065b41b-6d09-46da-9db1-59f8a641969b",
+      "title": "Junior Product Manager - Apprenticeship (f/m/d)",
+      "company": "Decathlon Digital FR",
+      "place": "Lille, France",
+      "category": "Product",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.eu.greenhouse.io/decathlontechnology/jobs/5057889101",
+      "firstJobbyUrl": "https://firstjobby.com/companies/decathlontechnology/junior-product-manager-apprenticeship-fmd-decathlon-digital-fr-54cdc0?utm_source=reddit",
+      "postedAt": "2026-12-03T21:50:24.000Z",
       "notable": 3
     },
     {
@@ -2925,7 +2963,7 @@
       "applyUrl": "https://procogia.com/about-us/careers/?gh_jid=5500813008",
       "firstJobbyUrl": "https://firstjobby.com/companies/procogia/sales-development-representative-intern-procogia-8cfd28?utm_source=reddit",
       "postedAt": "2026-12-03T18:22:55.000Z",
-      "notable": 3
+      "notable": 1
     },
     {
       "id": "b7314cab-ff3b-489c-b341-39cb3b53269e",
@@ -9461,44 +9499,6 @@
       "applyUrl": "https://trinitylogistics.com/join-us/job/?gh_jid=8967169002",
       "firstJobbyUrl": "https://firstjobby.com/companies/trinitylogistics/business-development-representative-trinity-logistics-18fc8a?utm_source=reddit",
       "postedAt": "2026-12-03T12:31:33.000Z",
-      "notable": 3
-    },
-    {
-      "id": "77b2d1cc-2f39-454d-aac9-d946569f2844",
-      "title": "Operations Representative",
-      "company": "Zelh",
-      "place": "Remote from United States",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://zelh.recruitee.com/o/operations-representative-12",
-      "firstJobbyUrl": "https://firstjobby.com/companies/zelh/operations-representative-zelh-00ab6e?utm_source=reddit",
-      "postedAt": "2026-12-03T12:30:24.000Z",
-      "notable": 2
-    },
-    {
-      "id": "4918d3ff-4fd2-4580-ae0b-de0dfeda18f0",
-      "title": "Application Engineer Mobile Electronics (Dutch Speaking)",
-      "company": "Bosch Group",
-      "place": "Eindhoven, Netherlands",
-      "category": "Engineering",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165025716",
-      "firstJobbyUrl": "https://firstjobby.com/companies/boschgroup/application-engineer-mobile-electronics-dutch-speaking-bosch-group-015ddf?utm_source=reddit",
-      "postedAt": "2026-12-03T12:28:51.852Z",
       "notable": 3
     }
   ],
