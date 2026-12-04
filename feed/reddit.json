@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:07:50.181Z",
+  "generatedAt": "2026-12-04T03:32:43.746Z",
   "jobs": [
     {
       "id": "e6dd0f44-0b03-4485-8e92-00f7cab398fc",
@@ -950,6 +950,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/artefactlinkedin/ai-applied-engineer-linkedin-job-wrapping-586a45?utm_source=reddit",
       "postedAt": "2026-12-03T22:30:37.000Z",
       "notable": 4
+    },
+    {
+      "id": "6985decd-a429-4715-ad5c-a6b228223ac5",
+      "title": "Strategy & Operations Analyst (copy)",
+      "company": "Tryjeeves",
+      "place": "Mexico City, Mexico",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.lever.co/tryjeeves/0b0b297f-dc70-4eeb-afe9-9578d299ab7c",
+      "firstJobbyUrl": "https://firstjobby.com/companies/tryjeeves/strategy-and-operations-analyst-copy-tryjeeves-3b805c?utm_source=reddit",
+      "postedAt": "2026-12-03T22:27:57.051Z",
+      "notable": 1
     },
     {
       "id": "6a5261fb-a860-4f85-97da-3a20b5acacdf",
@@ -3416,7 +3435,7 @@
       "pay": "$66.0K-$94.0K/yr",
       "minYears": 1,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/LinkedIn3/744000165110089-sales-development-representative-1",
+      "applyUrl": "https://jobs.smartrecruiters.com/LinkedIn3/744000165110089",
       "firstJobbyUrl": "https://firstjobby.com/companies/linkedin3/sales-development-representative-1-linkedin-610a6f?utm_source=reddit",
       "postedAt": "2026-12-03T18:44:42.247Z",
       "notable": 5
@@ -6950,7 +6969,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/MSXInternational/3743990017218066-technicien-diagnostic-itinerant-automobile-h-f",
+      "applyUrl": "https://jobs.smartrecruiters.com/MSXInternational/3743990017218066",
       "firstJobbyUrl": "https://firstjobby.com/companies/msxinternational/technicien-diagnostic-itinerant-automobile-hf-msx-international-9bb431?utm_source=reddit",
       "postedAt": "2026-12-03T15:24:29.023Z",
       "notable": 3
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/inetum2/developpeur-full-stack-java-angular-hf-inetum-226e25?utm_source=reddit",
       "postedAt": "2026-12-03T13:30:17.379Z",
       "notable": 3
-    },
-    {
-      "id": "4144c7ea-5a89-484a-b325-a58ddae9c178",
-      "title": "Operational Excellence Analyst",
-      "company": "Zilch",
-      "place": "Lithuania",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/zilch/f3d98eda-b1e3-4e30-b687-123ee99f8369",
-      "firstJobbyUrl": "https://firstjobby.com/companies/zilch-ashby/operational-excellence-analyst-zilch-b5700c?utm_source=reddit",
-      "postedAt": "2026-12-03T13:28:07.270Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
