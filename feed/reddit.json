@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:03:11.005Z",
+  "generatedAt": "2026-12-04T03:07:50.181Z",
   "jobs": [
     {
       "id": "e6dd0f44-0b03-4485-8e92-00f7cab398fc",
@@ -266,6 +266,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/spacex/business-operations-analyst-human-data-spacex-14c86b?utm_source=reddit",
       "postedAt": "2026-12-04T00:52:48.000Z",
       "notable": 4
+    },
+    {
+      "id": "23bcca9a-9546-4dc6-af33-e5e483f2e088",
+      "title": "Product Operations Analyst",
+      "company": "MAJORITY",
+      "place": "Bogotá, Colombia",
+      "category": "Product",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/rebtel/jobs/8971854002",
+      "firstJobbyUrl": "https://firstjobby.com/companies/rebtel/product-operations-analyst-majority-e8beeb?utm_source=reddit",
+      "postedAt": "2026-12-04T00:49:15.000Z",
+      "notable": 1
     },
     {
       "id": "7873be52-27db-4088-a7fa-6e05fa5eea9d",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/zilch-ashby/operational-excellence-analyst-zilch-b5700c?utm_source=reddit",
       "postedAt": "2026-12-03T13:28:07.270Z",
       "notable": 1
-    },
-    {
-      "id": "7ed5bc1b-56f6-404c-8846-a194c21da0dc",
-      "title": "Grupo QuintoAndar | Analista de Inside Sales (Home Equity)",
-      "company": "Grupo QuintoAndar",
-      "place": "São Paulo, Brazil",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/quintoandar/jobs/4522755009",
-      "firstJobbyUrl": "https://firstjobby.com/companies/quintoandar/grupo-quintoandar-or-analista-de-inside-sales-home-equity-grupo-quintoandar-3ccc35?utm_source=reddit",
-      "postedAt": "2026-12-03T13:24:29.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
