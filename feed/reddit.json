@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:35:00.600Z",
+  "generatedAt": "2026-12-04T01:43:41.392Z",
   "jobs": [
     {
       "id": "236c6157-0bf9-444e-b772-82348356bf33",
@@ -1009,6 +1009,25 @@
       "notable": 5
     },
     {
+      "id": "e2db5ef9-2888-42f0-b579-b1a47c440c88",
+      "title": "Operational Excellence Associate, Strategy & Execution",
+      "company": "Twin Health",
+      "place": "Remote",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": "$130.0K-$145.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/twinhealth/jobs/6278498004",
+      "firstJobbyUrl": "https://firstjobby.com/companies/twinhealth/operational-excellence-associate-strategy-and-execution-twin-health-1bd9d4?utm_source=reddit",
+      "postedAt": "2026-12-03T21:08:25.000Z",
+      "notable": 4
+    },
+    {
       "id": "c9bb6041-5ef7-40a6-bc1d-df5cdb015475",
       "title": "CMO Coordinator",
       "company": "Umdasch Group",
@@ -1824,6 +1843,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/spacex/it-support-technician-logistics-spacex-6ebcb4?utm_source=reddit",
       "postedAt": "2026-12-03T20:04:27.000Z",
       "notable": 2
+    },
+    {
+      "id": "0559763f-275a-4445-8cca-69a583d95b99",
+      "title": "Instructional Assistant (IT Support)",
+      "company": "Per Scholas",
+      "place": "Remote from United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$21/hr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/perscholashires/jobs/4733786006",
+      "firstJobbyUrl": "https://firstjobby.com/companies/perscholashires/instructional-assistant-it-support-per-scholas-f8a1cb?utm_source=reddit",
+      "postedAt": "2026-12-03T20:02:06.000Z",
+      "notable": 5
     },
     {
       "id": "870d2624-dba8-47c1-bf69-d17424c60e6d",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/boschgroup/application-engineer-mobile-electronics-dutch-speaking-bosch-group-015ddf?utm_source=reddit",
       "postedAt": "2026-12-03T12:28:51.852Z",
       "notable": 3
-    },
-    {
-      "id": "211e466a-88cb-47b7-af6b-2778992b8995",
-      "title": "Join AECOM's Growing Ports & Marine Engineering Teams - UK & Ireland",
-      "company": "AECOM",
-      "place": "United Kingdom",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000165025649",
-      "firstJobbyUrl": "https://firstjobby.com/companies/aecom2/join-aecoms-growing-ports-and-marine-engineering-teams-uk-and-ireland-aecom-a14c78?utm_source=reddit",
-      "postedAt": "2026-12-03T12:27:51.469Z",
-      "notable": 3
-    },
-    {
-      "id": "19b02fe0-5e61-4318-b52f-3b0028d6538e",
-      "title": "Engagement Associate, Partnerships",
-      "company": "Jobgether",
-      "place": "Remote from United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$110.5K-$130.0K/yr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/103fbbce-0685-4f5e-b015-b7764020e93e",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/engagement-associate-partnerships-jobgether-01dae2?utm_source=reddit",
-      "postedAt": "2026-12-03T12:25:09.496Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
