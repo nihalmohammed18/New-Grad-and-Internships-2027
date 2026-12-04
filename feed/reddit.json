@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:29:35.724Z",
+  "generatedAt": "2026-12-04T01:35:00.600Z",
   "jobs": [
     {
       "id": "236c6157-0bf9-444e-b772-82348356bf33",
@@ -969,6 +969,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/schrdinger/quality-assurance-engineer-schrodinger-955010?utm_source=reddit",
       "postedAt": "2026-12-03T21:16:10.000Z",
       "notable": 4
+    },
+    {
+      "id": "5d6c42df-b1be-4009-9290-f65af7532497",
+      "title": "Visual Designer",
+      "company": "Higgsfieldai",
+      "place": "Almaty, Kazakhstan",
+      "category": "Design",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/higgsfieldai/76dfe7e5-ac83-4f1d-9332-8f65a4a5a495",
+      "firstJobbyUrl": "https://firstjobby.com/companies/higgsfieldai/visual-designer-higgsfieldai-db8e1b?utm_source=reddit",
+      "postedAt": "2026-12-03T21:16:07.041Z",
+      "notable": 3
     },
     {
       "id": "eb509c40-c801-4cf2-99d0-03e315755c04",
@@ -2146,6 +2165,25 @@
       "applyUrl": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5314500007",
       "firstJobbyUrl": "https://firstjobby.com/companies/dlhcorporation/technical-it-support-specialist-staff-job-1549-dlh-8ca47b?utm_source=reddit",
       "postedAt": "2026-12-03T19:32:21.000Z",
+      "notable": 3
+    },
+    {
+      "id": "918af4b9-2261-454b-877b-aaa837aee5f5",
+      "title": "Embedded Software Engineer-PIPELINE",
+      "company": "LeoLabs, Inc.",
+      "place": "Menlo Park, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$125.0K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/leolabsinc/jobs/4525481009",
+      "firstJobbyUrl": "https://firstjobby.com/companies/leolabsinc/embedded-software-engineer-pipeline-leolabs-inc-286ce6?utm_source=reddit",
+      "postedAt": "2026-12-03T19:29:44.000Z",
       "notable": 3
     },
     {
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/engagement-associate-partnerships-jobgether-01dae2?utm_source=reddit",
       "postedAt": "2026-12-03T12:25:09.496Z",
       "notable": 5
-    },
-    {
-      "id": "bc87f247-2873-4e04-86e3-aec285a0432b",
-      "title": "Civil Engineer Urban Transport",
-      "company": "Egis Group",
-      "place": "Gold Coast, Australia",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/EgisGroup/744000165025039",
-      "firstJobbyUrl": "https://firstjobby.com/companies/egisgroup/civil-engineer-urban-transport-egis-group-2e4db6?utm_source=reddit",
-      "postedAt": "2026-12-03T12:25:01.851Z",
-      "notable": 3
-    },
-    {
-      "id": "70bf1b70-ecf7-4c1d-8063-69f21b05f43f",
-      "title": "People Operations Specialist",
-      "company": "Freiheit 2",
-      "place": "Hamburg, Germany",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/freiheit-2/65e0eafc-ac11-4b43-885f-6216e7f54f53",
-      "firstJobbyUrl": "https://firstjobby.com/companies/freiheit-2/people-operations-specialist-freiheit-2-0a2119?utm_source=reddit",
-      "postedAt": "2026-12-03T12:24:55.167Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
