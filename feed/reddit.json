@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:03:41.708Z",
+  "generatedAt": "2026-12-04T04:22:47.706Z",
   "jobs": [
     {
       "id": "d4a7b675-c698-4b67-9a25-a323f57ca4dc",
@@ -454,6 +454,25 @@
       "season": null,
       "applyUrl": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Hsinchu-Taiwan-China/Facilities-Coordinator_REQ552933",
       "firstJobbyUrl": "https://firstjobby.com/companies/jllorwd1orjllcareers/facilities-coordinator-jll-0127b0?utm_source=reddit",
+      "postedAt": "2026-12-04T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "6ab702d0-890a-4df0-bd35-34edfdd30235",
+      "title": "Operations Coordinator",
+      "company": "UPS",
+      "place": "Melbourne, Australia",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://hcmportal.wd5.myworkdayjobs.com/Search/job/AU---Melbourne-AUKEP/Operations-Coordinator_R26044268",
+      "firstJobbyUrl": "https://firstjobby.com/companies/hcmportalorwd5orsearch/operations-coordinator-ups-67e618?utm_source=reddit",
       "postedAt": "2026-12-04T00:00:00.000Z",
       "notable": 2
     },
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/infuse/email-marketing-specialist-infuse-15a547?utm_source=reddit",
       "postedAt": "2026-12-03T13:41:05.000Z",
       "notable": 3
-    },
-    {
-      "id": "270b542e-0ddd-40b7-944c-0d2023ea8560",
-      "title": "Software Engineer I, Fullstack (Disputes Platform)",
-      "company": "Jobgether",
-      "place": "Remote from United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$115.0K-$180.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/0e67e841-a3a2-4151-a4e5-bdaae058332e",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/software-engineer-i-fullstack-disputes-platform-jobgether-8738a5?utm_source=reddit",
-      "postedAt": "2026-12-03T13:38:59.832Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
