@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:05:36.158Z",
+  "generatedAt": "2026-12-04T02:19:04.163Z",
   "jobs": [
     {
       "id": "ada4dcc5-e2ec-497a-b3c3-1c058f078456",
@@ -4541,6 +4541,44 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/kpffconsultingengineers/structural-designer-1-4-years-kpff-consulting-engineers-7c2d4f?utm_source=reddit",
       "postedAt": "2026-12-03T16:51:44.115Z",
       "notable": 5
+    },
+    {
+      "id": "6cbe7381-7019-49e5-a681-70450429f0a1",
+      "title": "Scientist II, Drug Product Process Development",
+      "company": "Sail Biomedicines",
+      "place": "Cambridge, United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$115.0K-$145.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/sendabiosciences/jobs/8970551002",
+      "firstJobbyUrl": "https://firstjobby.com/companies/sendabiosciences/scientist-ii-drug-product-process-development-sail-biomedicines-0b1b49?utm_source=reddit",
+      "postedAt": "2026-12-03T16:50:03.000Z",
+      "notable": 2
+    },
+    {
+      "id": "53ab97fd-272e-45b4-a8b2-574e69bed419",
+      "title": "Research Associate II, Drug Substance Process Development",
+      "company": "Sail Biomedicines",
+      "place": "Cambridge, United States",
+      "category": "Research",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$70.0K-$90.0K/yr",
+      "minYears": 0,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/sendabiosciences/jobs/8970054002",
+      "firstJobbyUrl": "https://firstjobby.com/companies/sendabiosciences/research-associate-ii-drug-substance-process-development-sail-biomedicines-9fd811?utm_source=reddit",
+      "postedAt": "2026-12-03T16:49:46.000Z",
+      "notable": 2
     },
     {
       "id": "99722c34-fcf7-44de-99ce-8acca219e2fb",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/roadsurfercom/fahrzeugtechniker-mwd-fur-reisemobile-roadsurfer-com-57e776?utm_source=reddit",
       "postedAt": "2026-12-03T12:44:59.476Z",
       "notable": 5
-    },
-    {
-      "id": "8b1c9270-db4a-4815-bde6-3466c49dc63c",
-      "title": "Business Analyst",
-      "company": "Delivery Hero",
-      "place": "Panama City, Panama",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000165029149",
-      "firstJobbyUrl": "https://firstjobby.com/companies/deliveryhero/business-analyst-delivery-hero-1cb758?utm_source=reddit",
-      "postedAt": "2026-12-03T12:44:55.122Z",
-      "notable": 3
-    },
-    {
-      "id": "731d5311-d746-4307-8cca-1c8bca463496",
-      "title": "Inbound Sales Specialist",
-      "company": "Checkatrade",
-      "place": "United Kingdom",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": "wont_sponsor",
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/checkatrade/cb5648c0-3267-4bda-8e34-57acb20b0dc9",
-      "firstJobbyUrl": "https://firstjobby.com/companies/checkatrade/inbound-sales-specialist-checkatrade-cb0712?utm_source=reddit",
-      "postedAt": "2026-12-03T12:42:47.171Z",
-      "notable": 4
     }
   ],
   "fakeEntryLevel": {
