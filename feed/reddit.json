@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:58:31.637Z",
+  "generatedAt": "2026-12-04T02:05:36.158Z",
   "jobs": [
     {
       "id": "ada4dcc5-e2ec-497a-b3c3-1c058f078456",
@@ -209,6 +209,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/grailbio/automation-engineer-2-4550-grailbio-02c519?utm_source=reddit",
       "postedAt": "2026-12-03T23:40:57.007Z",
       "notable": 3
+    },
+    {
+      "id": "f328da52-c464-4e55-82cb-ea6238135017",
+      "title": "Local Growth Intern – Marketing Operations (Part-Time, Full-Time in Summer)",
+      "company": "Neighbor",
+      "place": "Lehi, United States",
+      "category": "Marketing",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": "Summer 2027",
+      "applyUrl": "https://jobs.lever.co/neighbor/9921fdd1-c773-430f-a8fc-4b2b1b409032",
+      "firstJobbyUrl": "https://firstjobby.com/companies/neighbor/local-growth-intern-marketing-operations-part-time-full-time-in-summer-neighbor-7e6717?utm_source=reddit",
+      "postedAt": "2026-12-03T23:38:28.157Z",
+      "notable": 1
     },
     {
       "id": "3ba26078-a6f8-43b1-901d-f8b3c4532c6d",
@@ -760,6 +779,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/first-resonance/forward-deployed-engineer-denver-first-resonance-c3530d?utm_source=reddit",
       "postedAt": "2026-12-03T21:37:59.004Z",
       "notable": 5
+    },
+    {
+      "id": "51b4b143-8f17-42cf-9581-ee1acaaa333a",
+      "title": "Rental Sales Agent (Fort Lauderdale Airport)",
+      "company": "SIXT",
+      "place": "Fort Lauderdale, United States",
+      "category": "Sales",
+      "jobType": "part-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": "$15/hr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/SIXT/744000165131629-rental-sales-agent-fort-lauderdale-airport-",
+      "firstJobbyUrl": "https://firstjobby.com/companies/sixt/rental-sales-agent-fort-lauderdale-airport-sixt-7e2931?utm_source=reddit",
+      "postedAt": "2026-12-03T21:37:51.648Z",
+      "notable": 6
     },
     {
       "id": "db2b8b0e-d6b9-4876-8c26-59802930cde6",
@@ -2276,7 +2314,7 @@
       "pay": null,
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AmericanIronandMetal/744000165118050-analyst-accounts-payable",
+      "applyUrl": "https://jobs.smartrecruiters.com/AmericanIronandMetal/744000165118050",
       "firstJobbyUrl": "https://firstjobby.com/companies/americanironandmetal/analyst-accounts-payable-american-iron-and-metal-d92553?utm_source=reddit",
       "postedAt": "2026-12-03T19:39:32.300Z",
       "notable": 3
@@ -2998,10 +3036,10 @@
       "pay": null,
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/SOSi1/3743990017226656-help-desk-user-support-specialist",
+      "applyUrl": "https://jobs.smartrecruiters.com/SOSi1/3743990017226656",
       "firstJobbyUrl": "https://firstjobby.com/companies/sosi1/help-deskuser-support-specialist-sosi-099f8a?utm_source=reddit",
       "postedAt": "2026-12-03T18:28:04.876Z",
-      "notable": 2
+      "notable": 0
     },
     {
       "id": "8d122014-07df-4261-814e-e50354c7e84f",
@@ -3036,10 +3074,10 @@
       "pay": null,
       "minYears": 1,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/SOSi1/3743990017226394-enrollment-support-specialist",
+      "applyUrl": "https://jobs.smartrecruiters.com/SOSi1/3743990017226394",
       "firstJobbyUrl": "https://firstjobby.com/companies/sosi1/enrollment-support-specialist-sosi-c8fd06?utm_source=reddit",
       "postedAt": "2026-12-03T18:25:36.961Z",
-      "notable": 2
+      "notable": 0
     },
     {
       "id": "8a3e917a-ee73-40f8-b104-0a79afde1ad4",
@@ -4708,7 +4746,7 @@
       "pay": "$19/hr",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/SIXT/744000165087461-rental-sales-agent-downtown-",
+      "applyUrl": "https://jobs.smartrecruiters.com/SIXT/744000165087461",
       "firstJobbyUrl": "https://firstjobby.com/companies/sixt/rental-sales-agent-downtown-sixt-7c09a5?utm_source=reddit",
       "postedAt": "2026-12-03T16:38:15.429Z",
       "notable": 5
@@ -5297,7 +5335,7 @@
       "pay": null,
       "minYears": null,
       "season": "Summer 2027",
-      "applyUrl": "https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017220066-engineering-intern-summer-2027-",
+      "applyUrl": "https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017220066",
       "firstJobbyUrl": "https://firstjobby.com/companies/missioncriticalgroup/engineering-intern-summer-2027-mission-critical-group-2e8635?utm_source=reddit",
       "postedAt": "2026-12-03T16:05:48.970Z",
       "notable": 3
@@ -5715,7 +5753,7 @@
       "pay": "$33.3K-$45.8K/yr",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/FortuneBrands/744000165076189-inside-sales-intern",
+      "applyUrl": "https://jobs.smartrecruiters.com/FortuneBrands/744000165076189",
       "firstJobbyUrl": "https://firstjobby.com/companies/fortunebrands/inside-sales-intern-fortune-brands-11528b?utm_source=reddit",
       "postedAt": "2026-12-03T15:40:53.285Z",
       "notable": 5
@@ -5810,7 +5848,7 @@
       "pay": "$33.3K-$45.8K/yr",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/FortuneBrands/744000165075669-inside-sales-intern",
+      "applyUrl": "https://jobs.smartrecruiters.com/FortuneBrands/744000165075669",
       "firstJobbyUrl": "https://firstjobby.com/companies/fortunebrands/inside-sales-intern-fortune-brands-ae4a02?utm_source=reddit",
       "postedAt": "2026-12-03T15:37:10.332Z",
       "notable": 5
@@ -7235,7 +7273,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/REXEL1/744000165059669-internal-sales-executive-part-time-",
+      "applyUrl": "https://jobs.smartrecruiters.com/REXEL1/744000165059669",
       "firstJobbyUrl": "https://firstjobby.com/companies/rexel1/internal-sales-executive-part-time-rexel-f44a36?utm_source=reddit",
       "postedAt": "2026-12-03T14:42:57.656Z",
       "notable": 3
@@ -8071,7 +8109,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/ALTEN/744000165052889-backend-engineer",
+      "applyUrl": "https://jobs.smartrecruiters.com/alten/744000165052889",
       "firstJobbyUrl": "https://firstjobby.com/companies/alten/backend-engineer-alten-11c7cb?utm_source=reddit",
       "postedAt": "2026-12-03T14:15:23.162Z",
       "notable": 3
@@ -8299,7 +8337,7 @@
       "pay": "$48.0K-$60.0K/yr",
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/FortuneBrands/744000165052139-inside-sales-representative",
+      "applyUrl": "https://jobs.smartrecruiters.com/FortuneBrands/744000165052139",
       "firstJobbyUrl": "https://firstjobby.com/companies/fortunebrands/inside-sales-representative-fortune-brands-6579c6?utm_source=reddit",
       "postedAt": "2026-12-03T14:12:12.191Z",
       "notable": 5
@@ -8489,7 +8527,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/ALTEN/744000165050970-devops",
+      "applyUrl": "https://jobs.smartrecruiters.com/alten/744000165050970",
       "firstJobbyUrl": "https://firstjobby.com/companies/alten/devops-alten-4c35b4?utm_source=reddit",
       "postedAt": "2026-12-03T14:05:23.558Z",
       "notable": 3
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/checkatrade/inbound-sales-specialist-checkatrade-cb0712?utm_source=reddit",
       "postedAt": "2026-12-03T12:42:47.171Z",
       "notable": 4
-    },
-    {
-      "id": "3c44152b-5b42-4bf6-95f3-202ea7ef1c05",
-      "title": "Business Operations Intern",
-      "company": "Emma Sleep",
-      "place": "Lisbon, Portugal",
-      "category": "Operations",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "€1.3K/mo",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/emma-sleep/7d183cf9-96bc-4226-9868-1246ca2a8246",
-      "firstJobbyUrl": "https://firstjobby.com/companies/emma-sleep/business-operations-intern-emma-sleep-2af5b6?utm_source=reddit",
-      "postedAt": "2026-12-03T12:41:53.595Z",
-      "notable": 5
-    },
-    {
-      "id": "b396c9db-b4d0-489a-abc9-a8eae0879dc1",
-      "title": "Analyst, CS Ops",
-      "company": "Razorpay Software Private Limited",
-      "place": "India",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4760316005",
-      "firstJobbyUrl": "https://firstjobby.com/companies/razorpaysoftwareprivatelimited/analyst-cs-ops-razorpay-software-private-limited-b39087?utm_source=reddit",
-      "postedAt": "2026-12-03T12:37:23.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
