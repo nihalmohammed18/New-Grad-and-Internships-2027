@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-05T06:51:23.760Z",
+  "generatedAt": "2026-12-05T07:54:15.044Z",
   "jobs": [
+    {
+      "id": "b4027546-cefa-40db-a722-490c865b9c45",
+      "title": "Account Executive, Commercial (Pacific Time Zone)",
+      "company": "Airwallex",
+      "place": "Remote from United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$146.0K-$182.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/airwallex/696011fb-e887-4e3e-beb8-bd17aea0986e",
+      "firstJobbyUrl": "https://firstjobby.com/companies/airwallex-ashby/account-executive-commercial-pacific-time-zone-airwallex-a5df02?utm_source=reddit",
+      "postedAt": "2026-12-05T04:03:13.919Z",
+      "notable": 4
+    },
     {
       "id": "7c7685bf-b1b7-451d-9f9c-5daf7135a8ab",
       "title": "Logistics Specialist",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/aecom2/ground-engineer-site-investigation-ground-interpretation-earthworks-foundations--4ad4fa?utm_source=reddit",
       "postedAt": "2026-12-04T12:08:40.704Z",
       "notable": 3
-    },
-    {
-      "id": "b164ee2e-703e-4746-b9c3-17c09b9d46b1",
-      "title": "Implementation Consultant",
-      "company": "Samsara",
-      "place": "Remote from United States",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$66.3K-$100.2K/yr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8435457?gh_jid=8435457",
-      "firstJobbyUrl": "https://firstjobby.com/companies/samsara/implementation-consultant-samsara-78417d?utm_source=reddit",
-      "postedAt": "2026-12-04T12:07:44.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
