@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T05:02:31.378Z",
+  "generatedAt": "2026-12-05T05:10:23.487Z",
   "jobs": [
     {
       "id": "7d9ff653-5c73-4cdb-9b4a-c17cca876b66",
@@ -133,6 +133,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/materials-analyst-microscopy-xsem-eurofins-91961f?utm_source=reddit",
       "postedAt": "2026-12-05T00:20:33.313Z",
       "notable": 3
+    },
+    {
+      "id": "f2598a2d-17c4-4a5f-9531-d2b4fcea4ccb",
+      "title": "Firmware Engineer - Escalations and Sustaining",
+      "company": "Everpure",
+      "place": "Santa Clara, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$202.5K-$247.5K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8444147",
+      "firstJobbyUrl": "https://firstjobby.com/companies/purestorage/firmware-engineer-escalations-and-sustaining-everpure-6b57cb?utm_source=reddit",
+      "postedAt": "2026-12-05T00:11:31.000Z",
+      "notable": 5
     },
     {
       "id": "f5938604-b5f2-47b1-8f13-b2a0ef0962fd",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/jobgether/dc1361a5-6588-448d-8b52-7dfc95368ae5",
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/quality-assurance-confirming-virtual-assistant-jobgether-1b0e5c?utm_source=reddit",
       "postedAt": "2026-12-04T11:58:20.488Z",
-      "notable": 3
-    },
-    {
-      "id": "6432ff2d-3236-4d69-bb65-0044a7f51b8b",
-      "title": "Quality Assurance Confirming Virtual Assistant",
-      "company": "Jobgether",
-      "place": "Remote",
-      "category": "Engineering",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/02c6ab37-a51a-4ef1-a8a9-002e779b8064",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/quality-assurance-confirming-virtual-assistant-jobgether-0ca97a?utm_source=reddit",
-      "postedAt": "2026-12-04T11:58:01.333Z",
       "notable": 3
     }
   ],
