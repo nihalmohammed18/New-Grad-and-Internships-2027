@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:56:59.961Z",
+  "generatedAt": "2026-12-05T12:03:38.012Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -492,6 +492,25 @@
       "season": null,
       "applyUrl": "https://apply.workable.com/j/1E86048D3B",
       "firstJobbyUrl": "https://firstjobby.com/companies/ofload/sales-executive-ofload-994d2e?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 1
+    },
+    {
+      "id": "da49aee6-2654-4146-9604-7cd30de27b4c",
+      "title": "Full Cycle Sales Representative",
+      "company": "VirtueStaff",
+      "place": "Remote",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/1BF98EF04E",
+      "firstJobbyUrl": "https://firstjobby.com/companies/virtuestaff/full-cycle-sales-representative-virtuestaff-f90da3?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 1
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/jobgether/5cd1ac13-e1e5-4f74-81aa-a1e182870d7d",
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/space-tech-technical-sales-jobgether-d23f42?utm_source=reddit",
       "postedAt": "2026-12-04T12:39:02.074Z",
-      "notable": 3
-    },
-    {
-      "id": "a627345a-b15f-4d15-9ecc-f6cf66316e9f",
-      "title": "Space Tech Technical Sales",
-      "company": "Jobgether",
-      "place": "Switzerland",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/70e948b4-9591-40c6-9ab8-b52d24d0e344",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/space-tech-technical-sales-jobgether-a087d7?utm_source=reddit",
-      "postedAt": "2026-12-04T12:38:42.896Z",
       "notable": 3
     }
   ],
