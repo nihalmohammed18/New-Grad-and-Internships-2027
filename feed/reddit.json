@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:21:50.691Z",
+  "generatedAt": "2026-12-05T13:43:29.503Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -572,6 +572,25 @@
       "notable": 2
     },
     {
+      "id": "c98dba16-cada-4e02-9589-f5ee1c918cbe",
+      "title": "Part-time C/C++ GUI Developer",
+      "company": "Amentum",
+      "place": "Houston, United States",
+      "category": "Engineering",
+      "jobType": "part-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "us_person",
+      "pay": "$62.4K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-TX-Houston/Part-time-C-C---GUI-Developer_R0174735-3",
+      "firstJobbyUrl": "https://firstjobby.com/companies/paeorwd1oramentumcareers/part-time-cc-gui-developer-amentum-7aa0bb?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
+    },
+    {
       "id": "c2d13309-ff2d-4517-a787-321c3d6a39d3",
       "title": "Customer Engineer",
       "company": "Applied Materials",
@@ -931,6 +950,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/neowork/information-security-analyst-neowork-d69651?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 3
+    },
+    {
+      "id": "5d54f6c1-bd55-4196-bfa9-ec91835c9aa2",
+      "title": "Systems Engineer - Project Engineering (Level 2 or Level 3)",
+      "company": "Northrop Grumman",
+      "place": "Redondo Beach, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "us_citizen",
+      "pay": "$94.0K-$141.5K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Redondo-Beach/Systems-Engineer---Project-Engineering--Level-2-or-Level-3-_R10261019",
+      "firstJobbyUrl": "https://firstjobby.com/companies/ngcorwd1ornorthropgrummanexternalsite/systems-engineer-project-engineering-level-2-or-level-3-northrop-grumman-ff0602?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
     },
     {
       "id": "56757e8d-295c-405a-afe4-7d61761d7c35",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/worldquant/data-operations-engineer-worldquant-591143?utm_source=reddit",
       "postedAt": "2026-12-04T12:44:25.000Z",
       "notable": 2
-    },
-    {
-      "id": "a71bf8a4-3410-4ba7-97de-6240d719d031",
-      "title": "(FDE)/ AI Solutions Engineer",
-      "company": "Jobgether",
-      "place": "Remote",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/2c44e27e-9b56-42e7-903c-7f084065648e",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/fde-ai-solutions-engineer-jobgether-ebc446?utm_source=reddit",
-      "postedAt": "2026-12-04T12:43:56.070Z",
-      "notable": 3
-    },
-    {
-      "id": "98bb7d0a-f1b7-47f2-833f-b5ff92a0b634",
-      "title": "(FDE)/ AI Solutions Engineer",
-      "company": "Jobgether",
-      "place": "Remote from Spain",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/b225cd76-f4a2-4943-8536-ce22a16bb884",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/fde-ai-solutions-engineer-jobgether-471480?utm_source=reddit",
-      "postedAt": "2026-12-04T12:42:45.604Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
