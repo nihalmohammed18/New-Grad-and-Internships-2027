@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:03:00.498Z",
+  "generatedAt": "2026-12-05T10:27:15.174Z",
   "jobs": [
     {
       "id": "2da08472-4a24-4a1b-abe1-ef0bb371cc0a",
@@ -798,6 +798,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/rockwellautomationorwd1orexternalrockwellautomation/engineer-in-training-proposal-rockwell-automation-21731e?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "0a0e1a91-77e8-4038-bf91-80fc439133c4",
+      "title": "Brand Marketing Specialist",
+      "company": "GDIT",
+      "place": "Falls Church, United States",
+      "category": "Marketing",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": "$70.7K-$86.3K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://gdit.wd5.myworkdayjobs.com/GDIT_Empl_Ref/job/USA-VA-Falls-Church/Brand-Marketing-Specialist_RQ233200-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/gditorwd5orgditemplref/brand-marketing-specialist-gdit-2f44d9?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 5
     },
     {
       "id": "0a56d65d-6fff-48cc-a8e5-e618326e36de",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/agibank/consultor-de-vendas-maringapr-tamandare-agibank-6b703d?utm_source=reddit",
       "postedAt": "2026-12-04T12:26:50.000Z",
       "notable": 1
-    },
-    {
-      "id": "a5e792b1-5b03-4237-87e7-08a5a11c5f26",
-      "title": "Founding Account Executive (m/w/d)",
-      "company": "Taxforce",
-      "place": "Berlin, Germany",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "€90.0K-€110.0K/yr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/taxforce/54bf1cd8-685c-4eb7-8e4c-4010f70526cd",
-      "firstJobbyUrl": "https://firstjobby.com/companies/taxforce/founding-account-executive-mwd-taxforce-210c1b?utm_source=reddit",
-      "postedAt": "2026-12-04T12:25:31.650Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
