@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-05T19:26:22.111Z",
+  "generatedAt": "2026-12-05T20:04:27.658Z",
   "jobs": [
+    {
+      "id": "928d626d-b763-43b8-b3a1-0bc1b10db9fd",
+      "title": "Coding Expert, AI Trainer",
+      "company": "Clera",
+      "place": "Remote from United States, New Zealand, Sweden, Romania, Brazil, Netherlands, Canada, Ireland, Argentina, Norway, United Kingdom, Denmark, Germany, Ukraine, Australia, Poland",
+      "category": "Data",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/Clera/37202112-efb0-4e72-91eb-6ebf8e636847",
+      "firstJobbyUrl": "https://firstjobby.com/companies/clera/coding-expert-ai-trainer-clera-d4ed43?utm_source=reddit",
+      "postedAt": "2026-12-05T18:36:28.649Z",
+      "notable": 3
+    },
     {
       "id": "b41eaf84-f22f-49d4-be2e-25f0e686aa1e",
       "title": "Automation & Controls Engineer, Starship Launch Pad",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/outsurance/elearning-content-developer-and-administrator-support-internship-outsurance-b6104b?utm_source=reddit",
       "postedAt": "2026-12-04T14:15:04.110Z",
       "notable": 1
-    },
-    {
-      "id": "1c73aa08-276d-469c-9927-da36e4c98878",
-      "title": "Network Aftersales Coach",
-      "company": "MSX International",
-      "place": "Warwick, United Kingdom",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "£40.0K-£45.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/MSXInternational/3743990017244396",
-      "firstJobbyUrl": "https://firstjobby.com/companies/msxinternational/network-aftersales-coach-msx-international-9b3f7d?utm_source=reddit",
-      "postedAt": "2026-12-04T14:12:48.163Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
