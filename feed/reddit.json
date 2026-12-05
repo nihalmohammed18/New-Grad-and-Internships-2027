@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:14:47.309Z",
+  "generatedAt": "2026-12-05T14:31:23.073Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -418,6 +418,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/storable/sales-development-representative-storable-397124?utm_source=reddit",
       "postedAt": "2026-12-05T00:08:33.000Z",
       "notable": 3
+    },
+    {
+      "id": "ff44c7a3-c881-4dda-8f98-7e1c154bc96f",
+      "title": "Inbound Customer Service Agent – Consumer Relations (Remote)",
+      "company": "GE Appliances",
+      "place": "Remote from United States",
+      "category": "Customer Support",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": "$17/hr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Rapid-City-SD/Inbound-Customer-Service-Agent---Consumer-Relations--Remote-_REQ-27495-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/haierorwd3orgeappliances/inbound-customer-service-agent-consumer-relations-remote-ge-appliances-49c6a1?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 5
     },
     {
       "id": "fe16e7b7-8db0-4fc8-ab75-c9d1edd5b467",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/airwallex-ashby/associate-regulatory-reporting-operations-airwallex-3110e6?utm_source=reddit",
       "postedAt": "2026-12-04T12:49:51.787Z",
       "notable": 4
-    },
-    {
-      "id": "01bf5cc8-f262-4743-8e9e-22542ce38b13",
-      "title": "(FDE)/ AI Solutions Engineer",
-      "company": "Jobgether",
-      "place": "Remote from Netherlands",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/5a00ad53-7619-4e3f-a671-8be64e2dfffc",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/fde-ai-solutions-engineer-jobgether-385ebc?utm_source=reddit",
-      "postedAt": "2026-12-04T12:44:33.534Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
