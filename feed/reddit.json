@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:08:35.334Z",
+  "generatedAt": "2026-12-05T14:14:47.309Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -1026,6 +1026,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/spgiorwd5orspgicareers/associate-operations-kensho-70c9a9?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "54585dc9-709e-4140-8d20-e5cc9abd9f46",
+      "title": "FSY Program Assistant - Logistics",
+      "company": "BYU",
+      "place": "Provo, United States",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$43.5K-$56.5K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://byu.wd1.myworkdayjobs.com/byu-careers/job/Provo-UT/FSY-Program-Assistant---Logistics_JR-14445",
+      "firstJobbyUrl": "https://firstjobby.com/companies/byuorwd1orbyu-careers/fsy-program-assistant-logistics-byu-3dbff7?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
     },
     {
       "id": "48be69c0-b6f6-4138-84b5-304a7e8f3a66",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/fde-ai-solutions-engineer-jobgether-385ebc?utm_source=reddit",
       "postedAt": "2026-12-04T12:44:33.534Z",
       "notable": 3
-    },
-    {
-      "id": "98949cbd-613a-4a32-b6c7-e4b84b9f27ff",
-      "title": "Research Associate - Automation",
-      "company": "Proxima",
-      "place": "Boston, United States",
-      "category": "Research",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/proxima/fed828ec-65d8-40a4-91fb-7064335413e4",
-      "firstJobbyUrl": "https://firstjobby.com/companies/proxima-ashby/research-associate-automation-proxima-1fd105?utm_source=reddit",
-      "postedAt": "2026-12-04T12:44:32.739Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
