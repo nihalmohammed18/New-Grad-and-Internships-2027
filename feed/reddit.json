@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:04:27.658Z",
+  "generatedAt": "2026-12-05T20:08:44.357Z",
   "jobs": [
     {
       "id": "928d626d-b763-43b8-b3a1-0bc1b10db9fd",
@@ -2014,6 +2014,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/adventhealthorwd12orahexternalcareersite/intermediate-epic-revenue-cycle-utilization-management-analyst-adventhealth-94020e?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "14cf3a3f-3a81-4a84-b959-36a3e597f812",
+      "title": "Associate Test Engineer 2",
+      "company": "KLA",
+      "place": "Milpitas, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$29-$49/hr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Associate-Test-Engineer-2_2641672",
+      "firstJobbyUrl": "https://firstjobby.com/companies/klaorwd1orsearch/associate-test-engineer-2-kla-583cbd?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
     },
     {
       "id": "120af14a-d092-4192-a763-8a10b9b1b606",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/lightspeedhq-ashby/field-account-manager-hospitality-lightspeedhq-2ac97c?utm_source=reddit",
       "postedAt": "2026-12-04T14:18:29.120Z",
       "notable": 3
-    },
-    {
-      "id": "c062ae37-c33b-4cd7-8e98-ca822528d5b9",
-      "title": "eLearning Content Developer & Administrator Support Internship",
-      "company": "OUTsurance",
-      "place": "Centurion, South Africa",
-      "category": "Engineering",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/OUTsurance/744000165250624",
-      "firstJobbyUrl": "https://firstjobby.com/companies/outsurance/elearning-content-developer-and-administrator-support-internship-outsurance-b6104b?utm_source=reddit",
-      "postedAt": "2026-12-04T14:15:04.110Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
