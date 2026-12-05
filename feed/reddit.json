@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-05T17:18:55.315Z",
+  "generatedAt": "2026-12-05T17:24:18.564Z",
   "jobs": [
+    {
+      "id": "b41eaf84-f22f-49d4-be2e-25f0e686aa1e",
+      "title": "Automation & Controls Engineer, Starship Launch Pad",
+      "company": "SpaceX",
+      "place": "Cape Canaveral, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "us_person",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8958788002?gh_jid=8958788002",
+      "firstJobbyUrl": "https://firstjobby.com/companies/spacex/automation-and-controls-engineer-starship-launch-pad-spacex-e57e4f?utm_source=reddit",
+      "postedAt": "2026-12-05T16:29:55.000Z",
+      "notable": 2
+    },
     {
       "id": "c04bb770-89c6-4acb-ad94-1236f50813dc",
       "title": "Analyst - Capital Coordination and DDC",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/vegaamericas/customer-experience-specialist-iiot-vega-americas-cf903c?utm_source=reddit",
       "postedAt": "2026-12-04T14:11:04.000Z",
       "notable": 2
-    },
-    {
-      "id": "bae53bd3-5752-4843-943b-57042a9926d9",
-      "title": "Quality Assurance Specialist",
-      "company": "LGC Group",
-      "place": "Middleton, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/LGCGroup/744000165248250",
-      "firstJobbyUrl": "https://firstjobby.com/companies/lgcgroup/quality-assurance-specialist-lgc-group-1d3f44?utm_source=reddit",
-      "postedAt": "2026-12-04T14:10:55.002Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
