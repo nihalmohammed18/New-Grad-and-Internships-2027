@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:27:15.174Z",
+  "generatedAt": "2026-12-05T10:33:40.732Z",
   "jobs": [
     {
       "id": "2da08472-4a24-4a1b-abe1-ef0bb371cc0a",
@@ -475,6 +475,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/amatorwd1orexternal/customer-engineer-applied-materials-f958b3?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 3
+    },
+    {
+      "id": "bb99b244-92cc-4822-ba3b-ebbdb67c090b",
+      "title": "Operations Specialist",
+      "company": "International Rescue Committee",
+      "place": "Denver, United States",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$24-$25/hr",
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Denver-CO-USA/Operations-Specialist_JR00006202",
+      "firstJobbyUrl": "https://firstjobby.com/companies/theircorwd1orexternalcareers/operations-specialist-international-rescue-committee-8322c1?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
     },
     {
       "id": "b96940cb-26e4-4037-a6e2-1a5c2841fd22",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/holywater/product-analyst-holywater-2e1027?utm_source=reddit",
       "postedAt": "2026-12-04T12:28:39.115Z",
       "notable": 3
-    },
-    {
-      "id": "f25c02d9-a347-42c4-8753-da43c11f5b5f",
-      "title": "Consultor de Vendas - Maringá/PR - Tamandaré",
-      "company": "Agibank",
-      "place": "Maringá, Brazil",
-      "category": "Marketing",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/agibank/jobs/5501423008",
-      "firstJobbyUrl": "https://firstjobby.com/companies/agibank/consultor-de-vendas-maringapr-tamandare-agibank-6b703d?utm_source=reddit",
-      "postedAt": "2026-12-04T12:26:50.000Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
