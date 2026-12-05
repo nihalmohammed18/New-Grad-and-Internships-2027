@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:03:09.704Z",
+  "generatedAt": "2026-12-05T19:26:22.111Z",
   "jobs": [
     {
       "id": "b41eaf84-f22f-49d4-be2e-25f0e686aa1e",
@@ -1729,6 +1729,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/jjorwd5orjj/process-engineer-orthopedics-johnson-and-johnson-55ccf2?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "5d82e5e2-bf3b-4696-852a-5b5f15f55471",
+      "title": "Machine Learning Engineer II",
+      "company": "Roche",
+      "place": "Remote from United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$110.0K-$210.0K/yr",
+      "minYears": 0,
+      "season": null,
+      "applyUrl": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Boston/Machine-Learning-Engineer-II_202612-131352-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/rocheorwd3orroche-ext/machine-learning-engineer-ii-roche-84d6fd?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
     },
     {
       "id": "5d54f6c1-bd55-4196-bfa9-ec91835c9aa2",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/msxinternational/network-aftersales-coach-msx-international-9b3f7d?utm_source=reddit",
       "postedAt": "2026-12-04T14:12:48.163Z",
       "notable": 5
-    },
-    {
-      "id": "3801103b-d3ba-4203-85b6-081c7cfdc1d3",
-      "title": "Business Developer - Vlaanderen",
-      "company": "Veolia",
-      "place": "Bruxelles, Belgium",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165250320",
-      "firstJobbyUrl": "https://firstjobby.com/companies/veoliaenvironnementsa/business-developer-vlaanderen-veolia-environnement-sa-f7cc54?utm_source=reddit",
-      "postedAt": "2026-12-04T14:12:32.560Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
