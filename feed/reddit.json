@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:43:29.503Z",
+  "generatedAt": "2026-12-05T14:08:35.334Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -762,6 +762,25 @@
       "notable": 4
     },
     {
+      "id": "9aa67f87-8698-448b-888e-2afd457dac2b",
+      "title": "Configuration Analyst",
+      "company": "KLA",
+      "place": "Singapore",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://kla.wd1.myworkdayjobs.com/Search/job/Singapore-Singapore/Configuration-Analyst_2644037",
+      "firstJobbyUrl": "https://firstjobby.com/companies/klaorwd1orsearch/configuration-analyst-kla-df0ce9?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "92332853-1a06-42ae-b920-4719cd596669",
       "title": "B2B Sales Executive",
       "company": "City Wide Facility Solutions",
@@ -950,6 +969,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/neowork/information-security-analyst-neowork-d69651?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 3
+    },
+    {
+      "id": "5ee0e89d-68ff-47d9-815b-57295c3a8fd8",
+      "title": "Process Engineer, Orthopedics",
+      "company": "Johnson & Johnson",
+      "place": "Suzhou, China",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jj.wd5.myworkdayjobs.com/JJ/job/Suzhou-Jiangsu-China/Process-Engineer--Orthopedics_R-114706",
+      "firstJobbyUrl": "https://firstjobby.com/companies/jjorwd5orjj/process-engineer-orthopedics-johnson-and-johnson-55ccf2?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "5d54f6c1-bd55-4196-bfa9-ec91835c9aa2",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/proxima-ashby/research-associate-automation-proxima-1fd105?utm_source=reddit",
       "postedAt": "2026-12-04T12:44:32.739Z",
       "notable": 1
-    },
-    {
-      "id": "7592e560-7d56-4448-84b5-c2b7c3a42229",
-      "title": "Rotational Analyst, 2027 Leadership Development Program, Chicago",
-      "company": "ION Group",
-      "place": "Chicago, United States",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$80.0K-$90.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/ion/ab52a1a4-0523-43fc-8b56-d4bad6a83ea8",
-      "firstJobbyUrl": "https://firstjobby.com/companies/ion/rotational-analyst-2027-leadership-development-program-chicago-ion-group-b95a5b?utm_source=reddit",
-      "postedAt": "2026-12-04T12:44:28.509Z",
-      "notable": 5
-    },
-    {
-      "id": "f6674f4b-ad84-4f3a-adee-e2f530a030d8",
-      "title": "Data Operations Engineer",
-      "company": "WorldQuant",
-      "place": "Montevideo, Uruguay",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/worldquant/jobs/4733341006",
-      "firstJobbyUrl": "https://firstjobby.com/companies/worldquant/data-operations-engineer-worldquant-591143?utm_source=reddit",
-      "postedAt": "2026-12-04T12:44:25.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
