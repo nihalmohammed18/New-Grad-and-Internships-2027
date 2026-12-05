@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:38:47.765Z",
+  "generatedAt": "2026-12-05T14:45:25.243Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -8248,6 +8248,25 @@
       "notable": 3
     },
     {
+      "id": "220f3267-c24f-4662-926e-c6e785ff3c24",
+      "title": "Security Operations Analyst",
+      "company": "Xero",
+      "place": "Remote from United Kingdom",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/xero/44e21041-d052-4543-b924-c27eef4cc9ec",
+      "firstJobbyUrl": "https://firstjobby.com/companies/xero-ashby/security-operations-analyst-xero-74f316?utm_source=reddit",
+      "postedAt": "2026-12-04T14:48:24.626Z",
+      "notable": 3
+    },
+    {
       "id": "077008ee-91a9-447d-87a8-74fa02a315cf",
       "title": "Vertriebsmitarbeiter / Junior FX Sales (m/w/d)",
       "company": "Ebury",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/zelh/drayage-operations-specialist-zelh-a61a56?utm_source=reddit",
       "postedAt": "2026-12-04T13:11:23.000Z",
       "notable": 2
-    },
-    {
-      "id": "5186f925-d3da-4a32-9991-91114cccc1b9",
-      "title": "Sales Engineer GI",
-      "company": "Stäubli",
-      "place": "Smardzew, Poland",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/StaubliGroup/744000165237725",
-      "firstJobbyUrl": "https://firstjobby.com/companies/staubligroup/sales-engineer-gi-staubli-41bf20?utm_source=reddit",
-      "postedAt": "2026-12-04T13:07:57.064Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
