@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:30:50.633Z",
+  "generatedAt": "2026-12-05T06:34:13.845Z",
   "jobs": [
     {
       "id": "7c7685bf-b1b7-451d-9f9c-5daf7135a8ab",
@@ -6101,6 +6101,25 @@
       "notable": 3
     },
     {
+      "id": "b2e04482-dec7-4ff3-b1ce-840483c7cb4d",
+      "title": "Technical Analyst",
+      "company": "Goken",
+      "place": "Raymond, United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/gokenamericallc/jobs/4534435009",
+      "firstJobbyUrl": "https://firstjobby.com/companies/gokenamericallc/technical-analyst-goken-875899?utm_source=reddit",
+      "postedAt": "2026-12-04T16:16:22.000Z",
+      "notable": 0
+    },
+    {
       "id": "b2ebaaa0-9df6-4ec8-b003-7bf0e099eec5",
       "title": "Copywriter",
       "company": "WPP",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/jobgether/b8431da4-aa41-4031-97df-259567bd8c07",
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/partnership-outreach-and-business-development-virtual-assistant-jobgether-b7f09e?utm_source=reddit",
       "postedAt": "2026-12-04T12:06:09.691Z",
-      "notable": 3
-    },
-    {
-      "id": "da05faa2-8290-4fcd-9035-b58f29029dfd",
-      "title": "Partnership Outreach & Business Development Virtual Assistant",
-      "company": "Jobgether",
-      "place": "Remote from Portugal",
-      "category": "Sales",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/3ab9289a-7f13-4af4-b8be-1ec2efad6f7f",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/partnership-outreach-and-business-development-virtual-assistant-jobgether-b11855?utm_source=reddit",
-      "postedAt": "2026-12-04T12:05:04.954Z",
       "notable": 3
     }
   ],
