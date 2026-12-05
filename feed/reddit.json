@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-05T05:20:17.633Z",
+  "generatedAt": "2026-12-05T05:58:37.582Z",
   "jobs": [
+    {
+      "id": "7c7685bf-b1b7-451d-9f9c-5daf7135a8ab",
+      "title": "Logistics Specialist",
+      "company": "LGC Group",
+      "place": "Middleton, United States",
+      "category": "Operations",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "US",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/LGCGroup/744000165370229-logistics-specialist",
+      "firstJobbyUrl": "https://firstjobby.com/companies/lgcgroup/logistics-specialist-lgc-group-fb9e80?utm_source=reddit",
+      "postedAt": "2026-12-05T02:59:31.559Z",
+      "notable": 4
+    },
     {
       "id": "7d9ff653-5c73-4cdb-9b4a-c17cca876b66",
       "title": "AI Data Consultant",
@@ -1763,7 +1782,7 @@
       "pay": "$19/hr",
       "minYears": null,
       "season": "Summer 2027",
-      "applyUrl": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165334139-nbc-local-production-editorial-and-marketing-news-internships-summer-2027",
+      "applyUrl": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165334139",
       "firstJobbyUrl": "https://firstjobby.com/companies/nbcuniversal3/nbc-local-production-editorial-and-marketing-news-internships-summer-2027-nbcuni-c41d29?utm_source=reddit",
       "postedAt": "2026-12-04T21:26:43.148Z",
       "notable": 6
@@ -1782,7 +1801,7 @@
       "pay": "$19/hr",
       "minYears": null,
       "season": "Summer 2027",
-      "applyUrl": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165332914-nbc-local-production-editorial-and-marketing-news-internships-summer-2027",
+      "applyUrl": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165332914",
       "firstJobbyUrl": "https://firstjobby.com/companies/nbcuniversal3/nbc-local-production-editorial-and-marketing-news-internships-summer-2027-nbcuni-5b3ca8?utm_source=reddit",
       "postedAt": "2026-12-04T21:26:41.254Z",
       "notable": 6
@@ -1801,7 +1820,7 @@
       "pay": "$19-$20/hr",
       "minYears": null,
       "season": "Summer 2027",
-      "applyUrl": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165333220-nbc-local-production-editorial-and-marketing-news-internships-summer-2027",
+      "applyUrl": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165333220",
       "firstJobbyUrl": "https://firstjobby.com/companies/nbcuniversal3/nbc-local-production-editorial-and-marketing-news-internships-summer-2027-nbcuni-a270a0?utm_source=reddit",
       "postedAt": "2026-12-04T21:25:44.800Z",
       "notable": 6
@@ -1820,7 +1839,7 @@
       "pay": "$170.0K-$190.0K/yr",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165333053-deep-learning-engineer",
+      "applyUrl": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165333053",
       "firstJobbyUrl": "https://firstjobby.com/companies/nbcuniversal3/deep-learning-engineer-nbcuniversal-358714?utm_source=reddit",
       "postedAt": "2026-12-04T21:25:12.542Z",
       "notable": 5
@@ -2333,7 +2352,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/NielsenIQ/744000165326769-revenue-jr-associate-invoice-dispatch",
+      "applyUrl": "https://jobs.smartrecruiters.com/NielsenIQ/744000165326769",
       "firstJobbyUrl": "https://firstjobby.com/companies/nielseniq/revenue-jr-associate-invoice-dispatch-nielseniq-c9a2c7?utm_source=reddit",
       "postedAt": "2026-12-04T20:43:03.975Z",
       "notable": 3
@@ -3055,7 +3074,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165318979-security-operations-center-operator-i-full-time-nights",
+      "applyUrl": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165318979",
       "firstJobbyUrl": "https://firstjobby.com/companies/northwesternmedicine/security-operations-center-operator-i-full-time-nights-northwestern-memorial-hea-c9cf8e?utm_source=reddit",
       "postedAt": "2026-12-04T19:48:59.439Z",
       "notable": 3
@@ -3074,7 +3093,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165318779-security-operations-center-operator-i-full-time-evenings",
+      "applyUrl": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165318779",
       "firstJobbyUrl": "https://firstjobby.com/companies/northwesternmedicine/security-operations-center-operator-i-full-time-evenings-northwestern-memorial-h-ada220?utm_source=reddit",
       "postedAt": "2026-12-04T19:48:02.978Z",
       "notable": 3
@@ -3948,7 +3967,7 @@
       "pay": "$58.1K-$65.0K/yr",
       "minYears": 0,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/NielsenIQ/744000165308629-brand-insights-analyst",
+      "applyUrl": "https://jobs.smartrecruiters.com/NielsenIQ/744000165308629",
       "firstJobbyUrl": "https://firstjobby.com/companies/nielseniq/brand-insights-analyst-nielseniq-b2028c?utm_source=reddit",
       "postedAt": "2026-12-04T18:23:40.785Z",
       "notable": 5
@@ -4347,7 +4366,7 @@
       "pay": "$107.6K-$163.8K/yr",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/LLNL/3743990017253136-safety-basis-analyst-associate",
+      "applyUrl": "https://jobs.smartrecruiters.com/LLNL/3743990017253136",
       "firstJobbyUrl": "https://firstjobby.com/companies/llnl/safety-basis-analyst-associate-llnl-3fe0f1?utm_source=reddit",
       "postedAt": "2026-12-04T17:50:21.015Z",
       "notable": 5
@@ -4442,7 +4461,7 @@
       "pay": null,
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/NielsenIQ/744000165300940-data-operations-analyst-process-hub-",
+      "applyUrl": "https://jobs.smartrecruiters.com/NielsenIQ/744000165300940",
       "firstJobbyUrl": "https://firstjobby.com/companies/nielseniq/data-operations-analyst-process-hub-nielseniq-ac970b?utm_source=reddit",
       "postedAt": "2026-12-04T17:44:29.527Z",
       "notable": 3
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/weekdayworks/creative-strategist-weekdayworks-af776d?utm_source=reddit",
       "postedAt": "2026-12-04T12:03:50.123Z",
       "notable": 5
-    },
-    {
-      "id": "c302bf01-bf3a-48f9-87e0-3c29b84cf57b",
-      "title": "Partnership Outreach & Business Development Virtual Assistant",
-      "company": "Jobgether",
-      "place": "Remote from Germany",
-      "category": "Sales",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/6606cdcf-5d2b-4950-925e-21db9b2427bf",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/partnership-outreach-and-business-development-virtual-assistant-jobgether-69fa35?utm_source=reddit",
-      "postedAt": "2026-12-04T12:03:33.196Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
