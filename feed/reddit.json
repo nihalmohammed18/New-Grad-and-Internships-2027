@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:14:47.026Z",
+  "generatedAt": "2026-12-05T20:40:49.969Z",
   "jobs": [
     {
       "id": "0596f801-868a-4d1a-80bf-aff1abbaac34",
@@ -931,6 +931,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/storable/sales-development-representative-storable-397124?utm_source=reddit",
       "postedAt": "2026-12-05T00:08:33.000Z",
       "notable": 3
+    },
+    {
+      "id": "ff8d0a2f-07de-4e10-9bec-9bbc94997afa",
+      "title": "YE Engineer",
+      "company": "Micron Technology",
+      "place": "Taichung, Taiwan",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://micron.wd1.myworkdayjobs.com/External/job/Taichung---Fab-16-Taiwan/YE-Engineer_JR118770",
+      "firstJobbyUrl": "https://firstjobby.com/companies/micronorwd1orexternal/ye-engineer-micron-technology-79e12c?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "ff44c7a3-c881-4dda-8f98-7e1c154bc96f",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/awin/global-account-executive-awin-62c202?utm_source=reddit",
       "postedAt": "2026-12-04T14:19:05.000Z",
       "notable": 3
-    },
-    {
-      "id": "6979bab3-55e8-40fe-8480-046fee3304c5",
-      "title": "Mid Market Account Executive, EMEA",
-      "company": "Ironclad",
-      "place": "London, United Kingdom",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/ironcladhq/70748bd2-8135-41a1-bde2-d75e131e18bb",
-      "firstJobbyUrl": "https://firstjobby.com/companies/ironcladhq/mid-market-account-executive-emea-ironclad-9803d1?utm_source=reddit",
-      "postedAt": "2026-12-04T14:18:29.476Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
