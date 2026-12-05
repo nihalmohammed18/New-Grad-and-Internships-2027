@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:40:16.541Z",
+  "generatedAt": "2026-12-05T11:05:44.517Z",
   "jobs": [
     {
       "id": "2da08472-4a24-4a1b-abe1-ef0bb371cc0a",
@@ -477,6 +477,25 @@
       "notable": 3
     },
     {
+      "id": "bbe538eb-86a6-42e9-804e-d9231d9838fd",
+      "title": "Technical Data Supplier Coordinator",
+      "company": "Airbus",
+      "place": "United Kingdom",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Filton/Technical-Data-Supplier-Coordinator_JR10455386",
+      "firstJobbyUrl": "https://firstjobby.com/companies/agorwd3orairbus/technical-data-supplier-coordinator-airbus-623cad?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 3
+    },
+    {
       "id": "bb99b244-92cc-4822-ba3b-ebbdb67c090b",
       "title": "Operations Specialist",
       "company": "International Rescue Committee",
@@ -815,6 +834,25 @@
       "season": null,
       "applyUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Seoul-South-Korea/Engineer-in-Training---Proposal_R26-8803-2",
       "firstJobbyUrl": "https://firstjobby.com/companies/rockwellautomationorwd1orexternalrockwellautomation/engineer-in-training-proposal-rockwell-automation-21731e?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "1e14f8f1-bc9f-4d59-8820-1ac9c46fcd21",
+      "title": "Intermediate Epic Revenue Cycle Utilization Management Analyst",
+      "company": "AdventHealth",
+      "place": "Ormond Beach, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/AH-FL-HEALTH-MEMORIAL/Intermediate-Epic-Revenue-Cycle-Utilization-Management-Analyst_R-0416935-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/adventhealthorwd12orahexternalcareersite/intermediate-epic-revenue-cycle-utilization-management-analyst-adventhealth-94020e?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
     },
@@ -9461,44 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/HitachiSolutions/744000165231285",
       "firstJobbyUrl": "https://firstjobby.com/companies/hitachisolutions/power-bi-developer-hitachi-solutions-0ee351?utm_source=reddit",
       "postedAt": "2026-12-04T12:32:54.970Z",
-      "notable": 3
-    },
-    {
-      "id": "170b70ab-3f53-4821-ab0b-7cf6d7f02df1",
-      "title": "Customer Support Specialist (English speaking)",
-      "company": "Wise",
-      "place": "Budapest, Hungary",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Wise/744000165231449",
-      "firstJobbyUrl": "https://firstjobby.com/companies/wise-smartrecruiters/customer-support-specialist-english-speaking-wise-c30bc4?utm_source=reddit",
-      "postedAt": "2026-12-04T12:31:49.527Z",
-      "notable": 3
-    },
-    {
-      "id": "0dbbeac7-761a-4df8-a895-1d933d79845b",
-      "title": "Product Analyst",
-      "company": "HOLYWATER",
-      "place": "Kyiv, Ukraine",
-      "category": "Product",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/holywater/19e674ae-16df-4d83-9ac5-b39f5b321c9e",
-      "firstJobbyUrl": "https://firstjobby.com/companies/holywater/product-analyst-holywater-2e1027?utm_source=reddit",
-      "postedAt": "2026-12-04T12:28:39.115Z",
       "notable": 3
     }
   ],
