@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:45:41.039Z",
+  "generatedAt": "2026-12-05T11:56:59.961Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -186,7 +186,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/LGCGroup/744000165370229-logistics-specialist",
+      "applyUrl": "https://jobs.smartrecruiters.com/LGCGroup/744000165370229",
       "firstJobbyUrl": "https://firstjobby.com/companies/lgcgroup/logistics-specialist-lgc-group-fb9e80?utm_source=reddit",
       "postedAt": "2026-12-05T02:59:31.559Z",
       "notable": 4
@@ -475,6 +475,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/easyserviceorwd5orbonsecoursmercyhealthcareers/supply-chain-coordinator-harbour-view-medical-center-bon-secours-mercy-health-01551d?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 4
+    },
+    {
+      "id": "f46056e8-988a-4df4-ab78-79a7f15db2fd",
+      "title": "Sales Executive",
+      "company": "Ofload",
+      "place": "Sydney, Australia",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/1E86048D3B",
+      "firstJobbyUrl": "https://firstjobby.com/companies/ofload/sales-executive-ofload-994d2e?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 1
     },
     {
       "id": "d1757a93-fe21-4799-a048-f95fb8dd1556",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/jobgether/70e948b4-9591-40c6-9ab8-b52d24d0e344",
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/space-tech-technical-sales-jobgether-a087d7?utm_source=reddit",
       "postedAt": "2026-12-04T12:38:42.896Z",
-      "notable": 3
-    },
-    {
-      "id": "bb37113f-6995-4413-aeb1-ddeadcb31ea2",
-      "title": "Space Tech Technical Sales",
-      "company": "Jobgether",
-      "place": "France",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/3235a83d-ed7a-4491-863c-6806b355b544",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/space-tech-technical-sales-jobgether-f6e69b?utm_source=reddit",
-      "postedAt": "2026-12-04T12:38:25.377Z",
       "notable": 3
     }
   ],
