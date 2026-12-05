@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:34:13.845Z",
+  "generatedAt": "2026-12-05T06:51:23.760Z",
   "jobs": [
     {
       "id": "7c7685bf-b1b7-451d-9f9c-5daf7135a8ab",
@@ -458,6 +458,25 @@
       "notable": 2
     },
     {
+      "id": "83a5ce8f-0fa0-49ac-aa66-643b2cb1a383",
+      "title": "Tencent Cloud - Associate Sales Representative (Sales Trainee Program) - Thailand",
+      "company": "LIGHTSPEED STUDIOS",
+      "place": "Bangkok, Thailand",
+      "category": "Sales",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Thailand-Bangkok/Tencent-Cloud---Associate-Sales-Representative--Sales-Trainee-Program----Thailand_R108465",
+      "firstJobbyUrl": "https://firstjobby.com/companies/tencentorwd1ortencentcareers/tencent-cloud-associate-sales-representative-sales-trainee-program-thailand-ligh-5c8236?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "7dbec2fe-bac2-4882-9450-da6979088ebf",
       "title": "Technical Product Support Engineer",
       "company": "Applied Materials",
@@ -528,7 +547,7 @@
       "pay": null,
       "minYears": 0,
       "season": null,
-      "applyUrl": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Associate--Operations_333040-1",
+      "applyUrl": "https://spgi.wd5.myworkdayjobs.com/spgi_careers/job/Gurugram-Haryana/Associate--Operations_333040-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/spgiorwd5orspgicareers/associate-operations-kensho-70c9a9?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/samsara/implementation-consultant-samsara-78417d?utm_source=reddit",
       "postedAt": "2026-12-04T12:07:44.000Z",
       "notable": 5
-    },
-    {
-      "id": "4b4928ef-c44b-4c0d-a9a7-6539cdc33974",
-      "title": "Partnership Outreach & Business Development Virtual Assistant",
-      "company": "Jobgether",
-      "place": "Remote from Mexico",
-      "category": "Sales",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/b8431da4-aa41-4031-97df-259567bd8c07",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/partnership-outreach-and-business-development-virtual-assistant-jobgether-b7f09e?utm_source=reddit",
-      "postedAt": "2026-12-04T12:06:09.691Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
