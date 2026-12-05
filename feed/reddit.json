@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:54:15.044Z",
+  "generatedAt": "2026-12-05T07:59:14.246Z",
   "jobs": [
     {
       "id": "b4027546-cefa-40db-a722-490c865b9c45",
@@ -3249,6 +3249,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/peakenergy/mechanical-design-engineer-peak-energy-1aea48?utm_source=reddit",
       "postedAt": "2026-12-04T19:41:26.000Z",
       "notable": 5
+    },
+    {
+      "id": "8f106dd5-2c12-4554-ac9e-2037bdb9bae4",
+      "title": "Marketing Associate",
+      "company": "Asset Living",
+      "place": "Remote",
+      "category": "Marketing",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$70.0K/yr",
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/assetliving/jobs/6281130004",
+      "firstJobbyUrl": "https://firstjobby.com/companies/assetliving/marketing-associate-asset-living-67633b?utm_source=reddit",
+      "postedAt": "2026-12-04T19:40:10.000Z",
+      "notable": 2
     },
     {
       "id": "519157ea-37ba-4789-ac1e-f2dcaa378040",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/StepStoneGroup/744000165225192",
       "firstJobbyUrl": "https://firstjobby.com/companies/stepstonegroup/junior-sea-analyst-mwd-stepstone-group-d058db?utm_source=reddit",
       "postedAt": "2026-12-04T12:12:09.461Z",
-      "notable": 3
-    },
-    {
-      "id": "2ea21798-4559-480c-becd-6a5a05645ef2",
-      "title": "Ground engineer (Site Investigation, Ground Interpretation, Earthworks, Foundations)",
-      "company": "AECOM",
-      "place": "Madrid, Spain",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000165225275",
-      "firstJobbyUrl": "https://firstjobby.com/companies/aecom2/ground-engineer-site-investigation-ground-interpretation-earthworks-foundations--4ad4fa?utm_source=reddit",
-      "postedAt": "2026-12-04T12:08:40.704Z",
       "notable": 3
     }
   ],
