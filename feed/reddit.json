@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:44:05.397Z",
+  "generatedAt": "2026-12-05T19:03:09.704Z",
   "jobs": [
     {
       "id": "b41eaf84-f22f-49d4-be2e-25f0e686aa1e",
@@ -2031,6 +2031,25 @@
       "season": null,
       "applyUrl": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-807--1151-E-Hermans-Rd--BLDG-807/Program-Supplier-Quality-Engineer-II_01893351-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/globalhrorwd5orrecrtxextgateway/program-supplier-quality-engineer-ii-rtx-f81041?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
+    },
+    {
+      "id": "0332a019-e67a-447e-82f4-c65a42b22b3e",
+      "title": "Associate Sales Representative- Washington DC- Injury/Infection Prevention",
+      "company": "Stryker",
+      "place": "Washington, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$74.8K/yr",
+      "minYears": 0,
+      "season": null,
+      "applyUrl": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/District-of-Columbia-Washington/Associate-Sales-Representative--Washington-DC--Injury-Infection-Prevention_R579084",
+      "firstJobbyUrl": "https://firstjobby.com/companies/strykerorwd1orstrykercareers/associate-sales-representative-washington-dc-injuryinfection-prevention-stryker-92da64?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 4
     },
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/veoliaenvironnementsa/business-developer-vlaanderen-veolia-environnement-sa-f7cc54?utm_source=reddit",
       "postedAt": "2026-12-04T14:12:32.560Z",
       "notable": 3
-    },
-    {
-      "id": "7dc37722-e8ef-4f93-8362-23e6aa3b26f1",
-      "title": "Ingénieur(e) Système et Infrastructure IA - CDD 30 mois - IMT Mines Alès",
-      "company": "Institut Mines-Télécom",
-      "place": "Alès, France",
-      "category": "Engineering",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "€33.7K-€68.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://institutminestelecom.recruitee.com/o/ingenieure-systeme-et-infrastructure-ia-cdd-30-mois-imt-mines-ales-1",
-      "firstJobbyUrl": "https://firstjobby.com/companies/institutminestelecom/ingenieure-systeme-et-infrastructure-ia-cdd-30-mois-imt-mines-ales-institut-mine-bdaf73?utm_source=reddit",
-      "postedAt": "2026-12-04T14:11:15.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
