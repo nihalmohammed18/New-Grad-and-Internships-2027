@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:35:52.797Z",
+  "generatedAt": "2026-12-05T18:44:05.397Z",
   "jobs": [
     {
       "id": "b41eaf84-f22f-49d4-be2e-25f0e686aa1e",
@@ -37,6 +37,25 @@
       "applyUrl": "https://jobs.lever.co/CesiumAstro/278ee0c1-d53b-4102-8670-4ab1c678c903",
       "firstJobbyUrl": "https://firstjobby.com/companies/cesiumastro/test-engineer-cesiumastro-f442aa?utm_source=reddit",
       "postedAt": "2026-12-05T15:22:21.902Z",
+      "notable": 3
+    },
+    {
+      "id": "2e7a69fc-d638-4263-8c80-0bd048cc74dd",
+      "title": "Health & Safety Engineer",
+      "company": "AccorHotel",
+      "place": "Sharm el Sheikh, Egypt",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/AccorHotel/744000165383709-health-safety-engineer-",
+      "firstJobbyUrl": "https://firstjobby.com/companies/accorhotel/health-and-safety-engineer-accorhotel-f69b7b?utm_source=reddit",
+      "postedAt": "2026-12-05T14:06:27.321Z",
       "notable": 3
     },
     {
@@ -1805,6 +1824,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/micronorwd1orexternal/adtadvanced-develop-technology-tf-process-engineer-engineering-taiwan-micron-tec-099038?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "3c706890-5f6c-4990-b9ab-accc5ee99cee",
+      "title": "Sales Operations Analyst-Temp",
+      "company": "Owlet Baby Care",
+      "place": "United States",
+      "category": "Sales",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/3A7753C951",
+      "firstJobbyUrl": "https://firstjobby.com/companies/owlet-baby-care-1/sales-operations-analyst-temp-owlet-baby-care-1f3f06?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 1
     },
     {
       "id": "35a76dff-deba-45a3-b1ce-e941e22c643f",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/institutminestelecom/ingenieure-systeme-et-infrastructure-ia-cdd-30-mois-imt-mines-ales-institut-mine-bdaf73?utm_source=reddit",
       "postedAt": "2026-12-04T14:11:15.000Z",
       "notable": 2
-    },
-    {
-      "id": "261bfa55-7cd2-43a3-a73c-c68e6cf36345",
-      "title": "Customer Experience Specialist - IIoT",
-      "company": "VEGA Americas",
-      "place": "Mason, United States",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/vegaamericas/jobs/4723088006",
-      "firstJobbyUrl": "https://firstjobby.com/companies/vegaamericas/customer-experience-specialist-iiot-vega-americas-cf903c?utm_source=reddit",
-      "postedAt": "2026-12-04T14:11:04.000Z",
-      "notable": 2
-    },
-    {
-      "id": "bae53bd3-5752-4843-943b-57042a9926d9",
-      "title": "Quality Assurance Specialist",
-      "company": "LGC Group",
-      "place": "Middleton, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/LGCGroup/744000165248250",
-      "firstJobbyUrl": "https://firstjobby.com/companies/lgcgroup/quality-assurance-specialist-lgc-group-1d3f44?utm_source=reddit",
-      "postedAt": "2026-12-04T14:10:55.002Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
