@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:15:04.442Z",
+  "generatedAt": "2026-12-05T09:47:51.274Z",
   "jobs": [
     {
       "id": "b5a8398d-0143-435c-9ada-0cdfcb14e212",
@@ -340,6 +340,25 @@
       "season": null,
       "applyUrl": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Iowa/Surety-Customer-Service-Rep_101605",
       "firstJobbyUrl": "https://firstjobby.com/companies/nationwideorwd1ornationwidecareer/surety-customer-service-rep-nationwide-ebc8d6?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
+    },
+    {
+      "id": "f684dd80-b2ba-4901-bb6a-71b5df57f895",
+      "title": "Supply Chain Coordinator - Harbour View Medical Center",
+      "company": "Bon Secours Mercy Health",
+      "place": "Suffolk, United States",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$20-$30/hr",
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://wd5.myworkdaysite.com/recruiting/easyservice/BonSecoursMercyHealthCareers/job/Suffolk-VA/Supply-Chain-Coordinator---Harbour-View-Medical-Center_R294065",
+      "firstJobbyUrl": "https://firstjobby.com/companies/easyserviceorwd5orbonsecoursmercyhealthcareers/supply-chain-coordinator-harbour-view-medical-center-bon-secours-mercy-health-01551d?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 4
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/AccorHotel/744000165227161",
       "firstJobbyUrl": "https://firstjobby.com/companies/accorhotel/it-coordinator-accorhotel-55b7a5?utm_source=reddit",
       "postedAt": "2026-12-04T12:22:39.571Z",
-      "notable": 3
-    },
-    {
-      "id": "1051eef3-eb83-4a48-841e-f4c345b185ee",
-      "title": "Sales Executive, ProPak Portfolio (Processing and Packaging Technologies)",
-      "company": "Informa Group Plc.",
-      "place": "London, United Kingdom",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000165226302",
-      "firstJobbyUrl": "https://firstjobby.com/companies/informagroupplc/sales-executive-propak-portfolio-processing-and-packaging-technologies-informa-g-db7845?utm_source=reddit",
-      "postedAt": "2026-12-04T12:17:53.960Z",
       "notable": 3
     }
   ],
