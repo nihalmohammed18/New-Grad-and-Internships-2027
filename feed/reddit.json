@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:23:10.603Z",
+  "generatedAt": "2026-12-05T12:29:17.204Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -705,6 +705,25 @@
       "notable": 2
     },
     {
+      "id": "9d0cdb45-6a40-444a-bb30-5db6ccf02fc8",
+      "title": "Merchant Call Center Sales Associate",
+      "company": "Wells Fargo",
+      "place": "Tempe, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/TEMPE-AZ/Merchant-Call-Center-Sales-Associate_R-590947",
+      "firstJobbyUrl": "https://firstjobby.com/companies/wforwd1orwellsfargojobs/merchant-call-center-sales-associate-wells-fargo-2dbe20?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 3
+    },
+    {
       "id": "92332853-1a06-42ae-b920-4719cd596669",
       "title": "B2B Sales Executive",
       "company": "City Wide Facility Solutions",
@@ -893,6 +912,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/spgiorwd5orspgicareers/associate-operations-kensho-70c9a9?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "48be69c0-b6f6-4138-84b5-304a7e8f3a66",
+      "title": "Tele-Sales Specialist - Merchant Services",
+      "company": "Wells Fargo",
+      "place": "Tempe, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/TEMPE-AZ/Tele-Sales-Specialist---Merchant-Services_R-590951",
+      "firstJobbyUrl": "https://firstjobby.com/companies/wforwd1orwellsfargojobs/tele-sales-specialist-merchant-services-wells-fargo-81b250?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "35a76dff-deba-45a3-b1ce-e941e22c643f",
@@ -9461,44 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/jobgether/c3a0c340-853d-4f29-8b54-5a173ac4ee9d",
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/space-tech-technical-sales-jobgether-618444?utm_source=reddit",
       "postedAt": "2026-12-04T12:40:26.118Z",
-      "notable": 3
-    },
-    {
-      "id": "4efb330d-fc6d-4b46-82ab-9a70dbf5c0e6",
-      "title": "Space Tech Technical Sales",
-      "company": "Jobgether",
-      "place": "Italy",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/b80a35d1-1c87-4df5-b4ab-a3825c623562",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/space-tech-technical-sales-jobgether-b51405?utm_source=reddit",
-      "postedAt": "2026-12-04T12:40:07.489Z",
-      "notable": 3
-    },
-    {
-      "id": "48f21437-c640-4e06-8096-abb1cbc59ddf",
-      "title": "Space Tech Technical Sales",
-      "company": "Jobgether",
-      "place": "Netherlands",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/7d96dd3e-702f-46c6-943d-1b00cc571024",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/space-tech-technical-sales-jobgether-c8aa97?utm_source=reddit",
-      "postedAt": "2026-12-04T12:39:28.974Z",
       "notable": 3
     }
   ],
