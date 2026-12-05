@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:22:06.575Z",
+  "generatedAt": "2026-12-05T11:45:41.039Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -929,6 +929,25 @@
       "season": null,
       "applyUrl": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/AH-FL-HEALTH-MEMORIAL/Intermediate-Epic-Revenue-Cycle-Utilization-Management-Analyst_R-0416935-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/adventhealthorwd12orahexternalcareersite/intermediate-epic-revenue-cycle-utilization-management-analyst-adventhealth-94020e?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "120af14a-d092-4192-a763-8a10b9b1b606",
+      "title": "Maintenance Engineer – Facilities & Property Operations",
+      "company": "Pyramid Global Hospitality",
+      "place": "Berkeley, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://benchmark.wd1.myworkdayjobs.com/PGH_Careers/job/Residence-Inn-Berkeley/Maintenance-Engineer---Facilities---Property-Operations_R0069482-2",
+      "firstJobbyUrl": "https://firstjobby.com/companies/benchmarkorwd1orpghcareers/maintenance-engineer-facilities-and-property-operations-pyramid-global-hospitali-941b06?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/jobgether/3235a83d-ed7a-4491-863c-6806b355b544",
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/space-tech-technical-sales-jobgether-f6e69b?utm_source=reddit",
       "postedAt": "2026-12-04T12:38:25.377Z",
-      "notable": 3
-    },
-    {
-      "id": "c7c3fe1d-4f2c-433c-8ea4-c7e31d582edd",
-      "title": "Space Tech Technical Sales",
-      "company": "Jobgether",
-      "place": "Germany",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/a6651d59-8bbf-45da-93d7-092eb7797887",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/space-tech-technical-sales-jobgether-c8c4da?utm_source=reddit",
-      "postedAt": "2026-12-04T12:38:07.022Z",
       "notable": 3
     }
   ],
