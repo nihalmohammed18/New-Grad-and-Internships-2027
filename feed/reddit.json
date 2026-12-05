@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:06:00.264Z",
+  "generatedAt": "2026-12-05T01:18:12.894Z",
   "jobs": [
     {
       "id": "47c6499a-0bd4-4161-baa2-cdbc70068abb",
@@ -55,6 +55,25 @@
       "season": null,
       "applyUrl": "https://wd1.myworkdaysite.com/recruiting/parexel/Parexel_External_Careers/job/China-Shanghai-Shinmay/IT-Site-Services-Specialist_R0000048461",
       "firstJobbyUrl": "https://firstjobby.com/companies/parexelorwd1orparexelexternalcareers/it-site-services-specialist-parexel-8c49c4?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "cf13a3bd-3b77-43f6-86b8-1709303d20be",
+      "title": "Specialist, Transaction Banking (SME / Commercial Sales)",
+      "company": "RHB Insurance",
+      "place": "Kuala Lumpur, Malaysia",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://rhb.wd102.myworkdayjobs.com/RHBExternalCareerSite/job/Kuala-Lumpur/Specialist--Transaction-Banking--SME---Commercial-Sales-_JR008064",
+      "firstJobbyUrl": "https://firstjobby.com/companies/rhborwd102orrhbexternalcareersite/specialist-transaction-banking-sme-commercial-sales-rhb-insurance-f76a6e?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/VusionGroupSA/744000165210040",
       "firstJobbyUrl": "https://firstjobby.com/companies/vusiongroupsa/iot-application-engineer-embedded-c-and-ble-mwd-vusiongroup-sa-86e6ba?utm_source=reddit",
       "postedAt": "2026-12-04T10:38:22.517Z",
-      "notable": 3
-    },
-    {
-      "id": "40d0068c-2a76-488e-b3b5-c2a74510e807",
-      "title": "Systems Engineering Tool Support (m/w/d)",
-      "company": "Sopra Steria",
-      "place": "München, Germany",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/SopraSteria1/744000165209999",
-      "firstJobbyUrl": "https://firstjobby.com/companies/soprasteria1/systems-engineering-tool-support-mwd-sopra-steria-b5301b?utm_source=reddit",
-      "postedAt": "2026-12-04T10:36:27.339Z",
       "notable": 3
     }
   ],
