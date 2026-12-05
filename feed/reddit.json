@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:29:42.382Z",
+  "generatedAt": "2026-12-05T16:34:12.829Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -1501,6 +1501,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/gditorwd5orgditemplref/brand-marketing-specialist-gdit-2f44d9?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "07a4b37e-4e50-4e2f-8a15-05b25f6a2e1e",
+      "title": "Program Supplier Quality Engineer II",
+      "company": "RTX",
+      "place": "Tucson, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "us_person",
+      "pay": "$68.9K-$131.1K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-807--1151-E-Hermans-Rd--BLDG-807/Program-Supplier-Quality-Engineer-II_01893351-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/globalhrorwd5orrecrtxextgateway/program-supplier-quality-engineer-ii-rtx-f81041?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
     },
     {
       "id": "0a56d65d-6fff-48cc-a8e5-e618326e36de",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/aumovio/744000165243610",
       "firstJobbyUrl": "https://firstjobby.com/companies/aumovio/asic-layout-engineer-mfd-a-ot-aess-aumovio-8f29dc?utm_source=reddit",
       "postedAt": "2026-12-04T13:37:39.878Z",
-      "notable": 3
-    },
-    {
-      "id": "2eb5df3e-6ba1-4abf-a9b5-2198f5778dd8",
-      "title": "Copywriter, rhode",
-      "company": "e.l.f. Beauty",
-      "place": "Beverly Hills, United States",
-      "category": "Marketing",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$70.0K-$85.0K/yr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/elfbeauty/b7b46cdd-7bb9-4d2c-99a1-8fdcb5b7d172",
-      "firstJobbyUrl": "https://firstjobby.com/companies/elfbeauty/copywriter-rhode-elf-beauty-0c7092?utm_source=reddit",
-      "postedAt": "2026-12-04T13:36:54.463Z",
       "notable": 3
     }
   ],
