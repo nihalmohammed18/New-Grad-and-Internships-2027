@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:32:44.408Z",
+  "generatedAt": "2026-12-05T15:38:35.278Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -1083,6 +1083,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/neowork/information-security-analyst-neowork-d69651?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 3
+    },
+    {
+      "id": "67eb9566-6c47-4129-9238-7607aee04714",
+      "title": "Level 2 Support Engineer - French Speaker",
+      "company": "NCR Voyix",
+      "place": "Belgrade, Suriname",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BELGRADE-SRB/Level-2-Support-Engineer---French-Speaker_R0157692-2",
+      "firstJobbyUrl": "https://firstjobby.com/companies/ncrorwd1orextnonus/level-2-support-engineer-french-speaker-ncr-voyix-283d08?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "5ee0e89d-68ff-47d9-815b-57295c3a8fd8",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/nexgencloud/supply-chain-analyst-nexgen-cloud-6fc2fc?utm_source=reddit",
       "postedAt": "2026-12-04T13:15:13.000Z",
       "notable": 2
-    },
-    {
-      "id": "173f5e85-27c6-4fd5-ae8c-b14efb5400b5",
-      "title": "Security & Compliance Engineer",
-      "company": "Tandem Health",
-      "place": "Stockholm, Sweden",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/tandem-health/b5868258-70a9-4dd3-8d8f-eacc746b841d",
-      "firstJobbyUrl": "https://firstjobby.com/companies/tandem-health/security-and-compliance-engineer-tandem-health-ac1d6c?utm_source=reddit",
-      "postedAt": "2026-12-04T13:13:41.180Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
