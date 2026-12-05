@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:06:59.851Z",
+  "generatedAt": "2026-12-05T15:32:44.408Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -855,6 +855,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/klaorwd1orsearch/configuration-analyst-kla-df0ce9?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "9448bf32-ebb4-4bb7-ae45-85fb22180af9",
+      "title": "Service Team Coordinator; Remote, Call Center, Saturdays",
+      "company": "Chenmed",
+      "place": "Remote from United States",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$17-$24/hr",
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://chenmed.wd1.myworkdayjobs.com/ChenMed/job/Corporate-Office/Service-Team-Coordinator--Remote--Call-Center--Saturdays_R0050629",
+      "firstJobbyUrl": "https://firstjobby.com/companies/chenmedorwd1orchenmed/service-team-coordinator-remote-call-center-saturdays-chenmed-09c19d?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
     },
     {
       "id": "92332853-1a06-42ae-b920-4719cd596669",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.ashbyhq.com/tandem-health/b5868258-70a9-4dd3-8d8f-eacc746b841d",
       "firstJobbyUrl": "https://firstjobby.com/companies/tandem-health/security-and-compliance-engineer-tandem-health-ac1d6c?utm_source=reddit",
       "postedAt": "2026-12-04T13:13:41.180Z",
-      "notable": 3
-    },
-    {
-      "id": "53e6b38a-82d2-4b51-a224-6731520e82a0",
-      "title": "(Junior) Business Operations Manager:in – Contracts (w/m/d)",
-      "company": "Enpal",
-      "place": "Berlin, Germany",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/enpal/a89fd402-d423-4d2e-989d-bfdb19ca3339",
-      "firstJobbyUrl": "https://firstjobby.com/companies/enpal/junior-business-operations-managerin-contracts-wmd-enpal-7b5e3c?utm_source=reddit",
-      "postedAt": "2026-12-04T13:12:50.298Z",
       "notable": 3
     }
   ],
