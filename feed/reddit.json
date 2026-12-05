@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:11:56.206Z",
+  "generatedAt": "2026-12-05T23:45:07.701Z",
   "jobs": [
     {
       "id": "0596f801-868a-4d1a-80bf-aff1abbaac34",
@@ -2033,6 +2033,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/arraytechincorwd5orarraycareers/mechanical-engineer-ii-sustaining-or-pamplona-spain-arraytechinc-11bddb?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 0
+    },
+    {
+      "id": "20a48153-21df-49d8-9ed2-b396cab3e8c9",
+      "title": "Associate Quant Developer-Fixed Income (Downer Grove, IL)",
+      "company": "Invesco",
+      "place": "Downers Grove, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$125.0K-$138.5K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Downers-Grove-Illinois/Associate-Quant-Developer-Fixed-Income--Downer-Grove--IL-_R-15991",
+      "firstJobbyUrl": "https://firstjobby.com/companies/invescoorwd1orivz/associate-quant-developer-fixed-income-downer-grove-il-invesco-be8994?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
     },
     {
       "id": "1fb1ae08-3b2e-44a8-a817-1d3e5a64027b",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/syngentagroup/customer-service-representative-1-year-fixed-term-contract-syngenta-group-bec162?utm_source=reddit",
       "postedAt": "2026-12-04T14:24:46.381Z",
       "notable": 3
-    },
-    {
-      "id": "29b406b2-935b-48a5-814f-23f08a1a7198",
-      "title": "Account Executive",
-      "company": "TEGNA Inc.",
-      "place": "Portland, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://boards.greenhouse.io/tegnainc/jobs/5309011007?gh_jid=5309011007",
-      "firstJobbyUrl": "https://firstjobby.com/companies/tegnainc/account-executive-tegna-inc-c6f91a?utm_source=reddit",
-      "postedAt": "2026-12-04T14:22:57.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
