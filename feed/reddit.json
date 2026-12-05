@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:47:51.274Z",
+  "generatedAt": "2026-12-05T09:54:44.978Z",
   "jobs": [
     {
       "id": "b5a8398d-0143-435c-9ada-0cdfcb14e212",
@@ -91,7 +91,7 @@
       "pay": "$120.0K-$165.0K/yr",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165370009-ai-data-consultant",
+      "applyUrl": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165370009",
       "firstJobbyUrl": "https://firstjobby.com/companies/turnertownsend/ai-data-consultant-turner-and-townsend-d3827e?utm_source=reddit",
       "postedAt": "2026-12-05T02:35:32.474Z",
       "notable": 5
@@ -456,6 +456,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/ciscoorwd5orciscocareers/account-executive-portfolio-cisco-7d5f3a?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "a1d22262-673e-4ef3-bb7a-f4f9b5636197",
+      "title": "Data Engineer II",
+      "company": "Centene",
+      "place": "Remote",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": "$63.6K-$114.6K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Data-Engineer-II_1677330",
+      "firstJobbyUrl": "https://firstjobby.com/companies/centeneorwd5orcenteneexternal/data-engineer-ii-centene-ffa6ca?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 5
     },
     {
       "id": "9deea562-e19f-441e-bc3d-a735666f9036",
@@ -3610,25 +3629,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/process-analytical-support-bioassay-scientist-eurofins-8e60f6?utm_source=reddit",
       "postedAt": "2026-12-04T19:15:38.031Z",
       "notable": 3
-    },
-    {
-      "id": "76665fa2-5664-48ec-bf1f-7ee63c332b67",
-      "title": "Moves Associate- Building Space and Occupancy Data- Moving Servies",
-      "company": "Turner & Townsend",
-      "place": "Indianapolis, United States",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": "wont_sponsor",
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165313934-moves-associate-building-space-and-occupancy-data-moving-servies-",
-      "firstJobbyUrl": "https://firstjobby.com/companies/turnertownsend/moves-associate-building-space-and-occupancy-data-moving-servies-turner-and-town-3d206c?utm_source=reddit",
-      "postedAt": "2026-12-04T19:14:59.053Z",
-      "notable": 4
     },
     {
       "id": "1d39298c-99c6-49de-8962-cecfea05c0b6",
