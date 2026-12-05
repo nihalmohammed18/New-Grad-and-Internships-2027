@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:59:14.246Z",
+  "generatedAt": "2026-12-05T08:08:45.022Z",
   "jobs": [
     {
       "id": "b4027546-cefa-40db-a722-490c865b9c45",
@@ -551,6 +551,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/vertexincorwd1orvertexinc/software-engineer-vertex-e8f33c?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "694b3444-b8e3-43d7-8f88-873700bcbf3f",
+      "title": "Information Security Analyst",
+      "company": "NeoWork",
+      "place": "Remote from DOM",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/48DFB3079F",
+      "firstJobbyUrl": "https://firstjobby.com/companies/neowork/information-security-analyst-neowork-d69651?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "56757e8d-295c-405a-afe4-7d61761d7c35",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.ashbyhq.com/voodoo/09bf5635-28f3-4644-a942-93f23e1019ab",
       "firstJobbyUrl": "https://firstjobby.com/companies/voodoo-ashby/business-development-and-strategic-partnerships-intern-voodoo-3492d0?utm_source=reddit",
       "postedAt": "2026-12-04T12:13:50.163Z",
-      "notable": 3
-    },
-    {
-      "id": "e6d29465-3940-4e2a-88c3-414381806503",
-      "title": "Junior SEA Analyst (m/w/d)",
-      "company": "StepStone Group",
-      "place": "Dusseldorf, Germany",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/StepStoneGroup/744000165225192",
-      "firstJobbyUrl": "https://firstjobby.com/companies/stepstonegroup/junior-sea-analyst-mwd-stepstone-group-d058db?utm_source=reddit",
-      "postedAt": "2026-12-04T12:12:09.461Z",
       "notable": 3
     }
   ],
