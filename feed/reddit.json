@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:03:38.012Z",
+  "generatedAt": "2026-12-05T12:23:10.603Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -452,7 +452,7 @@
       "pay": "$46.3K-$67.1K/yr",
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Iowa/Surety-Customer-Service-Rep_101605",
+      "applyUrl": "https://nationwide.wd1.myworkdayjobs.com/nationwide_career/job/Iowa/Surety-Customer-Service-Rep_101605",
       "firstJobbyUrl": "https://firstjobby.com/companies/nationwideorwd1ornationwidecareer/surety-customer-service-rep-nationwide-ebc8d6?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 4
@@ -644,6 +644,25 @@
       "season": null,
       "applyUrl": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Tashkent-Uzbekistan/Account-Executive---Portfolio_2030102",
       "firstJobbyUrl": "https://firstjobby.com/companies/ciscoorwd5orciscocareers/account-executive-portfolio-cisco-7d5f3a?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "b1f82f42-2b2f-44e8-8cfe-5d7362013872",
+      "title": "Logistics PTM",
+      "company": "Valeo",
+      "place": "Chennai, India",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Logistics-PTM_REQ2026080700",
+      "firstJobbyUrl": "https://firstjobby.com/companies/valeoorwd3orvaleojobs/logistics-ptm-valeo-41dd9d?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/jobgether/7d96dd3e-702f-46c6-943d-1b00cc571024",
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/space-tech-technical-sales-jobgether-c8aa97?utm_source=reddit",
       "postedAt": "2026-12-04T12:39:28.974Z",
-      "notable": 3
-    },
-    {
-      "id": "54dcf31d-d4d8-4b2a-85db-95e8c541b25d",
-      "title": "Space Tech Technical Sales",
-      "company": "Jobgether",
-      "place": "Ireland",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/5cd1ac13-e1e5-4f74-81aa-a1e182870d7d",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/space-tech-technical-sales-jobgether-d23f42?utm_source=reddit",
-      "postedAt": "2026-12-04T12:39:02.074Z",
       "notable": 3
     }
   ],
