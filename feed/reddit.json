@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:24:18.564Z",
+  "generatedAt": "2026-12-05T17:33:12.970Z",
   "jobs": [
     {
       "id": "b41eaf84-f22f-49d4-be2e-25f0e686aa1e",
@@ -19,6 +19,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/spacex/automation-and-controls-engineer-starship-launch-pad-spacex-e57e4f?utm_source=reddit",
       "postedAt": "2026-12-05T16:29:55.000Z",
       "notable": 2
+    },
+    {
+      "id": "39ff7759-4870-4eec-b451-028bd01a9cfb",
+      "title": "IT End User Support - Banking",
+      "company": "VAM Systems",
+      "place": "Dubai, United Arab Emirates",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/VAMSystems/744000165381649-it-end-user-support-banking",
+      "firstJobbyUrl": "https://firstjobby.com/companies/vamsystems/it-end-user-support-banking-vam-systems-cd4f1f?utm_source=reddit",
+      "postedAt": "2026-12-05T11:48:30.169Z",
+      "notable": 1
     },
     {
       "id": "c04bb770-89c6-4acb-ad94-1236f50813dc",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://institutminestelecom.recruitee.com/o/ingenieure-systeme-et-infrastructure-ia-cdd-30-mois-imt-mines-ales-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/institutminestelecom/ingenieure-systeme-et-infrastructure-ia-cdd-30-mois-imt-mines-ales-institut-mine-bdaf73?utm_source=reddit",
       "postedAt": "2026-12-04T14:11:15.000Z",
-      "notable": 2
-    },
-    {
-      "id": "261bfa55-7cd2-43a3-a73c-c68e6cf36345",
-      "title": "Customer Experience Specialist - IIoT",
-      "company": "VEGA Americas",
-      "place": "Mason, United States",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/vegaamericas/jobs/4723088006",
-      "firstJobbyUrl": "https://firstjobby.com/companies/vegaamericas/customer-experience-specialist-iiot-vega-americas-cf903c?utm_source=reddit",
-      "postedAt": "2026-12-04T14:11:04.000Z",
       "notable": 2
     }
   ],
