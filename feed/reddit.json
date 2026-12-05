@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:56:45.579Z",
+  "generatedAt": "2026-12-05T21:11:56.206Z",
   "jobs": [
     {
       "id": "0596f801-868a-4d1a-80bf-aff1abbaac34",
@@ -1712,6 +1712,25 @@
       "notable": 3
     },
     {
+      "id": "76cad3c6-3301-4098-b73c-9adb79ecd994",
+      "title": "Engineer II, Manufacturing Engineering, Advanced Packaging",
+      "company": "Entegris",
+      "place": "Colorado Springs, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$85.0K-$110.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Colorado-Springs-CO/Engineer-II--Manufacturing-Engineering--Advanced-Packaging_REQ-16300-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/entegrisorwd1orentegriscareers/engineer-ii-manufacturing-engineering-advanced-packaging-entegris-09f701?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
+    },
+    {
       "id": "76adcf1b-0f0a-4dc0-a12b-f97b1167a6c3",
       "title": "Customer Engineer",
       "company": "Applied Materials",
@@ -1744,7 +1763,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://cw.wd1.myworkdayjobs.com/External/job/Taguig-Philippines/Technical-Business-Analyst---AI--Automation---Data-Solutions_R339205",
+      "applyUrl": "https://cw.wd1.myworkdayjobs.com/external/job/Taguig-Philippines/Technical-Business-Analyst---AI--Automation---Data-Solutions_R339205",
       "firstJobbyUrl": "https://firstjobby.com/companies/cworwd1orexternal/technical-business-analyst-ai-automation-and-data-solutions-cushman-and-wakefiel-aeff9a?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/tegnainc/account-executive-tegna-inc-c6f91a?utm_source=reddit",
       "postedAt": "2026-12-04T14:22:57.000Z",
       "notable": 2
-    },
-    {
-      "id": "98fd0dd4-bc9e-43da-a791-75bb5876f4e7",
-      "title": "Vendedor Comercial Interno Júnior | Inside Sales (Produto Digital) | (Híbrido SP ou RJ)",
-      "company": "Stone - Linkedin",
-      "place": "Rio de Janeiro, Brazil",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/stone/jobs/8223904003",
-      "firstJobbyUrl": "https://firstjobby.com/companies/stone/vendedor-comercial-interno-junior-or-inside-sales-produto-digital-or-hibrido-sp--ea5e55?utm_source=reddit",
-      "postedAt": "2026-12-04T14:22:48.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
