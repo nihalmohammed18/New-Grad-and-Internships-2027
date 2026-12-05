@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:07:47.028Z",
+  "generatedAt": "2026-12-05T04:12:53.502Z",
   "jobs": [
     {
       "id": "7d9ff653-5c73-4cdb-9b4a-c17cca876b66",
@@ -3815,7 +3815,7 @@
       "pay": "$24/hr",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/PSLogistics/744000165308029-supply-chain-specialist",
+      "applyUrl": "https://jobs.smartrecruiters.com/PSLogistics/744000165308029",
       "firstJobbyUrl": "https://firstjobby.com/companies/pslogistics/supply-chain-specialist-ps-logistics-600207?utm_source=reddit",
       "postedAt": "2026-12-04T18:17:17.880Z",
       "notable": 3
@@ -4822,10 +4822,10 @@
       "pay": null,
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/MicroStrategy1/744000165292961-application-security-engineer",
+      "applyUrl": "https://jobs.smartrecruiters.com/MicroStrategy1/744000165292961",
       "firstJobbyUrl": "https://firstjobby.com/companies/microstrategy1/application-security-engineer-microstrategy-4e92e2?utm_source=reddit",
       "postedAt": "2026-12-04T17:02:08.424Z",
-      "notable": 2
+      "notable": 0
     },
     {
       "id": "28d022b7-d9fa-4cdd-8645-6c7e3536e94c",
@@ -6972,25 +6972,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/Sutherland/744000165263354",
       "firstJobbyUrl": "https://firstjobby.com/companies/sutherland/subject-matter-expert-backoffice-operations-sutherland-293d52?utm_source=reddit",
       "postedAt": "2026-12-04T15:02:19.804Z",
-      "notable": 2
-    },
-    {
-      "id": "93743d63-6d07-4665-b2a7-75d0f8d40535",
-      "title": "Application Security Engineer",
-      "company": "MicroStrategy",
-      "place": "Pune, India",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/MicroStrategy1/744000165263649-application-security-engineer",
-      "firstJobbyUrl": "https://firstjobby.com/companies/microstrategy1/application-security-engineer-microstrategy-932424?utm_source=reddit",
-      "postedAt": "2026-12-04T15:02:17.183Z",
       "notable": 2
     },
     {
@@ -9499,6 +9480,25 @@
       "applyUrl": "https://jobs.lever.co/jobgether/0f05a7b2-1e2b-4fc0-a30b-67796b81ae38",
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/quality-assurance-confirming-virtual-assistant-jobgether-a7956a?utm_source=reddit",
       "postedAt": "2026-12-04T11:56:39.921Z",
+      "notable": 3
+    },
+    {
+      "id": "f2ebf197-3f0d-4d2f-a319-80fedc759d4b",
+      "title": "Quality Assurance Confirming Virtual Assistant",
+      "company": "Jobgether",
+      "place": "Remote",
+      "category": "Engineering",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.lever.co/jobgether/08ee784c-38b4-451c-b16a-6399c4c311f3",
+      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/quality-assurance-confirming-virtual-assistant-jobgether-c00221?utm_source=reddit",
+      "postedAt": "2026-12-04T11:56:23.303Z",
       "notable": 3
     }
   ],
