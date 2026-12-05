@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T05:58:37.582Z",
+  "generatedAt": "2026-12-05T06:18:32.483Z",
   "jobs": [
     {
       "id": "7c7685bf-b1b7-451d-9f9c-5daf7135a8ab",
@@ -268,6 +268,25 @@
       "notable": 2
     },
     {
+      "id": "f868f21d-98c1-42ef-bd5e-dfd2db9aaaab",
+      "title": "Surety Customer Service Rep",
+      "company": "Nationwide",
+      "place": "United States",
+      "category": "Customer Support",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$46.3K-$67.1K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Iowa/Surety-Customer-Service-Rep_101605",
+      "firstJobbyUrl": "https://firstjobby.com/companies/nationwideorwd1ornationwidecareer/surety-customer-service-rep-nationwide-ebc8d6?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
+    },
+    {
       "id": "d1757a93-fe21-4799-a048-f95fb8dd1556",
       "title": "IT Site Services Specialist",
       "company": "Parexel",
@@ -359,6 +378,25 @@
       "season": null,
       "applyUrl": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Tashkent-Uzbekistan/Account-Executive---Portfolio_2030102",
       "firstJobbyUrl": "https://firstjobby.com/companies/ciscoorwd5orciscocareers/account-executive-portfolio-cisco-7d5f3a?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "9deea562-e19f-441e-bc3d-a735666f9036",
+      "title": "Pediatric Heart Transplant RN Coordinator",
+      "company": "Vanderbilt Health",
+      "place": "Nashville, United States",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://vumc.wd1.myworkdayjobs.com/vumccareers/job/Nashville-TN/Pediatric-Heart-Transplant-RN-Coordinator_R-72727",
+      "firstJobbyUrl": "https://firstjobby.com/companies/vumcorwd1orvumccareers/pediatric-heart-transplant-rn-coordinator-vanderbilt-health-5a4b2d?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
     },
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/partnership-outreach-and-business-development-virtual-assistant-jobgether-8546f5?utm_source=reddit",
       "postedAt": "2026-12-04T12:04:09.200Z",
       "notable": 3
-    },
-    {
-      "id": "2d229b04-b9df-40d4-b575-91f88d7ab8cf",
-      "title": "Partnership Outreach & Business Development Virtual Assistant",
-      "company": "Jobgether",
-      "place": "Remote from France",
-      "category": "Sales",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/38cbb3dd-bcb5-4088-956e-05a0a8d3dca6",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/partnership-outreach-and-business-development-virtual-assistant-jobgether-c37f50?utm_source=reddit",
-      "postedAt": "2026-12-04T12:03:50.903Z",
-      "notable": 3
-    },
-    {
-      "id": "667f3bab-f84e-4134-9b91-0b3f06ecb6d8",
-      "title": "Creative Strategist",
-      "company": "Weekdayworks",
-      "place": "Bengaluru, India",
-      "category": "Design",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "₹800.0K-₹2.0M/yr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/weekdayworks/76935bb0-c682-479e-9319-3fb7ab01969b",
-      "firstJobbyUrl": "https://firstjobby.com/companies/weekdayworks/creative-strategist-weekdayworks-af776d?utm_source=reddit",
-      "postedAt": "2026-12-04T12:03:50.123Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
