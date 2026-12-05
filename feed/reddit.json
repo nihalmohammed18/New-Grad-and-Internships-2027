@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:35:30.536Z",
+  "generatedAt": "2026-12-05T13:21:50.691Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -724,6 +724,25 @@
       "notable": 3
     },
     {
+      "id": "9be91500-95a6-491a-aa1c-e48a486dd5cc",
+      "title": "Implementation Engineer, Digital Diagnostics",
+      "company": "Roche",
+      "place": "Remote",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$47.0K-$110.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Indianapolis/Implementation-Engineer--Digital-Diagnostics_202612-131349-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/rocheorwd3orroche-ext/implementation-engineer-digital-diagnostics-roche-c56942?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
+    },
+    {
       "id": "92332853-1a06-42ae-b920-4719cd596669",
       "title": "B2B Sales Executive",
       "company": "City Wide Facility Solutions",
@@ -796,6 +815,25 @@
       "season": null,
       "applyUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Sydney-New-South-Wales-Australia/Engineer-in-Training---Field-Service_R26-8800",
       "firstJobbyUrl": "https://firstjobby.com/companies/rockwellautomationorwd1orexternalrockwellautomation/engineer-in-training-field-service-rockwell-automation-478db9?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "84de3353-184d-4f5b-aec0-6c9a3e15642e",
+      "title": "Technical Support Engineer - Central CL(中區)",
+      "company": "Roche",
+      "place": "Taipei, Taiwan",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Taipei/Technical-Support-Engineer---Central-CL--_202612-130889",
+      "firstJobbyUrl": "https://firstjobby.com/companies/rocheorwd3orroche-ext/technical-support-engineer-central-cl-roche-67f0b1?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
     },
@@ -9461,44 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/jobgether/b225cd76-f4a2-4943-8536-ce22a16bb884",
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/fde-ai-solutions-engineer-jobgether-471480?utm_source=reddit",
       "postedAt": "2026-12-04T12:42:45.604Z",
-      "notable": 3
-    },
-    {
-      "id": "12035a7d-208e-4d8c-a5e1-e861fcc6f96c",
-      "title": "(FDE)/ AI Solutions Engineer",
-      "company": "Jobgether",
-      "place": "Remote",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/0c116902-8063-41ae-a8aa-f2a5da81f567",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/fde-ai-solutions-engineer-jobgether-0f91f8?utm_source=reddit",
-      "postedAt": "2026-12-04T12:42:04.458Z",
-      "notable": 3
-    },
-    {
-      "id": "e733c725-5a85-4591-b864-4b6eac96b2c6",
-      "title": "Space Tech Technical Sales",
-      "company": "Jobgether",
-      "place": "Romania",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/c3a0c340-853d-4f29-8b54-5a173ac4ee9d",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/space-tech-technical-sales-jobgether-618444?utm_source=reddit",
-      "postedAt": "2026-12-04T12:40:26.118Z",
       "notable": 3
     }
   ],
