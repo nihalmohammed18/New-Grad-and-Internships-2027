@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:18:32.483Z",
+  "generatedAt": "2026-12-05T06:24:11.557Z",
   "jobs": [
     {
       "id": "7c7685bf-b1b7-451d-9f9c-5daf7135a8ab",
@@ -416,6 +416,25 @@
       "season": null,
       "applyUrl": "https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/Gurugram/Procurement-Operations-Associate_AIOC-S01645128-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/procurement-operations-associate-accenture-4e5383?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "858156d6-b530-472a-92ba-0e36d19f3540",
+      "title": "Research Assistant Intern (TEMP)",
+      "company": "UHealth",
+      "place": "Miami, United States",
+      "category": "Research",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Assistant-Intern--TEMP-_R100103717",
+      "firstJobbyUrl": "https://firstjobby.com/companies/umiamiorwd1orumcareerstaff/research-assistant-intern-temp-uhealth-595f9d?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/jobgether/b0fdb823-8996-4ec6-a98b-7da713b781fe",
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/partnership-outreach-and-business-development-virtual-assistant-jobgether-695db2?utm_source=reddit",
       "postedAt": "2026-12-04T12:04:46.354Z",
-      "notable": 3
-    },
-    {
-      "id": "617c6a62-882a-423a-a5bb-4b09e75d50bd",
-      "title": "Partnership Outreach & Business Development Virtual Assistant",
-      "company": "Jobgether",
-      "place": "Remote from Switzerland",
-      "category": "Sales",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/63087a21-3f8b-402b-a8f6-43302f0d8a51",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/partnership-outreach-and-business-development-virtual-assistant-jobgether-8546f5?utm_source=reddit",
-      "postedAt": "2026-12-04T12:04:09.200Z",
       "notable": 3
     }
   ],
