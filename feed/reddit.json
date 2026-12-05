@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-05T20:08:44.357Z",
+  "generatedAt": "2026-12-05T20:14:47.026Z",
   "jobs": [
+    {
+      "id": "0596f801-868a-4d1a-80bf-aff1abbaac34",
+      "title": "Testchip Analog Product Development Engineer- HVM position",
+      "company": "Intel",
+      "place": "Penang, Malaysia",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 0,
+      "season": null,
+      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Testchip-Analog-Product-Development-Engineer--HVM-position_JR0287236-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/intelorwd1orexternal/testchip-analog-product-development-engineer-hvm-position-intel-fed1cf?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
+    },
     {
       "id": "928d626d-b763-43b8-b3a1-0bc1b10db9fd",
       "title": "Coding Expert, AI Trainer",
@@ -1744,7 +1763,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jj.wd5.myworkdayjobs.com/JJ/job/Suzhou-Jiangsu-China/Process-Engineer--Orthopedics_R-114706",
+      "applyUrl": "https://jj.wd5.myworkdayjobs.com/jj/job/Suzhou-Jiangsu-China/Process-Engineer--Orthopedics_R-114706",
       "firstJobbyUrl": "https://firstjobby.com/companies/jjorwd5orjj/process-engineer-orthopedics-johnson-and-johnson-55ccf2?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/ironcladhq/mid-market-account-executive-emea-ironclad-9803d1?utm_source=reddit",
       "postedAt": "2026-12-04T14:18:29.476Z",
       "notable": 1
-    },
-    {
-      "id": "0ff49925-7317-4c0e-aa59-c149834676ae",
-      "title": "Field Account Manager - Hospitality",
-      "company": "Lightspeedhq",
-      "place": "Montreal, Canada",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "CA",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/lightspeedhq/2a5f3b24-e5d3-4963-9c50-4a6029f855c8",
-      "firstJobbyUrl": "https://firstjobby.com/companies/lightspeedhq-ashby/field-account-manager-hospitality-lightspeedhq-2ac97c?utm_source=reddit",
-      "postedAt": "2026-12-04T14:18:29.120Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
