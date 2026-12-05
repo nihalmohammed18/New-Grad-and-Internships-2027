@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:28:47.191Z",
+  "generatedAt": "2026-12-05T04:35:29.721Z",
   "jobs": [
     {
       "id": "7d9ff653-5c73-4cdb-9b4a-c17cca876b66",
@@ -420,6 +420,25 @@
       "notable": 5
     },
     {
+      "id": "26f9c5cf-80b9-404c-aeaa-2343b621fb6a",
+      "title": "Mechanical Engineer (VS9)",
+      "company": "Bosch Group",
+      "place": "Ciudad Juarez, Mexico",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165343269-mechanical-engineer-vs9-",
+      "firstJobbyUrl": "https://firstjobby.com/companies/boschgroup/mechanical-engineer-vs9-bosch-group-e782e5?utm_source=reddit",
+      "postedAt": "2026-12-04T23:57:12.054Z",
+      "notable": 3
+    },
+    {
       "id": "86e45259-f8d2-4971-8eee-9caed313a395",
       "title": "Sales Strategy & Operations",
       "company": "Base Power Company",
@@ -513,6 +532,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/coalition/customer-success-associate-coalition-inc-feaaae?utm_source=reddit",
       "postedAt": "2026-12-04T23:56:03.000Z",
       "notable": 4
+    },
+    {
+      "id": "f96addac-3ce4-4518-be27-7566d2a9d476",
+      "title": "Sales Development Representative",
+      "company": "Resultant",
+      "place": "Indianapolis, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/Resultant/744000165343190-sales-development-representative",
+      "firstJobbyUrl": "https://firstjobby.com/companies/resultant/sales-development-representative-resultant-61d9ce?utm_source=reddit",
+      "postedAt": "2026-12-04T23:55:22.166Z",
+      "notable": 3
     },
     {
       "id": "69e1b194-9f4a-404f-b715-a2555f36925b",
@@ -813,7 +851,7 @@
       "pay": "$92.2K-$110.0K/yr",
       "minYears": 0,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017262326-bridge-structural-engineering-designer",
+      "applyUrl": "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017262326",
       "firstJobbyUrl": "https://firstjobby.com/companies/kpffconsultingengineers/bridge-structural-engineering-designer-kpff-consulting-engineers-7141f3?utm_source=reddit",
       "postedAt": "2026-12-04T22:21:29.066Z",
       "notable": 5
@@ -1421,7 +1459,7 @@
       "pay": "$69.2K-$86.5K/yr",
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Ramboll3/744000165334171-project-manager-assistant",
+      "applyUrl": "https://jobs.smartrecruiters.com/Ramboll3/744000165334171",
       "firstJobbyUrl": "https://firstjobby.com/companies/ramboll3/project-manager-assistant-ramboll-348475?utm_source=reddit",
       "postedAt": "2026-12-04T21:30:48.908Z",
       "notable": 6
@@ -1782,7 +1820,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165328699-associate-product-manager",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165328699",
       "firstJobbyUrl": "https://firstjobby.com/companies/boschgroup/associate-product-manager-bosch-group-8393aa?utm_source=reddit",
       "postedAt": "2026-12-04T21:00:23.608Z",
       "notable": 3
@@ -2599,7 +2637,7 @@
       "pay": null,
       "minYears": null,
       "season": "Spring 2027",
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165317827-manufacturing-engineering-operations-co-op-spring-2027",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165317827",
       "firstJobbyUrl": "https://firstjobby.com/companies/boschgroup/manufacturing-engineeringoperations-co-op-spring-2027-bosch-group-2b4f8b?utm_source=reddit",
       "postedAt": "2026-12-04T19:52:36.521Z",
       "notable": 3
@@ -3549,7 +3587,7 @@
       "pay": "$92.2K-$104.0K/yr",
       "minYears": 0,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017254466-civil-engineering-designer-",
+      "applyUrl": "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017254466",
       "firstJobbyUrl": "https://firstjobby.com/companies/kpffconsultingengineers/civil-engineering-designer-kpff-consulting-engineers-5f0e4e?utm_source=reddit",
       "postedAt": "2026-12-04T18:31:54.295Z",
       "notable": 5
@@ -3986,7 +4024,7 @@
       "pay": "$92.2K-$105.0K/yr",
       "minYears": 0,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017253776-transportation-engineering-designer-",
+      "applyUrl": "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017253776",
       "firstJobbyUrl": "https://firstjobby.com/companies/kpffconsultingengineers/transportation-engineering-designer-kpff-consulting-engineers-2bd506?utm_source=reddit",
       "postedAt": "2026-12-04T18:01:41.442Z",
       "notable": 5
@@ -4005,7 +4043,7 @@
       "pay": "$92.2K-$105.0K/yr",
       "minYears": 0,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017253647-structural-engineering-designer-",
+      "applyUrl": "https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017253647",
       "firstJobbyUrl": "https://firstjobby.com/companies/kpffconsultingengineers/structural-engineering-designer-kpff-consulting-engineers-3e34e4?utm_source=reddit",
       "postedAt": "2026-12-04T18:01:00.427Z",
       "notable": 5
@@ -4499,7 +4537,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/RenesasElectronics/744000165299999-analog-ic-design-engineer",
+      "applyUrl": "https://jobs.smartrecruiters.com/renesaselectronics/744000165299999",
       "firstJobbyUrl": "https://firstjobby.com/companies/renesaselectronics/analog-ic-design-engineer-renesas-electronics-6308b8?utm_source=reddit",
       "postedAt": "2026-12-04T17:18:42.492Z",
       "notable": 2
@@ -4651,7 +4689,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165298528-junior-sales-manager-w-m-div-fur-sicherheitstechnische-anlagen",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165298528",
       "firstJobbyUrl": "https://firstjobby.com/companies/boschgroup/junior-sales-manager-wmdiv-fur-sicherheitstechnische-anlagen-bosch-group-f2cc9f?utm_source=reddit",
       "postedAt": "2026-12-04T17:11:15.447Z",
       "notable": 3
@@ -4670,7 +4708,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/RenesasElectronics/744000165298458-application-engineer",
+      "applyUrl": "https://jobs.smartrecruiters.com/renesaselectronics/744000165298458",
       "firstJobbyUrl": "https://firstjobby.com/companies/renesaselectronics/application-engineer-renesas-electronics-51c838?utm_source=reddit",
       "postedAt": "2026-12-04T17:11:08.792Z",
       "notable": 2
@@ -4974,7 +5012,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Sia/744000165293181-data-scientist-ai-consultant",
+      "applyUrl": "https://jobs.smartrecruiters.com/Sia/744000165293181",
       "firstJobbyUrl": "https://firstjobby.com/companies/sia/data-scientist-and-ai-consultant-sia-08b7c8?utm_source=reddit",
       "postedAt": "2026-12-04T16:57:52.297Z",
       "notable": 3
@@ -5354,7 +5392,7 @@
       "pay": null,
       "minYears": 0,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/CRB/744000165290039-project-coordinator-i-aec",
+      "applyUrl": "https://jobs.smartrecruiters.com/CRB/744000165290039",
       "firstJobbyUrl": "https://firstjobby.com/companies/crb/project-coordinator-i-aec-crb-fc551b?utm_source=reddit",
       "postedAt": "2026-12-04T16:29:51.079Z",
       "notable": 3
@@ -5715,7 +5753,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Inetum2/744000165286879-securisation-et-automatisation-des-infrastructures-it-windows-linux-bases-de-donnees-et-solutions-itsm-grace-a-l-ia",
+      "applyUrl": "https://jobs.smartrecruiters.com/inetum2/744000165286879",
       "firstJobbyUrl": "https://firstjobby.com/companies/inetum2/securisation-et-automatisation-des-infrastructures-it-windowslinux-bases-de-donn-37bd53?utm_source=reddit",
       "postedAt": "2026-12-04T16:17:08.310Z",
       "notable": 3
@@ -5848,7 +5886,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/ASSYSTEM/744000165284299-charge-d-affaires-preparateur-ancrages-h-f",
+      "applyUrl": "https://jobs.smartrecruiters.com/assystem/744000165284299",
       "firstJobbyUrl": "https://firstjobby.com/companies/assystem/charge-daffaires-preparateur-ancrages-hf-assystem-fb106d?utm_source=reddit",
       "postedAt": "2026-12-04T16:07:01.971Z",
       "notable": 3
@@ -5905,7 +5943,7 @@
       "pay": "£29.0K/yr",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/YellLtd/744000165283749-new-business-sales-executive-belfast-29k-ote-50k-per-annum",
+      "applyUrl": "https://jobs.smartrecruiters.com/YellLtd/744000165283749",
       "firstJobbyUrl": "https://firstjobby.com/companies/yellltd/new-business-sales-executive-belfast-pound29k-ote-pound50k-per-annum-yell-ltd-71ac99?utm_source=reddit",
       "postedAt": "2026-12-04T16:03:36.172Z",
       "notable": 5
@@ -5924,7 +5962,7 @@
       "pay": "£29.0K/yr",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/YellLtd/744000165280514-new-business-sales-executive-belfast-29k-ote-50k-per-annum",
+      "applyUrl": "https://jobs.smartrecruiters.com/YellLtd/744000165280514",
       "firstJobbyUrl": "https://firstjobby.com/companies/yellltd/new-business-sales-executive-belfast-pound29k-ote-pound50k-per-annum-yell-ltd-ae9529?utm_source=reddit",
       "postedAt": "2026-12-04T16:02:45.038Z",
       "notable": 5
@@ -5962,7 +6000,7 @@
       "pay": "£29.0K/yr",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/YellLtd/744000165283000-new-business-sales-executive-belfast-29k-ote-50k-per-annum",
+      "applyUrl": "https://jobs.smartrecruiters.com/YellLtd/744000165283000",
       "firstJobbyUrl": "https://firstjobby.com/companies/yellltd/new-business-sales-executive-belfast-pound29k-ote-pound50k-per-annum-yell-ltd-906b66?utm_source=reddit",
       "postedAt": "2026-12-04T16:01:25.852Z",
       "notable": 5
@@ -9008,25 +9046,6 @@
       "notable": 3
     },
     {
-      "id": "ec150d92-48e3-47ce-9152-deb1e4fde1fb",
-      "title": "Account Manager - Midlands",
-      "company": "Yell Ltd",
-      "place": "Nottingham, United Kingdom",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "£40.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/YellLtd/744000165228469--account-manager-midlands",
-      "firstJobbyUrl": "https://firstjobby.com/companies/yellltd/account-manager-midlands-yell-ltd-d84914?utm_source=reddit",
-      "postedAt": "2026-12-04T12:16:34.392Z",
-      "notable": 5
-    },
-    {
       "id": "b6e36cee-cdd7-40c6-b8a3-75866a79d0aa",
       "title": "Specialist Communications, PA & Sustainability",
       "company": "Delivery Hero",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.lever.co/jobgether/0f05a7b2-1e2b-4fc0-a30b-67796b81ae38",
       "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/quality-assurance-confirming-virtual-assistant-jobgether-a7956a?utm_source=reddit",
       "postedAt": "2026-12-04T11:56:39.921Z",
-      "notable": 3
-    },
-    {
-      "id": "f2ebf197-3f0d-4d2f-a319-80fedc759d4b",
-      "title": "Quality Assurance Confirming Virtual Assistant",
-      "company": "Jobgether",
-      "place": "Remote",
-      "category": "Engineering",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/jobgether/08ee784c-38b4-451c-b16a-6399c4c311f3",
-      "firstJobbyUrl": "https://firstjobby.com/companies/jobgether/quality-assurance-confirming-virtual-assistant-jobgether-c00221?utm_source=reddit",
-      "postedAt": "2026-12-04T11:56:23.303Z",
       "notable": 3
     }
   ],
