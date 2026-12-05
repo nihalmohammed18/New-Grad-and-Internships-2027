@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:13:11.445Z",
+  "generatedAt": "2026-12-05T17:18:55.315Z",
   "jobs": [
     {
       "id": "c04bb770-89c6-4acb-ad94-1236f50813dc",
@@ -1786,6 +1786,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/rockwellautomationorwd1orexternalrockwellautomation/engineer-in-training-rockwell-automation-3e77dd?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "24f794fe-2db0-4491-86a3-e14fac4d7e57",
+      "title": "Mechanical Engineer II – Sustaining | Pamplona, Spain",
+      "company": "Arraytechinc",
+      "place": "Spain",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://arraytechinc.wd5.myworkdayjobs.com/Array_Careers/job/Pamplona/Mechanical-Engineer-II---Sustaining---Pamplona--Spain_R-100926",
+      "firstJobbyUrl": "https://firstjobby.com/companies/arraytechincorwd5orarraycareers/mechanical-engineer-ii-sustaining-or-pamplona-spain-arraytechinc-11bddb?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 0
     },
     {
       "id": "1fb1ae08-3b2e-44a8-a817-1d3e5a64027b",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/LGCGroup/744000165248250",
       "firstJobbyUrl": "https://firstjobby.com/companies/lgcgroup/quality-assurance-specialist-lgc-group-1d3f44?utm_source=reddit",
       "postedAt": "2026-12-04T14:10:55.002Z",
-      "notable": 3
-    },
-    {
-      "id": "75bf9416-9a79-4c56-a6bc-cb53e7d360e1",
-      "title": "Front Line Customer Service Agent - Danish",
-      "company": "MSX International",
-      "place": "Barcelona, Spain",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/MSXInternational/3743990017244196",
-      "firstJobbyUrl": "https://firstjobby.com/companies/msxinternational/front-line-customer-service-agent-danish-msx-international-7b5579?utm_source=reddit",
-      "postedAt": "2026-12-04T14:10:37.179Z",
       "notable": 3
     }
   ],
