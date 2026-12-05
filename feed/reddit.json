@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:53:24.052Z",
+  "generatedAt": "2026-12-05T15:59:22.828Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -37,6 +37,25 @@
       "applyUrl": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503414008",
       "firstJobbyUrl": "https://firstjobby.com/companies/sevenresearch/machine-learning-engineer-seven-research-e796ae?utm_source=reddit",
       "postedAt": "2026-12-05T10:46:13.000Z",
+      "notable": 3
+    },
+    {
+      "id": "e29823fa-61c2-4b99-b1b5-23b902084283",
+      "title": "Consultant GenAI / AI (H/F)",
+      "company": "Devoteam",
+      "place": "Casablanca, Morocco",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/Devoteam/744000165379869-consultant-genai-ai-h-f-",
+      "firstJobbyUrl": "https://firstjobby.com/companies/devoteam/consultant-genai-ai-hf-devoteam-b24854?utm_source=reddit",
+      "postedAt": "2026-12-05T10:21:57.692Z",
       "notable": 3
     },
     {
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/NECSWS/744000165242344",
       "firstJobbyUrl": "https://firstjobby.com/companies/necsws/revenues-and-benefits-trainee-3-months-necsws-d3333e?utm_source=reddit",
       "postedAt": "2026-12-04T13:33:13.231Z",
-      "notable": 3
-    },
-    {
-      "id": "0528ff9a-ba21-443a-b25f-3ffccbc50d53",
-      "title": "Software Development Engineer (L2)",
-      "company": "Twilio",
-      "place": "Remote",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/twilio/jobs/8443786",
-      "firstJobbyUrl": "https://firstjobby.com/companies/twilio/software-development-engineer-l2-twilio-34991f?utm_source=reddit",
-      "postedAt": "2026-12-04T13:29:37.000Z",
       "notable": 3
     }
   ],
