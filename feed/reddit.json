@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:45:25.243Z",
+  "generatedAt": "2026-12-05T15:06:59.851Z",
   "jobs": [
     {
       "id": "c6ee4120-5eae-4204-80da-22e5e12ae022",
@@ -1007,6 +1007,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/amatorwd1orexternal/customer-engineer-applied-materials-b4b2bc?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 3
+    },
+    {
+      "id": "6f891795-114d-4760-8df5-fb32fa1d7d4d",
+      "title": "Technical Business Analyst – AI, Automation & Data Solutions",
+      "company": "Cushman & Wakefield",
+      "place": "Taguig, Philippines",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://cw.wd1.myworkdayjobs.com/External/job/Taguig-Philippines/Technical-Business-Analyst---AI--Automation---Data-Solutions_R339205",
+      "firstJobbyUrl": "https://firstjobby.com/companies/cworwd1orexternal/technical-business-analyst-ai-automation-and-data-solutions-cushman-and-wakefiel-aeff9a?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "6e4deba0-b2b7-4a41-b16c-799689b20908",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/enpal/junior-business-operations-managerin-contracts-wmd-enpal-7b5e3c?utm_source=reddit",
       "postedAt": "2026-12-04T13:12:50.298Z",
       "notable": 3
-    },
-    {
-      "id": "d45b4dc6-1071-4ea8-a011-c26b1465ff5e",
-      "title": "Drayage Operations Specialist",
-      "company": "Zelh",
-      "place": "Remote from United States",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://zelh.recruitee.com/o/drayage-operations-specialist-1",
-      "firstJobbyUrl": "https://firstjobby.com/companies/zelh/drayage-operations-specialist-zelh-a61a56?utm_source=reddit",
-      "postedAt": "2026-12-04T13:11:23.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
