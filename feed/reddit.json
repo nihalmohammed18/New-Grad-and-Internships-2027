@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:36:45.021Z",
+  "generatedAt": "2026-12-06T15:01:11.377Z",
   "jobs": [
     {
       "id": "c1afbc45-5e62-44ef-a3e7-b72e318583da",
@@ -323,6 +323,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/supportyourapp/fluent-english-customer-support-consultant-fintech-remotely-supportyourapp-a98298?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 3
+    },
+    {
+      "id": "7e9d31c8-70f7-4e99-a5e7-ef591a5ddb12",
+      "title": "College Graduate Engineer",
+      "company": "Intel",
+      "place": "Bangalore, India",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "New Grad",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/College-Graduate-Engineer_JR0278171",
+      "firstJobbyUrl": "https://firstjobby.com/companies/intelorwd1orexternal/college-graduate-engineer-intel-bb5c3c?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "7c94eff2-a8ed-4fb4-b97e-f2a45317c15a",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/deliveryhero/field-operations-supervisor-or-neuquen-delivery-hero-bb8afe?utm_source=reddit",
       "postedAt": "2026-12-04T15:44:15.218Z",
       "notable": 3
-    },
-    {
-      "id": "b8c98d19-f861-4bfa-af27-236b61d57f69",
-      "title": "Service Delivery Analyst",
-      "company": "Boxxe Group",
-      "place": "Hemel Hempstead, United Kingdom",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.eu.greenhouse.io/boxxe/jobs/5048693101",
-      "firstJobbyUrl": "https://firstjobby.com/companies/boxxe/service-delivery-analyst-boxxe-group-9a62af?utm_source=reddit",
-      "postedAt": "2026-12-04T15:43:06.000Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
