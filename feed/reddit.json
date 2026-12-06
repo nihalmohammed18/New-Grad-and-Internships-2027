@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:56:04.960Z",
+  "generatedAt": "2026-12-06T08:12:22.043Z",
   "jobs": [
     {
       "id": "f82b3c55-8f15-4bcf-b735-ec250da22feb",
@@ -76,6 +76,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/unhcrorwd3orformerstaff/assistant-communications-officer-unhcr-5185fe?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "6591c8c1-26cb-4089-9d48-e911d9ea8bd5",
+      "title": "Co-op, Embedded Software Engineer (Jun - Dec 2027)",
+      "company": "Rockwell Automation",
+      "place": "Mayfield Heights, United States",
+      "category": "Engineering",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "US",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": "$22-$32/hr",
+      "minYears": null,
+      "season": "Summer 2027",
+      "applyUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/rockwellautomationorwd1orexternalrockwellautomation/co-op-embedded-software-engineer-jun-dec-2027-rockwell-automation-9eda02?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 5
     },
     {
       "id": "0596f801-868a-4d1a-80bf-aff1abbaac34",
@@ -2812,6 +2831,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/owlet-baby-care-1/sales-operations-analyst-temp-owlet-baby-care-1f3f06?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 1
+    },
+    {
+      "id": "386d7cb1-b5a5-4423-a722-4a7e4543f75f",
+      "title": "Material Control Analyst - 1st Shift",
+      "company": "Thyssenkruppmaterialsna",
+      "place": "Auburn, United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://thyssenkruppmaterialsna.wd12.myworkdayjobs.com/1/job/Auburn-Washington-USA/Material-Control-Analyst---1st-Shift_JR106453-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/thyssenkruppmaterialsnaorwd12or1/material-control-analyst-1st-shift-thyssenkruppmaterialsna-ed09df?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "35a76dff-deba-45a3-b1ce-e941e22c643f",
@@ -9461,44 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/amarok/jobs/6280661004",
       "firstJobbyUrl": "https://firstjobby.com/companies/amarok/regional-account-executive-inside-sales-amarok-e3e1e4?utm_source=reddit",
       "postedAt": "2026-12-04T15:21:14.000Z",
-      "notable": 5
-    },
-    {
-      "id": "daba5df7-1b9e-4898-8494-e2f3fd40559f",
-      "title": "Junior Vision Engineer",
-      "company": "Eyebot",
-      "place": "Charlestown, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$90.0K-$120.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc",
-      "firstJobbyUrl": "https://firstjobby.com/companies/eyebot/junior-vision-engineer-eyebot-5bbb0f?utm_source=reddit",
-      "postedAt": "2026-12-04T15:20:43.812Z",
-      "notable": 3
-    },
-    {
-      "id": "9d758c24-3e5b-4bbc-b44f-00b81adf785e",
-      "title": "Outside Sales Representative",
-      "company": "Cornerstone Building Brands",
-      "place": "Port Coquitlam, Canada",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "CA",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "CA$70.0K-CA$100.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/CornerstoneBuildingBrandsCareers/3743990017247176",
-      "firstJobbyUrl": "https://firstjobby.com/companies/cornerstonebuildingbrandscareers/outside-sales-representative-cornerstone-building-brands-2826e9?utm_source=reddit",
-      "postedAt": "2026-12-04T15:20:34.906Z",
       "notable": 5
     }
   ],
