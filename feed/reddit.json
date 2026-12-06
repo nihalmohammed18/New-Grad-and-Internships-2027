@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:39:34.459Z",
+  "generatedAt": "2026-12-06T19:10:48.241Z",
   "jobs": [
     {
       "id": "c1afbc45-5e62-44ef-a3e7-b72e318583da",
@@ -401,6 +401,25 @@
       "notable": 2
     },
     {
+      "id": "aa2fc661-a3fc-4824-ad1e-7f8aee77f9d8",
+      "title": "Design Application Engineer (2027 New College Grad)",
+      "company": "GlobalFoundries",
+      "place": "Santa Clara, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$84.0K-$138.0K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Application-Engineer--2027-New-College-Grad-_JR-2604190",
+      "firstJobbyUrl": "https://firstjobby.com/companies/globalfoundriesorwd1orexternal/design-application-engineer-2027-new-college-grad-globalfoundries-c2e864?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 4
+    },
+    {
       "id": "a9262ccd-4e64-49d1-b2c8-743849d3a1e7",
       "title": "Formal Verification Engineer",
       "company": "NVIDIA",
@@ -587,6 +606,25 @@
       "season": null,
       "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/SONiC-Software-Engineer---Python_JR2031257",
       "firstJobbyUrl": "https://firstjobby.com/companies/nvidiaorwd5ornvidiaexternalcareersite/sonic-software-engineer-python-nvidia-4abaef?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "283e8146-03db-43a3-bb3a-7d3e1cde6c7e",
+      "title": "Product Cost Analyst",
+      "company": "General Motors",
+      "place": "Giza, Egypt",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Giza-Egypt/Product-Cost-Analyst_JR-202625110",
+      "firstJobbyUrl": "https://firstjobby.com/companies/generalmotorsorwd5orcareersgm/product-cost-analyst-general-motors-7e6c62?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 2
     },
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/technicien-de-laboratoire-preparation-dechantillons-biologiques-hf-cdd-3-mois-te-82db6a?utm_source=reddit",
       "postedAt": "2026-12-04T15:57:46.553Z",
       "notable": 3
-    },
-    {
-      "id": "5b235062-3dd1-431e-a339-dd09b08cf158",
-      "title": "Business Development Representative, Payments",
-      "company": "Cin7",
-      "place": "Denver, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$60.0K-$65.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/cin7/38601219-7ccd-4f19-8a1c-ff4805e738f1",
-      "firstJobbyUrl": "https://firstjobby.com/companies/cin7/business-development-representative-payments-cin7-280c04?utm_source=reddit",
-      "postedAt": "2026-12-04T15:57:14.163Z",
-      "notable": 5
-    },
-    {
-      "id": "55c693c5-f05c-41f5-bcd1-0011ebedf6f9",
-      "title": "Enterprise SDR - East",
-      "company": "Cato Networks",
-      "place": "United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$110.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://www.catonetworks.com/careers/careers-post/5045185101?gh_jid=5045185101",
-      "firstJobbyUrl": "https://firstjobby.com/companies/catonetworks/enterprise-sdr-east-cato-networks-7aec8a?utm_source=reddit",
-      "postedAt": "2026-12-04T15:56:07.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
