@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:08:33.718Z",
+  "generatedAt": "2026-12-06T12:33:00.459Z",
   "jobs": [
     {
       "id": "9741cd9f-3ec2-4ea1-8e2f-dcec6278f46e",
@@ -19,6 +19,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/sutherland/new-launching-customer-care-account-voicechat-support-representatives-sutherland-382bf8?utm_source=reddit",
       "postedAt": "2026-12-06T11:51:17.740Z",
       "notable": 2
+    },
+    {
+      "id": "5b73e27c-f685-4d0b-8d1a-60407ddad2df",
+      "title": "Embedded SW Developer",
+      "company": "Bosch Group",
+      "place": "Bangalore, India",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165535449-embedded-sw-developer",
+      "firstJobbyUrl": "https://firstjobby.com/companies/boschgroup/embedded-sw-developer-bosch-group-985fed?utm_source=reddit",
+      "postedAt": "2026-12-06T08:41:10.723Z",
+      "notable": 3
     },
     {
       "id": "f82b3c55-8f15-4bcf-b735-ec250da22feb",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/sample-receiving-technician-eurofins-environment-testing-new-hampshire-eurofins-b49897?utm_source=reddit",
       "postedAt": "2026-12-04T15:28:17.483Z",
       "notable": 6
-    },
-    {
-      "id": "b312456b-6acf-4956-aafb-f2843ac81c01",
-      "title": "Cyber Security Engineer",
-      "company": "Recorded Future",
-      "place": "Australia",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/recordedfuture/jobs/8972261002",
-      "firstJobbyUrl": "https://firstjobby.com/companies/recordedfuture/cyber-security-engineer-recorded-future-dc68a6?utm_source=reddit",
-      "postedAt": "2026-12-04T15:26:36.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
