@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:25:53.707Z",
+  "generatedAt": "2026-12-06T15:50:03.318Z",
   "jobs": [
     {
       "id": "c1afbc45-5e62-44ef-a3e7-b72e318583da",
@@ -458,6 +458,25 @@
       "notable": 2
     },
     {
+      "id": "26ace457-f15a-48a1-9865-b93fa63e270f",
+      "title": "Google Cloud Forward Deployed Engineer (all genders)",
+      "company": "Accenture",
+      "place": "Germany",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Kronberg/Google-Cloud-Forward-Deployed-Engineer--all-genders-_R00378878",
+      "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/google-cloud-forward-deployed-engineer-all-genders-accenture-a7ac26?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "21c19488-6eb0-49c3-ade2-4a153ee05ea9",
       "title": "Analyst, ESG & Supply Chain Compliance",
       "company": "Capri",
@@ -492,6 +511,25 @@
       "season": null,
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Testchip-Analog-Product-Development-Engineer--HVM-position_JR0287236-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/intelorwd1orexternal/testchip-analog-product-development-engineer-hvm-position-intel-fed1cf?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "013a37a7-8517-424d-8bcd-92b174780681",
+      "title": "Packaged/SaaS Application Engineer",
+      "company": "Accenture",
+      "place": "Bengaluru, India",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Bengaluru/Packaged-SaaS-Application-Engineer_ATCI-5530049-S2016859-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/packagedsaas-application-engineer-accenture-a0a327?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 2
     },
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/pink-recruitee/junior-brand-and-media-consultant-pink-9f4fac?utm_source=reddit",
       "postedAt": "2026-12-04T15:47:25.000Z",
       "notable": 0
-    },
-    {
-      "id": "cdafef32-23db-44bc-a5b4-5deca70453e2",
-      "title": "Electrical & Instrumentation Designer",
-      "company": "AECOM",
-      "place": "Saskatoon, Canada",
-      "category": "Design",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "CA",
-      "visa": "wont_sponsor",
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000165277530",
-      "firstJobbyUrl": "https://firstjobby.com/companies/aecom2/electrical-and-instrumentation-designer-aecom-96a50c?utm_source=reddit",
-      "postedAt": "2026-12-04T15:46:53.178Z",
-      "notable": 4
-    },
-    {
-      "id": "0b36aea7-a960-4d6c-85bd-238985333a9b",
-      "title": "Cloud & IA - Consultant·e Junior en Transformation Digitale – CDI",
-      "company": "Wavestone",
-      "place": "Paris, France",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Wavestone1/744000165278589",
-      "firstJobbyUrl": "https://firstjobby.com/companies/wavestone1/cloud-and-ia-consultante-junior-en-transformation-digitale-cdi-wavestone-178672?utm_source=reddit",
-      "postedAt": "2026-12-04T15:46:35.586Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
