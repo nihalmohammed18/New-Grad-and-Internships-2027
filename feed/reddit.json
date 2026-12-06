@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:48:31.955Z",
+  "generatedAt": "2026-12-06T07:56:04.960Z",
   "jobs": [
     {
       "id": "f82b3c55-8f15-4bcf-b735-ec250da22feb",
@@ -38,6 +38,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/keyrock/defi-quant-research-intern-digital-assets-market-making-brussels-keyrock-112eac?utm_source=reddit",
       "postedAt": "2026-12-06T00:43:41.689Z",
       "notable": 3
+    },
+    {
+      "id": "ee65a00e-0c5d-4fa3-8faf-a699228b3f8e",
+      "title": "Blocking & Logistics Coordinator",
+      "company": "University of Wisconsin-Madison",
+      "place": "Madison, United States",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": "$24/hr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://wisconsin.wd1.myworkdayjobs.com/UW_Madison/job/Madison-WI/Blocking---Logistics-Coordinator_JR10016636",
+      "firstJobbyUrl": "https://firstjobby.com/companies/wisconsinorwd1oruwmadison/blocking-and-logistics-coordinator-university-of-wisconsin-madison-8bf28d?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 5
     },
     {
       "id": "7c94eff2-a8ed-4fb4-b97e-f2a45317c15a",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/cornerstonebuildingbrandscareers/outside-sales-representative-cornerstone-building-brands-2826e9?utm_source=reddit",
       "postedAt": "2026-12-04T15:20:34.906Z",
       "notable": 5
-    },
-    {
-      "id": "88683f40-3f80-41a2-9008-c2faa48d1269",
-      "title": "Sample Receiving Technician, Eurofins Environment Testing, New Hampshire",
-      "company": "Eurofins",
-      "place": "Concord, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": "wont_sponsor",
-      "citizenship": "none",
-      "pay": "$22/hr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Eurofins/744000165269389",
-      "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/sample-receiving-technician-eurofins-environment-testing-new-hampshire-eurofins-144714?utm_source=reddit",
-      "postedAt": "2026-12-04T15:19:36.872Z",
-      "notable": 6
     }
   ],
   "fakeEntryLevel": {
