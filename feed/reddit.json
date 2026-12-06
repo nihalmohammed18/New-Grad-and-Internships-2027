@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-06T03:48:52.311Z",
+  "generatedAt": "2026-12-06T07:33:03.881Z",
   "jobs": [
+    {
+      "id": "f82b3c55-8f15-4bcf-b735-ec250da22feb",
+      "title": "Graphic Designer (Local only) - Phu Quoc Based",
+      "company": "AccorHotel",
+      "place": "phú quốc, Vietnam",
+      "category": "Design",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/AccorHotel/744000165533639-graphic-designer-local-only-phu-quoc-based",
+      "firstJobbyUrl": "https://firstjobby.com/companies/accorhotel/graphic-designer-local-only-phu-quoc-based-accorhotel-8f5016?utm_source=reddit",
+      "postedAt": "2026-12-06T05:25:40.598Z",
+      "notable": 3
+    },
     {
       "id": "03a31a5a-78ed-4ede-a83c-fc60a884c500",
       "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/cern/cooling-system-research-engineer-ep-dt-dc-2026-272-grae-cern-235901?utm_source=reddit",
       "postedAt": "2026-12-04T15:17:30.187Z",
       "notable": 5
-    },
-    {
-      "id": "e05281d8-044f-4531-98ac-7a76d000d21e",
-      "title": "Junior Logistics Specialist (m/f/d)",
-      "company": "A11",
-      "place": "Berlin, Germany",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/projectaservicesgmbhcokg/jobs/8971994002",
-      "firstJobbyUrl": "https://firstjobby.com/companies/projectaservicesgmbhcokg/junior-logistics-specialist-mfd-a11-16deec?utm_source=reddit",
-      "postedAt": "2026-12-04T15:13:16.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
