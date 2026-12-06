@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:36:40.024Z",
+  "generatedAt": "2026-12-06T08:54:19.323Z",
   "jobs": [
     {
       "id": "f82b3c55-8f15-4bcf-b735-ec250da22feb",
@@ -76,6 +76,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/novartisorwd3ornovartiscareers/regulatory-coordinator-novartis-46ac37?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "b5c40dbe-6df0-427c-8bc0-c2f56087ab32",
+      "title": "GPU Compiler Engineering Intern",
+      "company": "Intel",
+      "place": "Hillsboro, United States",
+      "category": "Engineering",
+      "jobType": "internship",
+      "type": "Intern",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$111.1K-$111.1K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517",
+      "firstJobbyUrl": "https://firstjobby.com/companies/intelorwd1orexternal/gpu-compiler-engineering-intern-intel-25b65f?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 4
     },
     {
       "id": "9a99ac2e-f795-4e81-a70c-cd5073907286",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/bisnow/content-marketing-editor-bisnow-e9df36?utm_source=reddit",
       "postedAt": "2026-12-04T15:25:32.372Z",
       "notable": 5
-    },
-    {
-      "id": "10ea043d-573a-411f-bf17-5d3cdca76495",
-      "title": "Digital Commerce Analyst",
-      "company": "Kao Corporation",
-      "place": "United States",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$60.0K-$65.0K/yr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://kao.voyse.io/gh-job/4732167006?gh_jid=4732167006",
-      "firstJobbyUrl": "https://firstjobby.com/companies/kao/digital-commerce-analyst-kao-corporation-81cdb3?utm_source=reddit",
-      "postedAt": "2026-12-04T15:24:10.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
