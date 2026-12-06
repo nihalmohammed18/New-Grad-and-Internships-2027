@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:29:14.064Z",
+  "generatedAt": "2026-12-06T08:36:40.024Z",
   "jobs": [
     {
       "id": "f82b3c55-8f15-4bcf-b735-ec250da22feb",
@@ -57,6 +57,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/wisconsinorwd1oruwmadison/blocking-and-logistics-coordinator-university-of-wisconsin-madison-8bf28d?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "dc88c8ae-ec27-48d1-8808-74cd6f66fb1a",
+      "title": "Regulatory Coordinator",
+      "company": "Novartis",
+      "place": "Hyderabad, India",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Hyderabad-Office/Regulatory-Coordinator_REQ-10094355-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/novartisorwd3ornovartiscareers/regulatory-coordinator-novartis-46ac37?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "9a99ac2e-f795-4e81-a70c-cd5073907286",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://kao.voyse.io/gh-job/4732167006?gh_jid=4732167006",
       "firstJobbyUrl": "https://firstjobby.com/companies/kao/digital-commerce-analyst-kao-corporation-81cdb3?utm_source=reddit",
       "postedAt": "2026-12-04T15:24:10.000Z",
-      "notable": 3
-    },
-    {
-      "id": "3ad04b58-967b-40f8-9a5c-2a808ae06ab4",
-      "title": "Customer Success Partner",
-      "company": "Financial Times",
-      "place": "United Kingdom",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5056133101",
-      "firstJobbyUrl": "https://firstjobby.com/companies/financialtimes33/customer-success-partner-financial-times-7fbd8a?utm_source=reddit",
-      "postedAt": "2026-12-04T15:21:17.000Z",
       "notable": 3
     }
   ],
