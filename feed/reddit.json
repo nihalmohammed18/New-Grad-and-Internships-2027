@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:11:20.150Z",
+  "generatedAt": "2026-12-06T18:23:57.776Z",
   "jobs": [
     {
       "id": "c1afbc45-5e62-44ef-a3e7-b72e318583da",
@@ -113,6 +113,25 @@
       "applyUrl": "https://jobs.smartrecruiters.com/SEEK/744000165538969-partner-integrations-analyst-rsp-",
       "firstJobbyUrl": "https://firstjobby.com/companies/seek-smartrecruiters/partner-integrations-analyst-rsp-seek-102c7d?utm_source=reddit",
       "postedAt": "2026-12-06T13:06:21.096Z",
+      "notable": 3
+    },
+    {
+      "id": "fa5438fd-07c6-42fb-b232-5fd128a8f05e",
+      "title": "Process Engineer",
+      "company": "Lucid Motors",
+      "place": "Saudi Arabia",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://lucidmotors.com/careers/search/5299759007?gh_jid=5299759007",
+      "firstJobbyUrl": "https://firstjobby.com/companies/lucidmotors/process-engineer-lucid-motors-3e77c9?utm_source=reddit",
+      "postedAt": "2026-12-06T12:47:11.000Z",
       "notable": 3
     },
     {
@@ -268,6 +287,25 @@
       "notable": 3
     },
     {
+      "id": "f0da2fe1-6170-4a13-a0c1-56fdcda79a6d",
+      "title": "Content Distribution (ORM)",
+      "company": "Weekday AI",
+      "place": "India",
+      "category": "Marketing",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/57F30F11F8",
+      "firstJobbyUrl": "https://firstjobby.com/companies/weekday-1/content-distribution-orm-weekday-ai-667198?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 3
+    },
+    {
       "id": "ee65a00e-0c5d-4fa3-8faf-a699228b3f8e",
       "title": "Blocking & Logistics Coordinator",
       "company": "University of Wisconsin-Madison",
@@ -304,6 +342,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/novartisorwd3ornovartiscareers/regulatory-coordinator-novartis-46ac37?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "cc820e9c-4290-4ff9-a3da-e5301968b730",
+      "title": "Business Analyst - TTG",
+      "company": "Valsoft Corporation",
+      "place": "Beirut, Lebanon",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/CDCA217F3A",
+      "firstJobbyUrl": "https://firstjobby.com/companies/valsoft-corp/business-analyst-ttg-valsoft-corporation-bc03e7?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "b5c40dbe-6df0-427c-8bc0-c2f56087ab32",
@@ -3195,7 +3252,7 @@
     },
     {
       "id": "5c5f86fe-7a71-4860-afca-c3e2520ffa14",
-      "title": "Content Distribution (ORM)",
+      "title": "Assistant Manager Social Media",
       "company": "Weekday AI",
       "place": "Mumbai, India",
       "category": "Marketing",
@@ -9443,63 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/catonetworks/enterprise-sdr-east-cato-networks-7aec8a?utm_source=reddit",
       "postedAt": "2026-12-04T15:56:07.000Z",
       "notable": 5
-    },
-    {
-      "id": "c37fe24d-6570-46a1-856b-91c95af3bc0f",
-      "title": "Bilingual Customer Service Representative",
-      "company": "The Wonderful Company",
-      "place": "Oklahoma City, United States",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000165281999",
-      "firstJobbyUrl": "https://firstjobby.com/companies/thewonderfulcompany/bilingual-customer-service-representative-the-wonderful-company-22e5fc?utm_source=reddit",
-      "postedAt": "2026-12-04T15:56:02.168Z",
-      "notable": 3
-    },
-    {
-      "id": "80293e8b-692d-470b-ab5f-b13293658396",
-      "title": "Customer Support Specialist I",
-      "company": "Mitratech",
-      "place": "Remote from Mexico",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 0,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/mitratech/jobs/8355410",
-      "firstJobbyUrl": "https://firstjobby.com/companies/mitratech/customer-support-specialist-i-mitratech-768c2d?utm_source=reddit",
-      "postedAt": "2026-12-04T15:53:13.000Z",
-      "notable": 3
-    },
-    {
-      "id": "60fb726a-bf26-47ad-8027-9fa7f7a633e9",
-      "title": "QC Microbiology Analyst",
-      "company": "SGS",
-      "place": "Cork, Ireland",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/SGS/744000165279095",
-      "firstJobbyUrl": "https://firstjobby.com/companies/sgs-smartrecruiters/qc-microbiology-analyst-sgs-c07de7?utm_source=reddit",
-      "postedAt": "2026-12-04T15:51:17.913Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
