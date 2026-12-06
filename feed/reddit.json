@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:12:22.043Z",
+  "generatedAt": "2026-12-06T08:29:14.064Z",
   "jobs": [
     {
       "id": "f82b3c55-8f15-4bcf-b735-ec250da22feb",
@@ -57,6 +57,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/wisconsinorwd1oruwmadison/blocking-and-logistics-coordinator-university-of-wisconsin-madison-8bf28d?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 5
+    },
+    {
+      "id": "9a99ac2e-f795-4e81-a70c-cd5073907286",
+      "title": "Spacesuit Project Engineer",
+      "company": "Amentum",
+      "place": "Houston, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://pae.wd1.myworkdayjobs.com/Amentum_Careers/job/US-TX-Houston/Spacesuit-Project-Engineer_R0174933-11",
+      "firstJobbyUrl": "https://firstjobby.com/companies/paeorwd1oramentumcareers/spacesuit-project-engineer-amentum-fe6668?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "7c94eff2-a8ed-4fb4-b97e-f2a45317c15a",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/financialtimes33/customer-success-partner-financial-times-7fbd8a?utm_source=reddit",
       "postedAt": "2026-12-04T15:21:17.000Z",
       "notable": 3
-    },
-    {
-      "id": "1acd8c98-197d-4517-9769-f964c7766a4c",
-      "title": "Regional Account Executive, Inside Sales",
-      "company": "AMAROK",
-      "place": "Columbia, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$150.0K-$170.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/amarok/jobs/6280661004",
-      "firstJobbyUrl": "https://firstjobby.com/companies/amarok/regional-account-executive-inside-sales-amarok-e3e1e4?utm_source=reddit",
-      "postedAt": "2026-12-04T15:21:14.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
