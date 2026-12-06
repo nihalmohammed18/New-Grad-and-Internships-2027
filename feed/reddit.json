@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:47:14.506Z",
+  "generatedAt": "2026-12-06T14:04:07.277Z",
   "jobs": [
     {
       "id": "8061041d-08b3-4666-81d8-e4acc15d2a8b",
@@ -190,6 +190,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/intelorwd1orexternal/gpu-compiler-engineering-intern-intel-25b65f?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 4
+    },
+    {
+      "id": "af22b26b-5bdb-4aec-8eef-2018982a19d8",
+      "title": "FP&A Analyst",
+      "company": "Warner Bros. Discovery",
+      "place": "Warsaw, Poland",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://warnerbros.wd5.myworkdayjobs.com/global/job/Warsaw-166-Wiertnicza-TVN/FP-A-Analyst_R000110186",
+      "firstJobbyUrl": "https://firstjobby.com/companies/warnerbrosorwd5orglobal/fpanda-analyst-warner-bros-discovery-62c178?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "9a99ac2e-f795-4e81-a70c-cd5073907286",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://coreweave.com/careers/job?4733885006&board=coreweave&gh_jid=4733885006",
       "firstJobbyUrl": "https://firstjobby.com/companies/coreweave/data-center-technician-clarksville-va-coreweave-0dabd1?utm_source=reddit",
       "postedAt": "2026-12-04T15:36:31.000Z",
-      "notable": 3
-    },
-    {
-      "id": "ff7277cc-c1b6-43fb-b383-10206e1664e3",
-      "title": "IT Operations Associate",
-      "company": "Lwolf",
-      "place": "Cambridge, Canada",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "CA",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "CA$48.0K-CA$54.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/lwolf/a99ffcbd-44cf-4392-be1b-e4ae3dd8cb46",
-      "firstJobbyUrl": "https://firstjobby.com/companies/lwolf/it-operations-associate-lwolf-4b2fdc?utm_source=reddit",
-      "postedAt": "2026-12-04T15:35:57.192Z",
       "notable": 3
     }
   ],
