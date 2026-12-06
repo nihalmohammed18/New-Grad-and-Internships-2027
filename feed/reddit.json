@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:12:29.546Z",
+  "generatedAt": "2026-12-06T14:28:12.099Z",
   "jobs": [
     {
       "id": "c1afbc45-5e62-44ef-a3e7-b72e318583da",
@@ -95,6 +95,44 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/sutherland/new-launching-customer-care-account-voicechat-support-representatives-sutherland-382bf8?utm_source=reddit",
       "postedAt": "2026-12-06T11:51:17.740Z",
       "notable": 2
+    },
+    {
+      "id": "4927d08e-da14-4a53-96c2-661cdbbee29c",
+      "title": "Junior Manager Regional Operations – Supplier Quality Management – Gurugram (m/f/d)",
+      "company": "Flix",
+      "place": "Gurugram, India",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://flix.careers/job/8973783002?gh_jid=8973783002",
+      "firstJobbyUrl": "https://firstjobby.com/companies/flix/junior-manager-regional-operations-supplier-quality-management-gurugram-mfd-flix-e08080?utm_source=reddit",
+      "postedAt": "2026-12-06T10:07:24.000Z",
+      "notable": 3
+    },
+    {
+      "id": "c8468d5a-ab4f-4dcc-8fb0-9f76f16bace3",
+      "title": "Junior Regional Operations Manager - Gurugram (m/f/d)",
+      "company": "Flix",
+      "place": "Gurugram, India",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://flix.careers/job/8968013002?gh_jid=8968013002",
+      "firstJobbyUrl": "https://firstjobby.com/companies/flix/junior-regional-operations-manager-gurugram-mfd-flix-ec1ab1?utm_source=reddit",
+      "postedAt": "2026-12-06T10:07:22.000Z",
+      "notable": 3
     },
     {
       "id": "5b73e27c-f685-4d0b-8d1a-60407ddad2df",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/clay-recruitee/marketing-stagiair-clay-hospitality-25bd2a?utm_source=reddit",
       "postedAt": "2026-12-04T15:37:36.000Z",
       "notable": 2
-    },
-    {
-      "id": "1b599de4-8f11-4641-87c6-762769f3e902",
-      "title": "2nd Shift HVAC Test Tech",
-      "company": "Bosch Home Comfort",
-      "place": "Norman, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Bosch-HomeComfort/744000165275469",
-      "firstJobbyUrl": "https://firstjobby.com/companies/bosch-homecomfort/2nd-shift-hvac-test-tech-bosch-homecomfort-143f79?utm_source=reddit",
-      "postedAt": "2026-12-04T15:37:32.234Z",
-      "notable": 3
-    },
-    {
-      "id": "41fca4b4-70df-4e9d-8e49-4c5ce3eef2ee",
-      "title": "Graduate Content Editor",
-      "company": "Financial Times",
-      "place": "London, United Kingdom",
-      "category": "Marketing",
-      "jobType": "full-time",
-      "type": "New Grad",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5057317101",
-      "firstJobbyUrl": "https://firstjobby.com/companies/financialtimes33/graduate-content-editor-financial-times-b3a896?utm_source=reddit",
-      "postedAt": "2026-12-04T15:37:26.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
