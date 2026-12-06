@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-06T14:04:07.277Z",
+  "generatedAt": "2026-12-06T14:12:29.546Z",
   "jobs": [
+    {
+      "id": "c1afbc45-5e62-44ef-a3e7-b72e318583da",
+      "title": "Indigenous Graduate Research Program Coordinator",
+      "company": "University of Melbourne",
+      "place": "Australia",
+      "category": "Operations",
+      "jobType": "part-time",
+      "type": "New Grad",
+      "region": "Other",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": "A$129.0K-A$153.2K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://unimelb.wd105.myworkdayjobs.com/UoM_External_Career/job/Parkville/Indigenous-Graduate-Research-Program-Coordinator_JR-014225-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/unimelborwd105oruomexternalcareer/indigenous-graduate-research-program-coordinator-university-of-melbourne-4900db?utm_source=reddit",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "notable": 3
+    },
     {
       "id": "8061041d-08b3-4666-81d8-e4acc15d2a8b",
       "title": "Partner Integrations Analyst (RSP)",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5057317101",
       "firstJobbyUrl": "https://firstjobby.com/companies/financialtimes33/graduate-content-editor-financial-times-b3a896?utm_source=reddit",
       "postedAt": "2026-12-04T15:37:26.000Z",
-      "notable": 3
-    },
-    {
-      "id": "7beaf1cd-d10b-4c6c-8a8b-5c3a2728a7f8",
-      "title": "Data Center Technician - Clarksville, VA",
-      "company": "CoreWeave",
-      "place": "Clarksville, United States",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://coreweave.com/careers/job?4733885006&board=coreweave&gh_jid=4733885006",
-      "firstJobbyUrl": "https://firstjobby.com/companies/coreweave/data-center-technician-clarksville-va-coreweave-0dabd1?utm_source=reddit",
-      "postedAt": "2026-12-04T15:36:31.000Z",
       "notable": 3
     }
   ],
