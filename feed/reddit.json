@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:40:47.695Z",
+  "generatedAt": "2026-12-06T07:48:31.955Z",
   "jobs": [
     {
       "id": "f82b3c55-8f15-4bcf-b735-ec250da22feb",
@@ -38,6 +38,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/keyrock/defi-quant-research-intern-digital-assets-market-making-brussels-keyrock-112eac?utm_source=reddit",
       "postedAt": "2026-12-06T00:43:41.689Z",
       "notable": 3
+    },
+    {
+      "id": "7c94eff2-a8ed-4fb4-b97e-f2a45317c15a",
+      "title": "Assistant Communications Officer",
+      "company": "Unhcr",
+      "place": "Tripoli, Libya",
+      "category": "Marketing",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://unhcr.wd3.myworkdayjobs.com/FormerStaff/job/Tripoli-Libya/Assistant-Communications-Officer_JR2670048",
+      "firstJobbyUrl": "https://firstjobby.com/companies/unhcrorwd3orformerstaff/assistant-communications-officer-unhcr-5185fe?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "0596f801-868a-4d1a-80bf-aff1abbaac34",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/sample-receiving-technician-eurofins-environment-testing-new-hampshire-eurofins-144714?utm_source=reddit",
       "postedAt": "2026-12-04T15:19:36.872Z",
       "notable": 6
-    },
-    {
-      "id": "40e79242-ce14-4ec3-a6e6-9c7a321d7f4c",
-      "title": "Assistant marketing F/H - stage F/H/NB",
-      "company": "Sony Music Global Job Board",
-      "place": "Paris, France",
-      "category": "Marketing",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8972241002",
-      "firstJobbyUrl": "https://firstjobby.com/companies/sonymusicentertainment/assistant-marketing-fh-stage-fhnb-sony-music-global-job-board-23a376?utm_source=reddit",
-      "postedAt": "2026-12-04T15:18:35.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
