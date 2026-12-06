@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:28:12.099Z",
+  "generatedAt": "2026-12-06T14:36:45.021Z",
   "jobs": [
     {
       "id": "c1afbc45-5e62-44ef-a3e7-b72e318583da",
@@ -268,6 +268,25 @@
       "notable": 2
     },
     {
+      "id": "a9262ccd-4e64-49d1-b2c8-743849d3a1e7",
+      "title": "Formal Verification Engineer",
+      "company": "NVIDIA",
+      "place": "Tel Aviv, Israel",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Formal-Verification-Engineer_JR2029762",
+      "firstJobbyUrl": "https://firstjobby.com/companies/nvidiaorwd5ornvidiaexternalcareersite/formal-verification-engineer-nvidia-272630?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "9a99ac2e-f795-4e81-a70c-cd5073907286",
       "title": "Spacesuit Project Engineer",
       "company": "Amentum",
@@ -325,6 +344,25 @@
       "notable": 2
     },
     {
+      "id": "753242ed-6e6f-4b43-8c06-eecc40b4fea6",
+      "title": "Formal Verification Engineer",
+      "company": "NVIDIA",
+      "place": "Yokneam, Israel",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Formal-Verification-Engineer_JR2016322",
+      "firstJobbyUrl": "https://firstjobby.com/companies/nvidiaorwd5ornvidiaexternalcareersite/formal-verification-engineer-nvidia-913525?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "6591c8c1-26cb-4089-9d48-e911d9ea8bd5",
       "title": "Co-op, Embedded Software Engineer (Jun - Dec 2027)",
       "company": "Rockwell Automation",
@@ -361,6 +399,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/abborwd3orexternalcareerpage/sales-specialist-abb-d036e9?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 3
+    },
+    {
+      "id": "4304d96c-f04d-402f-9012-6e65aa443124",
+      "title": "SONiC Software Engineer - Python",
+      "company": "NVIDIA",
+      "place": "Raanana, Israel",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 0,
+      "season": null,
+      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Raanana/SONiC-Software-Engineer---Python_JR2031257",
+      "firstJobbyUrl": "https://firstjobby.com/companies/nvidiaorwd5ornvidiaexternalcareersite/sonic-software-engineer-python-nvidia-4abaef?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
     },
     {
       "id": "21c19488-6eb0-49c3-ade2-4a153ee05ea9",
@@ -9443,63 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/boxxe/service-delivery-analyst-boxxe-group-9a62af?utm_source=reddit",
       "postedAt": "2026-12-04T15:43:06.000Z",
       "notable": 1
-    },
-    {
-      "id": "7ce72983-203e-4459-94cd-07a915c31eb1",
-      "title": "Sample Management Analyst",
-      "company": "SGS",
-      "place": "Cork, Ireland",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/SGS/744000165275985",
-      "firstJobbyUrl": "https://firstjobby.com/companies/sgs-smartrecruiters/sample-management-analyst-sgs-aed3d7?utm_source=reddit",
-      "postedAt": "2026-12-04T15:42:00.173Z",
-      "notable": 3
-    },
-    {
-      "id": "0e0c6874-3d86-4602-bfc1-879e1dd0d608",
-      "title": "Práctica Instrumentista",
-      "company": "SGS",
-      "place": "Pudahuel, Chile",
-      "category": "Marketing",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/SGS/744000165276839",
-      "firstJobbyUrl": "https://firstjobby.com/companies/sgs-smartrecruiters/practica-instrumentista-sgs-981999?utm_source=reddit",
-      "postedAt": "2026-12-04T15:41:57.416Z",
-      "notable": 3
-    },
-    {
-      "id": "94f98dec-d23b-4489-a478-b79c75b2c80c",
-      "title": "Marketing Stagiair",
-      "company": "Clay Hospitality",
-      "place": "Hoofddorp, Netherlands",
-      "category": "Marketing",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "€500/mo",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://clay.recruitee.com/o/marketing-stagiair",
-      "firstJobbyUrl": "https://firstjobby.com/companies/clay-recruitee/marketing-stagiair-clay-hospitality-25bd2a?utm_source=reddit",
-      "postedAt": "2026-12-04T15:37:36.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
