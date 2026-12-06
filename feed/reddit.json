@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:19:40.480Z",
+  "generatedAt": "2026-12-06T02:58:33.504Z",
   "jobs": [
     {
       "id": "03a31a5a-78ed-4ede-a83c-fc60a884c500",
@@ -2755,6 +2755,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/rockwellautomationorwd1orexternalrockwellautomation/engineer-in-training-field-service-perth-wa-rockwell-automation-325f87?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "33d447ad-7675-4995-8b78-52c5b8d142aa",
+      "title": "Laboratory Quality Assurance Analyst",
+      "company": "Florida Cancer Specialists & Research Institute",
+      "place": "Fort Myers, United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://flcancer.wd1.myworkdayjobs.com/FLCancer_Careers/job/US-FL-Fort-Myers/Laboratory-Quality-Assurance-Analyst_JR23337",
+      "firstJobbyUrl": "https://firstjobby.com/companies/flcancerorwd1orflcancercareers/laboratory-quality-assurance-analyst-florida-cancer-specialists-and-research-ins-755102?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 0
     },
     {
       "id": "33c45058-906c-4d0d-b2c7-f8e59c826672",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/cornerstonebuildingbrandscareers/outside-sales-representative-cornerstone-building-brands-2826e9?utm_source=reddit",
       "postedAt": "2026-12-04T15:20:34.906Z",
       "notable": 5
-    },
-    {
-      "id": "88683f40-3f80-41a2-9008-c2faa48d1269",
-      "title": "Sample Receiving Technician, Eurofins Environment Testing, New Hampshire",
-      "company": "Eurofins",
-      "place": "Concord, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": "wont_sponsor",
-      "citizenship": "none",
-      "pay": "$22/hr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Eurofins/744000165269389",
-      "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/sample-receiving-technician-eurofins-environment-testing-new-hampshire-eurofins-144714?utm_source=reddit",
-      "postedAt": "2026-12-04T15:19:36.872Z",
-      "notable": 6
     }
   ],
   "fakeEntryLevel": {
