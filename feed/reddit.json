@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:10:48.241Z",
+  "generatedAt": "2026-12-06T19:44:09.771Z",
   "jobs": [
     {
       "id": "c1afbc45-5e62-44ef-a3e7-b72e318583da",
@@ -97,6 +97,25 @@
       "notable": 2
     },
     {
+      "id": "cb27b477-e756-458c-b10b-fc6a212cd03e",
+      "title": "Supervisor-QA/QC",
+      "company": "AECOM",
+      "place": "Pune, India",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000165539519-supervisor-qa-qc",
+      "firstJobbyUrl": "https://firstjobby.com/companies/aecom2/supervisor-qaqc-aecom-46aa13?utm_source=reddit",
+      "postedAt": "2026-12-06T13:50:25.565Z",
+      "notable": 3
+    },
+    {
       "id": "8061041d-08b3-4666-81d8-e4acc15d2a8b",
       "title": "Partner Integrations Analyst (RSP)",
       "company": "SEEK",
@@ -110,7 +129,7 @@
       "pay": null,
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/SEEK/744000165538969-partner-integrations-analyst-rsp-",
+      "applyUrl": "https://jobs.smartrecruiters.com/SEEK/744000165538969",
       "firstJobbyUrl": "https://firstjobby.com/companies/seek-smartrecruiters/partner-integrations-analyst-rsp-seek-102c7d?utm_source=reddit",
       "postedAt": "2026-12-06T13:06:21.096Z",
       "notable": 3
@@ -148,7 +167,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000165538319-assistant-resident-engineer",
+      "applyUrl": "https://jobs.smartrecruiters.com/AECOM2/744000165538319",
       "firstJobbyUrl": "https://firstjobby.com/companies/aecom2/assistant-resident-engineer-aecom-c00634?utm_source=reddit",
       "postedAt": "2026-12-06T12:26:58.147Z",
       "notable": 3
@@ -167,7 +186,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AFRY/744000165538309-analyst-energy-afry-management-consulting",
+      "applyUrl": "https://jobs.smartrecruiters.com/AFRY/744000165538309",
       "firstJobbyUrl": "https://firstjobby.com/companies/afry/analyst-energy-afry-management-consulting-afry-45c5b0?utm_source=reddit",
       "postedAt": "2026-12-06T12:24:18.766Z",
       "notable": 3
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/doordashusa/operations-specialist-labs-doordash-usa-966fe5?utm_source=reddit",
       "postedAt": "2026-12-04T15:57:47.000Z",
       "notable": 5
-    },
-    {
-      "id": "76c6f339-c345-49a2-a27a-39d24af40c4b",
-      "title": "Technicien de laboratoire (préparation d'échantillons biologiques) H/F  CDD 3 mois - temps plein",
-      "company": "Eurofins",
-      "place": "Gières, France",
-      "category": "Marketing",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Eurofins/744000165282529",
-      "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/technicien-de-laboratoire-preparation-dechantillons-biologiques-hf-cdd-3-mois-te-82db6a?utm_source=reddit",
-      "postedAt": "2026-12-04T15:57:46.553Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
