@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:33:03.881Z",
+  "generatedAt": "2026-12-06T07:40:47.695Z",
   "jobs": [
     {
       "id": "f82b3c55-8f15-4bcf-b735-ec250da22feb",
@@ -2508,6 +2508,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/vertexincorwd1orvertexinc/software-engineer-vertex-e8f33c?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "6e2fc553-a35c-47a5-8714-bd21b235d45e",
+      "title": "Supply Chain Coordinator",
+      "company": "AdventHealth",
+      "place": "Mansfield, United States",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$19-$31/hr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/TEXAS-HEALTH-HOSPITL-MANSFIELD/Supply-Chain-Coordinator_R-0417258",
+      "firstJobbyUrl": "https://firstjobby.com/companies/adventhealthorwd12orahexternalcareersite/supply-chain-coordinator-adventhealth-3bbdbf?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 4
     },
     {
       "id": "694b3444-b8e3-43d7-8f88-873700bcbf3f",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/sonymusicentertainment/assistant-marketing-fh-stage-fhnb-sony-music-global-job-board-23a376?utm_source=reddit",
       "postedAt": "2026-12-04T15:18:35.000Z",
       "notable": 3
-    },
-    {
-      "id": "8e7268a6-4aef-4fa6-add2-ef61f06751d8",
-      "title": "Cooling System Research Engineer (EP-DT-DC-2026-272-GRAE)",
-      "company": "CERN",
-      "place": "Geneva, Switzerland",
-      "category": "Research",
-      "jobType": "contract",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "CHF 5.3K-CHF 5.8K/mo",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/CERN/744000165268629",
-      "firstJobbyUrl": "https://firstjobby.com/companies/cern/cooling-system-research-engineer-ep-dt-dc-2026-272-grae-cern-235901?utm_source=reddit",
-      "postedAt": "2026-12-04T15:17:30.187Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
