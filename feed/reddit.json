@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:53:45.543Z",
+  "generatedAt": "2026-12-06T01:26:26.708Z",
   "jobs": [
     {
       "id": "0596f801-868a-4d1a-80bf-aff1abbaac34",
@@ -38,6 +38,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/clera/coding-expert-ai-trainer-clera-d4ed43?utm_source=reddit",
       "postedAt": "2026-12-05T18:36:28.649Z",
       "notable": 3
+    },
+    {
+      "id": "0dbbfe52-999f-4ac3-8167-3e324999cbf2",
+      "title": "Data Center Hardware Technician",
+      "company": "SpaceX",
+      "place": "United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "us_person",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8973672002?gh_jid=8973672002",
+      "firstJobbyUrl": "https://firstjobby.com/companies/spacex/data-center-hardware-technician-spacex-8815b3?utm_source=reddit",
+      "postedAt": "2026-12-05T17:58:39.000Z",
+      "notable": 2
     },
     {
       "id": "a7bee968-9f04-472c-9716-04823c2af411",
@@ -129,7 +148,7 @@
       "pay": null,
       "minYears": 2,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AccorHotel/744000165383709-health-safety-engineer-",
+      "applyUrl": "https://jobs.smartrecruiters.com/AccorHotel/744000165383709",
       "firstJobbyUrl": "https://firstjobby.com/companies/accorhotel/health-and-safety-engineer-accorhotel-f69b7b?utm_source=reddit",
       "postedAt": "2026-12-05T14:06:27.321Z",
       "notable": 3
@@ -1402,7 +1421,7 @@
       "pay": "$106.1K-$142.9K/yr",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://ghr.wd1.myworkdayjobs.com/US-EMPLSV/job/Charlotte/Media-Monitoring---Intelligence-Analyst-II---Enterprise-Media-Monitoring_26044697-1",
+      "applyUrl": "https://ghr.wd1.myworkdayjobs.com/us-emplsv/job/Charlotte/Media-Monitoring---Intelligence-Analyst-II---Enterprise-Media-Monitoring_26044697-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/ghrorwd1orus-emplsv/media-monitoring-and-intelligence-analyst-ii-enterprise-media-monitoring-bank-of-8a01f1?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 4
@@ -1978,6 +1997,25 @@
       "notable": 4
     },
     {
+      "id": "5d72e1b9-299d-42e5-8068-b2092901bbe8",
+      "title": "B2B Sales Representative, Dealer & Commercial Accounts",
+      "company": "RYSE Inc",
+      "place": "Toronto, Canada",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "CA",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "CA$60.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/30680D8DDB",
+      "firstJobbyUrl": "https://firstjobby.com/companies/ryse/b2b-sales-representative-dealer-and-commercial-accounts-ryse-inc-89b4ef?utm_source=reddit",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "notable": 5
+    },
+    {
       "id": "5d54f6c1-bd55-4196-bfa9-ec91835c9aa2",
       "title": "Systems Engineer - Project Engineering (Level 2 or Level 3)",
       "company": "Northrop Grumman",
@@ -2409,7 +2447,7 @@
       "pay": "$68.9K-$131.1K/yr",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-807--1151-E-Hermans-Rd--BLDG-807/Program-Supplier-Quality-Engineer-II_01893351-1",
+      "applyUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-807--1151-E-Hermans-Rd--BLDG-807/Program-Supplier-Quality-Engineer-II_01893351-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/globalhrorwd5orrecrtxextgateway/program-supplier-quality-engineer-ii-rtx-f81041?utm_source=reddit",
       "postedAt": "2026-12-05T00:00:00.000Z",
       "notable": 4
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/aecom2/environmental-scientist-mwd-aecom-6f4ba0?utm_source=reddit",
       "postedAt": "2026-12-04T14:44:43.618Z",
       "notable": 3
-    },
-    {
-      "id": "954ebd5b-f027-448b-8a2a-299e0f8e6051",
-      "title": "Bilingual Spanish/English Customer Service- On-Site",
-      "company": "Sutherland",
-      "place": "Tulsa, United States",
-      "category": "Customer Support",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Sutherland/744000165258088",
-      "firstJobbyUrl": "https://firstjobby.com/companies/sutherland/bilingual-spanishenglish-customer-service-on-site-sutherland-178e5b?utm_source=reddit",
-      "postedAt": "2026-12-04T14:43:48.641Z",
-      "notable": 2
-    },
-    {
-      "id": "8306b948-3dd6-4db8-9ee0-3f734587d0e8",
-      "title": "Sales Engineer and Change Coordinator",
-      "company": "NTS",
-      "place": "Brno, Czech Republic",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "CZK 50.0K-CZK 65.0K/mo",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://nts.recruitee.com/o/sales-engineer-a-koordinator-zmenoveho-rizeni",
-      "firstJobbyUrl": "https://firstjobby.com/companies/nts/sales-engineer-and-change-coordinator-nts-0f88ed?utm_source=reddit",
-      "postedAt": "2026-12-04T14:43:05.000Z",
-      "notable": 4
     }
   ],
   "fakeEntryLevel": {
