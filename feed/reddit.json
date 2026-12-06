@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:33:00.459Z",
+  "generatedAt": "2026-12-06T13:21:00.077Z",
   "jobs": [
     {
       "id": "9741cd9f-3ec2-4ea1-8e2f-dcec6278f46e",
@@ -6177,6 +6177,44 @@
       "notable": 5
     },
     {
+      "id": "b5d53f2d-3b27-4c9a-aeca-4be57682d2ba",
+      "title": "Software Engineer I",
+      "company": "ClearEdge",
+      "place": "Annapolis Junction, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.lever.co/clearedge/247984c5-4d91-4e5a-8252-05334488b19c",
+      "firstJobbyUrl": "https://firstjobby.com/companies/clearedge/software-engineer-i-clearedge-2ffe18?utm_source=reddit",
+      "postedAt": "2026-12-04T19:13:40.303Z",
+      "notable": 1
+    },
+    {
+      "id": "9c6a7b0c-e472-4afb-be74-161700b2902d",
+      "title": "Audio/Visual Support Technician",
+      "company": "CampusWorks, Inc.",
+      "place": "Canton, United States",
+      "category": "Design",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$23-$24/hr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.lever.co/campusworksinc/7f61c817-0635-40d1-ba0e-4e98ea9bb89f",
+      "firstJobbyUrl": "https://firstjobby.com/companies/campusworksinc/audiovisual-support-technician-campusworks-inc-86e727?utm_source=reddit",
+      "postedAt": "2026-12-04T19:12:47.171Z",
+      "notable": 3
+    },
+    {
       "id": "1cb79c8b-dcaf-4a89-9a06-79e614330e4f",
       "title": "Research Associate or Research Associate II, Compound Management",
       "company": "Kymera Therapeutics",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/designbridge/design-pflichtpraktikum-mwd-berlin-design-bridge-and-partners-361373?utm_source=reddit",
       "postedAt": "2026-12-04T15:30:19.000Z",
       "notable": 0
-    },
-    {
-      "id": "eca09404-6cf9-421d-8c54-0f66816339a0",
-      "title": "Process  / Continuous Improvement Analyst",
-      "company": "Sutherland",
-      "place": "Bogotá, Colombia",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Sutherland/744000165272689",
-      "firstJobbyUrl": "https://firstjobby.com/companies/sutherland/process-continuous-improvement-analyst-sutherland-848255?utm_source=reddit",
-      "postedAt": "2026-12-04T15:28:45.008Z",
-      "notable": 2
-    },
-    {
-      "id": "94d87f61-e7c7-48a9-a84f-ddd00dddffa4",
-      "title": "Sample Receiving Technician, Eurofins Environment Testing, New Hampshire",
-      "company": "Eurofins",
-      "place": "Concord, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": "wont_sponsor",
-      "citizenship": "none",
-      "pay": "$22/hr",
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Eurofins/744000165271974",
-      "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/sample-receiving-technician-eurofins-environment-testing-new-hampshire-eurofins-b49897?utm_source=reddit",
-      "postedAt": "2026-12-04T15:28:17.483Z",
-      "notable": 6
     }
   ],
   "fakeEntryLevel": {
