@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:01:11.377Z",
+  "generatedAt": "2026-12-06T15:25:53.707Z",
   "jobs": [
     {
       "id": "c1afbc45-5e62-44ef-a3e7-b72e318583da",
@@ -285,6 +285,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/nvidiaorwd5ornvidiaexternalcareersite/formal-verification-engineer-nvidia-272630?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "a15e5fc7-8283-44e9-a4cb-9c2f8bcedbec",
+      "title": "Sales Executive - Expansion Team",
+      "company": "Foodics",
+      "place": "Saudi Arabia",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/38B5DFAE51",
+      "firstJobbyUrl": "https://firstjobby.com/companies/foodics/sales-executive-expansion-team-foodics-80adc5?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "9a99ac2e-f795-4e81-a70c-cd5073907286",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/Wavestone1/744000165278589",
       "firstJobbyUrl": "https://firstjobby.com/companies/wavestone1/cloud-and-ia-consultante-junior-en-transformation-digitale-cdi-wavestone-178672?utm_source=reddit",
       "postedAt": "2026-12-04T15:46:35.586Z",
-      "notable": 3
-    },
-    {
-      "id": "9de47d29-8f68-4075-b815-5cd7afed7913",
-      "title": "Field Operations Supervisor | Neuquén",
-      "company": "Delivery Hero",
-      "place": "Neuquén, Argentina",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000165277160",
-      "firstJobbyUrl": "https://firstjobby.com/companies/deliveryhero/field-operations-supervisor-or-neuquen-delivery-hero-bb8afe?utm_source=reddit",
-      "postedAt": "2026-12-04T15:44:15.218Z",
       "notable": 3
     }
   ],
