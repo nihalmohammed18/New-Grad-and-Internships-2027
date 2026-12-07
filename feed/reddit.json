@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:15:45.005Z",
+  "generatedAt": "2026-12-07T00:20:54.648Z",
   "jobs": [
     {
       "id": "fb754ae0-b838-4cae-bcb8-8b4022dc9291",
@@ -1843,6 +1843,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/nvidiaorwd5ornvidiaexternalcareersite/formal-verification-engineer-nvidia-913525?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "73bdc78f-387d-445a-9bff-d4ec05f5fb32",
+      "title": "L1 Help Desk Support Engineer",
+      "company": "The Missing Link",
+      "place": "Brisbane, Australia",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/056EFC9296",
+      "firstJobbyUrl": "https://firstjobby.com/companies/the-missing-link/l1-help-desk-support-engineer-the-missing-link-05aa58?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "6591c8c1-26cb-4089-9d48-e911d9ea8bd5",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/iwocacouk/full-stack-engineer-credit-compass-iwoca-co-uk-9f3540?utm_source=reddit",
       "postedAt": "2026-12-04T17:11:41.375Z",
       "notable": 5
-    },
-    {
-      "id": "a5064411-ca04-4118-88e0-a18824aad006",
-      "title": "Junior Sales Manager (w/m/div.) für sicherheitstechnische Anlagen",
-      "company": "Bosch Group",
-      "place": "Eschborn, Germany",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165298528",
-      "firstJobbyUrl": "https://firstjobby.com/companies/boschgroup/junior-sales-manager-wmdiv-fur-sicherheitstechnische-anlagen-bosch-group-f2cc9f?utm_source=reddit",
-      "postedAt": "2026-12-04T17:11:15.447Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
