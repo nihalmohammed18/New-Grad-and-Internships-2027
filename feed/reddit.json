@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:10:06.113Z",
+  "generatedAt": "2026-12-07T06:14:26.121Z",
   "jobs": [
     {
       "id": "7deb8929-8486-43ba-a6ba-682b10ad6e7e",
@@ -800,6 +800,25 @@
       "notable": 2
     },
     {
+      "id": "97a9244d-4e7b-4432-b9bf-4be8375c4fc1",
+      "title": "Lecturer in Marketing Analytics (Teaching & Research)",
+      "company": "Usyd",
+      "place": "Sydney, Australia",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": "sponsors",
+      "citizenship": "none",
+      "pay": "A$132.5K-A$157.4K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://usyd.wd105.myworkdayjobs.com/USYD_EXTERNAL_CAREER_SITE/job/Darlington-Campus/Lecturer-in-Marketing-Analytics--Teaching---Research-_0157105-2",
+      "firstJobbyUrl": "https://firstjobby.com/companies/usydorwd105orusydexternalcareersite/lecturer-in-marketing-analytics-teaching-and-research-usyd-1534a8?utm_source=reddit",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "notable": 3
+    },
+    {
       "id": "90b570a5-3ced-4607-b649-79aee0110303",
       "title": "Procurement Operations New Associate",
       "company": "Accenture",
@@ -855,6 +874,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/banking-operations-associate-accenture-09bc5c?utm_source=reddit",
       "postedAt": "2026-12-07T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "8cad4a8b-3d1d-4f5d-bc1f-248d5b2bd4a1",
+      "title": "Data Analyst",
+      "company": "Usyd",
+      "place": "Australia",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": "wont_sponsor",
+      "citizenship": "none",
+      "pay": "A$107.3K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://usyd.wd105.myworkdayjobs.com/USYD_EXTERNAL_CAREER_SITE/job/Forest-Lodge/Data-Analyst_0159132-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/usydorwd105orusydexternalcareersite/data-analyst-usyd-adf0aa?utm_source=reddit",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "8a262e72-3b80-473e-9b81-d66df933cbf6",
@@ -3150,7 +3188,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Medina-Hospital/Equipment-Logistics-Technician-I-and-II_337549",
+      "applyUrl": "https://ccf.wd1.myworkdayjobs.com/clevelandcliniccareers/job/Medina-Hospital/Equipment-Logistics-Technician-I-and-II_337549",
       "firstJobbyUrl": "https://firstjobby.com/companies/ccforwd1orclevelandcliniccareers/equipment-logistics-technician-i-and-ii-cleveland-clinic-efac51?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 2
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/affirm/software-engineer-i-backend-affirm-0e60ef?utm_source=reddit",
       "postedAt": "2026-12-04T19:22:47.000Z",
       "notable": 5
-    },
-    {
-      "id": "681df2dc-a38e-48b1-a3a7-cb35b2ee889c",
-      "title": "Software Engineer I, Backend",
-      "company": "Affirm",
-      "place": "Remote from United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
-      "firstJobbyUrl": "https://firstjobby.com/companies/affirm/software-engineer-i-backend-affirm-07788a?utm_source=reddit",
-      "postedAt": "2026-12-04T19:22:46.000Z",
-      "notable": 3
-    },
-    {
-      "id": "2f76727a-bf9c-48ec-babe-698ff631ed47",
-      "title": "Inside Sales Representative",
-      "company": "Bath Fitter Corporate",
-      "place": "Remote from Canada",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "CA",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://careers.bathfitter.com/en/careers/job/?gh_jid=5499720008",
-      "firstJobbyUrl": "https://firstjobby.com/companies/bathfitterdistributinginc/inside-sales-representative-bath-fitter-corporate-cae573?utm_source=reddit",
-      "postedAt": "2026-12-04T19:22:27.000Z",
-      "notable": 2
     }
   ],
   "fakeEntryLevel": {
