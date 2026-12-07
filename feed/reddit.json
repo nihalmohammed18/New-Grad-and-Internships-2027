@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:25:29.970Z",
+  "generatedAt": "2026-12-07T07:31:58.774Z",
   "jobs": [
     {
       "id": "f7c2bc1d-d03e-4f80-8c2d-9566e5542ea4",
@@ -306,6 +306,25 @@
       "notable": 3
     },
     {
+      "id": "0a683a44-22f7-409f-8c37-69b7bc4cecbc",
+      "title": "(需輪班) Promotion Operations Associate 電商促銷營運專員",
+      "company": "Coupang Internal",
+      "place": "Taipei, Taiwan",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://boards.greenhouse.io/coupanginternal/jobs/8436821?gh_jid=8436821",
+      "firstJobbyUrl": "https://firstjobby.com/companies/coupanginternal/promotion-operations-associate-coupang-internal-09de3d?utm_source=reddit",
+      "postedAt": "2026-12-07T03:11:15.000Z",
+      "notable": 2
+    },
+    {
       "id": "f18872b4-12dc-4adf-8931-4f837f1cf2c5",
       "title": "(需輪班) Promotion Operations Associate 電商促銷營運專員",
       "company": "Coupang",
@@ -439,6 +458,25 @@
       "notable": 1
     },
     {
+      "id": "e037a4d6-3f25-47e2-a838-097f32a14b3c",
+      "title": "Create Position: Associate III, Partner Logistics",
+      "company": "Coupang Internal",
+      "place": "Taipei, Taiwan",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://boards.greenhouse.io/coupanginternal/jobs/8445231?gh_jid=8445231",
+      "firstJobbyUrl": "https://firstjobby.com/companies/coupanginternal/create-position-associate-iii-partner-logistics-coupang-internal-dfb591?utm_source=reddit",
+      "postedAt": "2026-12-07T01:58:44.000Z",
+      "notable": 2
+    },
+    {
       "id": "3606511a-e8bd-4d58-815a-15aeb4122e07",
       "title": "Associate, Partner Logistics",
       "company": "Coupang",
@@ -456,6 +494,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/coupang/associate-partner-logistics-coupang-8ed421?utm_source=reddit",
       "postedAt": "2026-12-07T01:58:42.000Z",
       "notable": 2
+    },
+    {
+      "id": "178a09a4-b89e-4128-acea-9a63805b0dcc",
+      "title": "Sports Data Collector (Football) - Linyi, China",
+      "company": "Genius Sports Statistician Network",
+      "place": "Linyi, China",
+      "category": "Data",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "€58/hr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/geniussportssn/jobs/8226379003",
+      "firstJobbyUrl": "https://firstjobby.com/companies/geniussportssn/sports-data-collector-football-linyi-china-genius-sports-statistician-network-911f4d?utm_source=reddit",
+      "postedAt": "2026-12-07T01:51:15.000Z",
+      "notable": 5
     },
     {
       "id": "6c28e55a-fe89-4592-8268-8c810a22e9b4",
@@ -9443,63 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/virtu/business-development-analyst-virtu-financial-ae7126?utm_source=reddit",
       "postedAt": "2026-12-04T20:31:57.000Z",
       "notable": 1
-    },
-    {
-      "id": "7188d9bc-84fc-4cdd-a4db-8e497882c213",
-      "title": "Business Services Coordinator",
-      "company": "ZenBusiness Inc.",
-      "place": "Austin, United States",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/zenbusiness/jobs/5317433007",
-      "firstJobbyUrl": "https://firstjobby.com/companies/zenbusiness/business-services-coordinator-zenbusiness-inc-fd9501?utm_source=reddit",
-      "postedAt": "2026-12-04T20:28:49.000Z",
-      "notable": 0
-    },
-    {
-      "id": "e9382bd3-b785-4579-986c-c503dc535cca",
-      "title": "Marketing Analytics Intern",
-      "company": "Xometry",
-      "place": "North Bethesda, United States",
-      "category": "Data",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$20/hr",
-      "minYears": null,
-      "season": "Summer 2027",
-      "applyUrl": "https://job-boards.greenhouse.io/xometry/jobs/5317432007",
-      "firstJobbyUrl": "https://firstjobby.com/companies/xometry/marketing-analytics-intern-xometry-2d1835?utm_source=reddit",
-      "postedAt": "2026-12-04T20:27:45.000Z",
-      "notable": 5
-    },
-    {
-      "id": "92884bd5-84de-4389-bd0c-032220996bdb",
-      "title": "Contact Center Sales Representative",
-      "company": "QuinStreet",
-      "place": "Orlando, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$25/hr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://www.quinstreet.com/careers/?gh_jid=8440035",
-      "firstJobbyUrl": "https://firstjobby.com/companies/quinstreet/contact-center-sales-representative-quinstreet-a1cf27?utm_source=reddit",
-      "postedAt": "2026-12-04T20:27:41.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
