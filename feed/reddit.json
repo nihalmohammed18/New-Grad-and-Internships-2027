@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:49:11.490Z",
+  "generatedAt": "2026-12-07T07:56:26.366Z",
   "jobs": [
     {
       "id": "b76c38aa-33fb-429c-b567-fb25a8e1e2bc",
@@ -230,6 +230,25 @@
       "notable": 3
     },
     {
+      "id": "c1d2577a-c77a-4a02-bfae-86a2e36a7744",
+      "title": "Partner Operations Associate",
+      "company": "SEEK",
+      "place": "Kuala Lumpur, Malaysia",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/SEEK/744000165671249-partner-operations-associate",
+      "firstJobbyUrl": "https://firstjobby.com/companies/seek-smartrecruiters/partner-operations-associate-seek-772b4c?utm_source=reddit",
+      "postedAt": "2026-12-07T04:08:33.245Z",
+      "notable": 3
+    },
+    {
       "id": "d2332735-a8b7-4896-809f-be3ddef6e966",
       "title": "Material Planning - Data Analyst",
       "company": "Avery Dennison",
@@ -436,6 +455,25 @@
       "applyUrl": "https://jobs.smartrecruiters.com/Grab/744000165634651-associate-business-development-ecommerce",
       "firstJobbyUrl": "https://firstjobby.com/companies/grab-smartrecruiters/associate-business-development-ecommerce-grab-9f9366?utm_source=reddit",
       "postedAt": "2026-12-07T02:58:29.580Z",
+      "notable": 3
+    },
+    {
+      "id": "4e50b7f0-420f-48c3-aa55-d636e30204a4",
+      "title": "Customer Support Specialist (1-Year FTC)",
+      "company": "Wise",
+      "place": "Tokyo, Japan",
+      "category": "Customer Support",
+      "jobType": "contract",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/Wise/744000165626796-customer-support-specialist-1-year-ftc-",
+      "firstJobbyUrl": "https://firstjobby.com/companies/wise-smartrecruiters/customer-support-specialist-1-year-ftc-wise-26d8cd?utm_source=reddit",
+      "postedAt": "2026-12-07T02:42:55.698Z",
       "notable": 3
     },
     {
@@ -9461,44 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/rocketlab/jobs/8225810003",
       "firstJobbyUrl": "https://firstjobby.com/companies/rocketlab/ground-systems-engineer-ii-structures-and-mechanisms-rocket-lab-corporation-dfccde?utm_source=reddit",
       "postedAt": "2026-12-04T20:47:16.000Z",
-      "notable": 5
-    },
-    {
-      "id": "b0fe44a1-ca9e-4bed-bc49-2ccef976ecaf",
-      "title": "Revenue & Reservations Supervisor | SOFITEL LA RESERVA CARDALES",
-      "company": "AccorHotel",
-      "place": "Campana, Argentina",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "Other",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/AccorHotel/744000165327069",
-      "firstJobbyUrl": "https://firstjobby.com/companies/accorhotel/revenue-and-reservations-supervisor-or-sofitel-la-reserva-cardales-accorhotel-5b19ab?utm_source=reddit",
-      "postedAt": "2026-12-04T20:46:45.945Z",
-      "notable": 3
-    },
-    {
-      "id": "75465fbb-b33d-4b43-9a30-8ddf26c5a1ba",
-      "title": "Lab Analyst (3rd Shift)",
-      "company": "Certified Group",
-      "place": "Greeley, United States",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$22/hr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/certifiedgroup/jobs/4535162009",
-      "firstJobbyUrl": "https://firstjobby.com/companies/certifiedgroup/lab-analyst-3rd-shift-certified-group-dda1d2?utm_source=reddit",
-      "postedAt": "2026-12-04T20:46:00.000Z",
       "notable": 5
     }
   ],
