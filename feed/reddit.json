@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:00:36.021Z",
+  "generatedAt": "2026-12-07T03:10:20.527Z",
   "jobs": [
     {
       "id": "e7f248bd-f8be-4fd9-9ab8-f26977872ac2",
@@ -209,6 +209,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/inbound-sales-representative-associate-voice-accenture-4d600a?utm_source=reddit",
       "postedAt": "2026-12-07T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "ce382fe7-d20d-4e49-9911-35ecac4c3c1d",
+      "title": "Performance & Insights Analyst",
+      "company": "Hcf",
+      "place": "Sydney, Australia",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://hcf.wd105.myworkdayjobs.com/HCF_External_Career_Site/job/Sydney-CBD/Performance---Insights-Analyst_JR104790-1",
+      "firstJobbyUrl": "https://firstjobby.com/companies/hcforwd105orhcfexternalcareersite/performance-and-insights-analyst-hcf-c163f9?utm_source=reddit",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "notable": 0
     },
     {
       "id": "cbfec756-fb79-48e3-9712-c69f11708a0c",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/sales-account-executive-eurofins-built-environment-testing-east-washington-dcmar-c64138?utm_source=reddit",
       "postedAt": "2026-12-04T18:19:43.969Z",
       "notable": 4
-    },
-    {
-      "id": "fa3055bc-be5d-49c4-88d7-d9b5d9763e7a",
-      "title": "Account Executive",
-      "company": "Vestwell",
-      "place": "Austin, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$70.0K-$106.0K/yr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/vestwell/jobs/8225680003",
-      "firstJobbyUrl": "https://firstjobby.com/companies/vestwell/account-executive-vestwell-569d17?utm_source=reddit",
-      "postedAt": "2026-12-04T18:18:45.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
