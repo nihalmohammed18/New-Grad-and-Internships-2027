@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:20:54.648Z",
+  "generatedAt": "2026-12-07T00:38:12.924Z",
   "jobs": [
     {
       "id": "fb754ae0-b838-4cae-bcb8-8b4022dc9291",
@@ -893,6 +893,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/banking-operations-associate-accenture-9ba533?utm_source=reddit",
       "postedAt": "2026-12-07T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "dac6481a-2ab0-46f1-aa47-ec9a8076360c",
+      "title": "Identity and Access Analyst",
+      "company": "Epworth",
+      "place": "Richmond, Australia",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "A$15.9K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/Epworth/744000165546949-identity-and-access-analyst",
+      "firstJobbyUrl": "https://firstjobby.com/companies/epworth/identity-and-access-analyst-epworth-0e1fd0?utm_source=reddit",
+      "postedAt": "2026-12-06T23:09:39.486Z",
+      "notable": 5
     },
     {
       "id": "4c2527a1-ed2c-467a-91ca-213c2ba3d2ca",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.ashbyhq.com/heron-power/14a2ba4d-144b-4a3c-b3dc-f9eb4bac7631",
       "firstJobbyUrl": "https://firstjobby.com/companies/heron-power/electrical-design-engineer-heron-power-9a2c6b?utm_source=reddit",
       "postedAt": "2026-12-04T17:12:06.474Z",
-      "notable": 5
-    },
-    {
-      "id": "2e4db831-64ac-4e9d-bb5a-bf937c55d468",
-      "title": "Full-Stack Engineer - Credit Compass",
-      "company": "Iwoca Co Uk",
-      "place": "London, United Kingdom",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "£65.0K-£90.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/iwoca.co.uk/67ebda58-bab2-4560-967e-5a4cc038b0cd",
-      "firstJobbyUrl": "https://firstjobby.com/companies/iwocacouk/full-stack-engineer-credit-compass-iwoca-co-uk-9f3540?utm_source=reddit",
-      "postedAt": "2026-12-04T17:11:41.375Z",
       "notable": 5
     }
   ],
