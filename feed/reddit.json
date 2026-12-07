@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-07T02:41:16.344Z",
+  "generatedAt": "2026-12-07T02:51:11.736Z",
   "jobs": [
+    {
+      "id": "e7f248bd-f8be-4fd9-9ab8-f26977872ac2",
+      "title": "Platform Engineer (Early Career)",
+      "company": "Vals AI",
+      "place": "San Francisco, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "New Grad",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$120.0K-$165.0K/yr",
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/vals-ai/9cccd88a-e87d-46cc-ad09-cd5d039ff742",
+      "firstJobbyUrl": "https://firstjobby.com/companies/vals-ai/platform-engineer-early-career-vals-ai-3ea695?utm_source=reddit",
+      "postedAt": "2026-12-07T00:03:25.073Z",
+      "notable": 3
+    },
     {
       "id": "fdbfabfa-f30f-408d-a240-d873924aaf14",
       "title": "Vaccine Implementation Associate",
@@ -1405,6 +1424,25 @@
       "applyUrl": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chennai/Banking-Operations-Associate_AIOC-S01677144-1",
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/banking-operations-associate-accenture-9ba533?utm_source=reddit",
       "postedAt": "2026-12-07T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "2eea4033-349b-4b73-aa30-da23ffeaa496",
+      "title": "Commercial Account Executive",
+      "company": "Tanium",
+      "place": "Osaka, Japan",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/tanium/jobs/8439702",
+      "firstJobbyUrl": "https://firstjobby.com/companies/tanium/commercial-account-executive-tanium-7d9f27?utm_source=reddit",
+      "postedAt": "2026-12-06T23:44:52.000Z",
       "notable": 2
     },
     {
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/vestwell/account-executive-vestwell-569d17?utm_source=reddit",
       "postedAt": "2026-12-04T18:18:45.000Z",
       "notable": 5
-    },
-    {
-      "id": "19c9a260-1bff-40f4-8748-0874893bedaf",
-      "title": "Supply Chain Specialist",
-      "company": "PS Logistics",
-      "place": "Indianapolis, United States",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$24/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/PSLogistics/744000165308029",
-      "firstJobbyUrl": "https://firstjobby.com/companies/pslogistics/supply-chain-specialist-ps-logistics-600207?utm_source=reddit",
-      "postedAt": "2026-12-04T18:17:17.880Z",
-      "notable": 3
-    },
-    {
-      "id": "71be915e-c02e-4bb8-985f-89b2e8b25740",
-      "title": "AI & Technology Support Intern (Job 1552)",
-      "company": "DLH",
-      "place": "Remote from United States",
-      "category": "Data",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$25-$38/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
-      "firstJobbyUrl": "https://firstjobby.com/companies/dlhcorporation/ai-and-technology-support-intern-job-1552-dlh-253bff?utm_source=reddit",
-      "postedAt": "2026-12-04T18:17:13.000Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
