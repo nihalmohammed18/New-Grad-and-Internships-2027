@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:10:11.087Z",
+  "generatedAt": "2026-12-07T00:15:45.005Z",
   "jobs": [
     {
       "id": "fb754ae0-b838-4cae-bcb8-8b4022dc9291",
@@ -1174,7 +1174,7 @@
       "pay": "EGP 22.0K/mo",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Sutherland/744000165540959-customer-service-agent",
+      "applyUrl": "https://jobs.smartrecruiters.com/Sutherland/744000165540959",
       "firstJobbyUrl": "https://firstjobby.com/companies/sutherland/customer-service-agent-sutherland-d736c0?utm_source=reddit",
       "postedAt": "2026-12-06T15:17:55.920Z",
       "notable": 4
@@ -1193,7 +1193,7 @@
       "pay": null,
       "minYears": 1,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Sutherland/744000165540899-customer-support-specialist-",
+      "applyUrl": "https://jobs.smartrecruiters.com/Sutherland/744000165540899",
       "firstJobbyUrl": "https://firstjobby.com/companies/sutherland/customer-support-specialist-sutherland-9b5373?utm_source=reddit",
       "postedAt": "2026-12-06T15:15:40.199Z",
       "notable": 2
@@ -1212,7 +1212,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Sutherland/744000165540839-english-customer-service-specialist-",
+      "applyUrl": "https://jobs.smartrecruiters.com/Sutherland/744000165540839",
       "firstJobbyUrl": "https://firstjobby.com/companies/sutherland/english-customer-service-specialist-sutherland-e25ece?utm_source=reddit",
       "postedAt": "2026-12-06T15:12:50.100Z",
       "notable": 2
@@ -1250,7 +1250,7 @@
       "pay": null,
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Sutherland/744000165539769-customer-service-agents",
+      "applyUrl": "https://jobs.smartrecruiters.com/Sutherland/744000165539769",
       "firstJobbyUrl": "https://firstjobby.com/companies/sutherland/customer-service-agents-sutherland-76ba2b?utm_source=reddit",
       "postedAt": "2026-12-06T14:08:22.317Z",
       "notable": 2
@@ -1807,6 +1807,25 @@
       "notable": 2
     },
     {
+      "id": "7959fb06-f591-40df-83a1-785cf679bff4",
+      "title": "Technical Customer Support Specialist - Decking & Cladding",
+      "company": "D2B",
+      "place": "Remote from Philippines",
+      "category": "Customer Support",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/4E343B756F",
+      "firstJobbyUrl": "https://firstjobby.com/companies/d2b-1/technical-customer-support-specialist-decking-and-cladding-d2b-b0ed3e?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
+    },
+    {
       "id": "753242ed-6e6f-4b43-8c06-eecc40b4fea6",
       "title": "Formal Verification Engineer",
       "company": "NVIDIA",
@@ -1881,6 +1900,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/nvidiaorwd5ornvidiaexternalcareersite/sonic-software-engineer-python-nvidia-4abaef?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "3a6e52ff-fbcd-49da-a8d6-9d2e6b515289",
+      "title": "Business Development Lead - Commercial Prospecting and Lead Generation",
+      "company": "D2B",
+      "place": "Remote from South Africa",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "£750-£1.3K/mo",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/5551EE7997",
+      "firstJobbyUrl": "https://firstjobby.com/companies/d2b-1/business-development-lead-commercial-prospecting-and-lead-generation-d2b-fe0ed6?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 4
     },
     {
       "id": "3a2dd1fd-ec3b-40a7-bc9a-4794d496b56d",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/boschgroup/junior-sales-manager-wmdiv-fur-sicherheitstechnische-anlagen-bosch-group-f2cc9f?utm_source=reddit",
       "postedAt": "2026-12-04T17:11:15.447Z",
       "notable": 3
-    },
-    {
-      "id": "fa7d7ef6-b61d-4247-abdf-e1d5c247dcb1",
-      "title": "Application Engineer",
-      "company": "Renesas Electronics",
-      "place": "Austin, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/renesaselectronics/744000165298458",
-      "firstJobbyUrl": "https://firstjobby.com/companies/renesaselectronics/application-engineer-renesas-electronics-51c838?utm_source=reddit",
-      "postedAt": "2026-12-04T17:11:08.792Z",
-      "notable": 2
-    },
-    {
-      "id": "fefe4f8a-22e0-4767-8fc9-64d298450cbe",
-      "title": "Forward Deployed AI Engineer",
-      "company": "ARCO Companies",
-      "place": "Chicago, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$90.0K-$110.0K/yr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/arco/jobs/4534578009",
-      "firstJobbyUrl": "https://firstjobby.com/companies/arco/forward-deployed-ai-engineer-arco-companies-5a7a07?utm_source=reddit",
-      "postedAt": "2026-12-04T17:09:02.000Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
