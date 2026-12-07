@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:21:44.731Z",
+  "generatedAt": "2026-12-07T07:25:29.970Z",
   "jobs": [
     {
       "id": "f7c2bc1d-d03e-4f80-8c2d-9566e5542ea4",
@@ -265,6 +265,25 @@
       "applyUrl": "https://jobs.smartrecruiters.com/TurnerTownsend/744000165669791-contract-administrator-infrastructure",
       "firstJobbyUrl": "https://firstjobby.com/companies/turnertownsend/contract-administrator-or-infrastructure-turner-and-townsend-46c30e?utm_source=reddit",
       "postedAt": "2026-12-07T03:43:12.985Z",
+      "notable": 3
+    },
+    {
+      "id": "96100aa0-b5e9-4d10-bc79-4add770fa7ca",
+      "title": "AI Solutions Engineer",
+      "company": "Qube Research & Technologies",
+      "place": "Mumbai, India",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 2,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964905002",
+      "firstJobbyUrl": "https://firstjobby.com/companies/quberesearchandtechnologies/ai-solutions-engineer-qube-research-and-technologies-e2956a?utm_source=reddit",
+      "postedAt": "2026-12-07T03:24:35.000Z",
       "notable": 3
     },
     {
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/quinstreet/contact-center-sales-representative-quinstreet-a1cf27?utm_source=reddit",
       "postedAt": "2026-12-04T20:27:41.000Z",
       "notable": 3
-    },
-    {
-      "id": "7776292a-8ac8-412c-bf71-561d93bf89b6",
-      "title": "Inside Sales - Technical",
-      "company": "VEGA Americas",
-      "place": "Newport Beach, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$29-$31/hr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/vegaamericas/jobs/4734123006",
-      "firstJobbyUrl": "https://firstjobby.com/companies/vegaamericas/inside-sales-technical-vega-americas-5703a8?utm_source=reddit",
-      "postedAt": "2026-12-04T20:26:44.000Z",
-      "notable": 4
     }
   ],
   "fakeEntryLevel": {
