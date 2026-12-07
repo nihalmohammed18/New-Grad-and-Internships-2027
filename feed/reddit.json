@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:38:12.924Z",
+  "generatedAt": "2026-12-07T00:45:40.639Z",
   "jobs": [
     {
       "id": "fb754ae0-b838-4cae-bcb8-8b4022dc9291",
@@ -911,6 +911,25 @@
       "applyUrl": "https://jobs.smartrecruiters.com/Epworth/744000165546949-identity-and-access-analyst",
       "firstJobbyUrl": "https://firstjobby.com/companies/epworth/identity-and-access-analyst-epworth-0e1fd0?utm_source=reddit",
       "postedAt": "2026-12-06T23:09:39.486Z",
+      "notable": 5
+    },
+    {
+      "id": "5b8c3df7-e953-480b-a2e9-74674438e455",
+      "title": "Software Engineer - Network Systems",
+      "company": "Arista Networks",
+      "place": "Santa Clara, United States",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$123.0K-$191.0K/yr",
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://jobs.smartrecruiters.com/AristaNetworks/744000165544369-software-engineer-network-systems",
+      "firstJobbyUrl": "https://firstjobby.com/companies/aristanetworks/software-engineer-network-systems-arista-networks-35668f?utm_source=reddit",
+      "postedAt": "2026-12-06T19:55:21.977Z",
       "notable": 5
     },
     {
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/sonymusicentertainment/graphic-designer-southern-rose-sony-music-global-job-board-269ed2?utm_source=reddit",
       "postedAt": "2026-12-04T17:14:23.000Z",
       "notable": 3
-    },
-    {
-      "id": "e92d24fa-8b73-40b2-9fea-a645e384a404",
-      "title": "Electrical Design Engineer",
-      "company": "Heron Power",
-      "place": "United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$110.0K-$130.0K/yr",
-      "minYears": 2,
-      "season": null,
-      "applyUrl": "https://jobs.ashbyhq.com/heron-power/14a2ba4d-144b-4a3c-b3dc-f9eb4bac7631",
-      "firstJobbyUrl": "https://firstjobby.com/companies/heron-power/electrical-design-engineer-heron-power-9a2c6b?utm_source=reddit",
-      "postedAt": "2026-12-04T17:12:06.474Z",
-      "notable": 5
     }
   ],
   "fakeEntryLevel": {
