@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:42:46.210Z",
+  "generatedAt": "2026-12-07T03:53:22.216Z",
   "jobs": [
     {
       "id": "f18872b4-12dc-4adf-8931-4f837f1cf2c5",
@@ -855,6 +855,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/pierrefabreorwd3orexternalcareersite/logistics-and-supply-planner-pierre-fabre-87f08c?utm_source=reddit",
       "postedAt": "2026-12-07T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "7ea08de8-e641-4479-afa7-4aace815ef41",
+      "title": "Business Analyst",
+      "company": "Rentokil Initial",
+      "place": "Hong Kong",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/024849CEC6",
+      "firstJobbyUrl": "https://firstjobby.com/companies/rentokil-initial/business-analyst-rentokil-initial-fa384b?utm_source=reddit",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "7e0a10c2-dedc-4caf-ad2d-9c8abde020c9",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/moo/people-coordinator-moo-e60e0f?utm_source=reddit",
       "postedAt": "2026-12-04T18:43:45.329Z",
       "notable": 1
-    },
-    {
-      "id": "55a219ff-f74b-4ad8-a75a-68a237a96aae",
-      "title": "Process Engineer (Entry-Level)",
-      "company": "RR Donnelley",
-      "place": "Houston, United States",
-      "category": "Engineering",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$64.0K-$98.4K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/RRDonnelley/744000165311089",
-      "firstJobbyUrl": "https://firstjobby.com/companies/rrdonnelley/process-engineer-entry-level-rr-donnelley-960433?utm_source=reddit",
-      "postedAt": "2026-12-04T18:43:04.765Z",
-      "notable": 4
     }
   ],
   "fakeEntryLevel": {
