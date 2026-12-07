@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-07T06:31:56.197Z",
+  "generatedAt": "2026-12-07T06:37:23.416Z",
   "jobs": [
+    {
+      "id": "7f80385e-cdbb-44e5-8a0f-199429136000",
+      "title": "Business Development Representative -Northeast (NY/NJ/MA/PA)",
+      "company": "Integrated Specialty Coverages, LLC",
+      "place": "Remote from United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://job-boards.greenhouse.io/isccareers/jobs/4761167005",
+      "firstJobbyUrl": "https://firstjobby.com/companies/isccareers/business-development-representative-northeast-nynjmapa-integrated-specialty-cove-9e4cde?utm_source=reddit",
+      "postedAt": "2026-12-07T05:57:15.000Z",
+      "notable": 3
+    },
     {
       "id": "a8d25bee-1d30-488b-92a1-bdb638b636aa",
       "title": "Field Operations Coordinator",
@@ -2276,10 +2295,10 @@
       "pay": "A$15.9K/yr",
       "minYears": null,
       "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Epworth/744000165546949-identity-and-access-analyst",
+      "applyUrl": "https://jobs.smartrecruiters.com/Epworth/744000165546949",
       "firstJobbyUrl": "https://firstjobby.com/companies/epworth/identity-and-access-analyst-epworth-0e1fd0?utm_source=reddit",
       "postedAt": "2026-12-06T23:09:39.486Z",
-      "notable": 5
+      "notable": 3
     },
     {
       "id": "3395d36d-22e7-48c8-b744-6669a665e1f6",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000165318779",
       "firstJobbyUrl": "https://firstjobby.com/companies/northwesternmedicine/security-operations-center-operator-i-full-time-evenings-northwestern-memorial-h-ada220?utm_source=reddit",
       "postedAt": "2026-12-04T19:48:02.978Z",
-      "notable": 3
-    },
-    {
-      "id": "69872272-5b6c-440b-943f-1f7cbf6de98e",
-      "title": "Purchase Requests & Funds Control Analyst",
-      "company": "Significance, Inc.",
-      "place": "Alexandria, United States",
-      "category": "Data",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$95.0K-$125.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.lever.co/significanceinc/2c761e99-1dbc-4f55-b506-82d3dac0a32c",
-      "firstJobbyUrl": "https://firstjobby.com/companies/significanceinc/purchase-requests-and-funds-control-analyst-significance-inc-f5dc43?utm_source=reddit",
-      "postedAt": "2026-12-04T19:46:20.852Z",
       "notable": 3
     }
   ],
