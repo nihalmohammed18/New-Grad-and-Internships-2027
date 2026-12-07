@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:52:57.664Z",
+  "generatedAt": "2026-12-07T07:00:46.510Z",
   "jobs": [
     {
       "id": "f7c2bc1d-d03e-4f80-8c2d-9566e5542ea4",
@@ -76,6 +76,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/boschgroup/internship-in-project-purchasing-engineer-bosch-group-70d067?utm_source=reddit",
       "postedAt": "2026-12-07T06:26:37.716Z",
       "notable": 3
+    },
+    {
+      "id": "7999b4ef-65f6-41bb-8133-b755939e3b7c",
+      "title": "SMB Account Executive",
+      "company": "Fieldguide",
+      "place": "Salt Lake City, United States",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": "$75.0K-$85.0K/yr",
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://jobs.ashbyhq.com/fieldguide/3c1ea33b-a901-44c1-8176-a7a48b90d2de",
+      "firstJobbyUrl": "https://firstjobby.com/companies/fieldguide/smb-account-executive-fieldguide-abb07c?utm_source=reddit",
+      "postedAt": "2026-12-07T06:03:15.290Z",
+      "notable": 5
     },
     {
       "id": "7f80385e-cdbb-44e5-8a0f-199429136000",
@@ -1311,6 +1330,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/procurement-operations-new-associate-accenture-470909?utm_source=reddit",
       "postedAt": "2026-12-07T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "90934220-7ed9-47be-baa1-cf5bfe5427ad",
+      "title": "Mechanical QC Engineer",
+      "company": "Astrome Technologies",
+      "place": "Bengaluru, India",
+      "category": "Engineering",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "Other",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": 1,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/64C7F4F636",
+      "firstJobbyUrl": "https://firstjobby.com/companies/astrome-technologies/mechanical-qc-engineer-astrome-technologies-97fa35?utm_source=reddit",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "notable": 1
     },
     {
       "id": "90353322-b18a-4ff6-8977-f54026fbe76f",
@@ -9462,44 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/rubrik/smb-account-executive-rubrik-job-board-ebc640?utm_source=reddit",
       "postedAt": "2026-12-04T20:05:44.000Z",
       "notable": 2
-    },
-    {
-      "id": "04952d33-d1c5-4032-9cdc-01d0369bbfd5",
-      "title": "Graduate Research & Data Analyst Intern",
-      "company": "USAFacts",
-      "place": "Bellevue, United States",
-      "category": "Data",
-      "jobType": "internship",
-      "type": "Intern",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$33/hr",
-      "minYears": null,
-      "season": "Summer 2027",
-      "applyUrl": "https://job-boards.greenhouse.io/usafacts/jobs/4532708009",
-      "firstJobbyUrl": "https://firstjobby.com/companies/usafacts/graduate-research-and-data-analyst-intern-usafacts-785182?utm_source=reddit",
-      "postedAt": "2026-12-04T20:02:35.000Z",
-      "notable": 5
-    },
-    {
-      "id": "80f870da-eec6-48f6-985f-601f8abbc6d5",
-      "title": "Leave & Accommodation Operations Specialist",
-      "company": "Eurofins",
-      "place": "Lancaster, United States",
-      "category": "Operations",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": 1,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/Eurofins/744000165320274",
-      "firstJobbyUrl": "https://firstjobby.com/companies/eurofins/leave-and-accommodation-operations-specialist-eurofins-274647?utm_source=reddit",
-      "postedAt": "2026-12-04T20:02:03.605Z",
-      "notable": 3
     }
   ],
   "fakeEntryLevel": {
