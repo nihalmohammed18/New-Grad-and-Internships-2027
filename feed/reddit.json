@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T07:31:58.774Z",
+  "generatedAt": "2026-12-07T07:35:28.642Z",
   "jobs": [
     {
       "id": "f7c2bc1d-d03e-4f80-8c2d-9566e5542ea4",
@@ -1805,6 +1805,25 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/accentureorwd103oraccenturecareers/banking-operations-associate-accenture-0e0720?utm_source=reddit",
       "postedAt": "2026-12-07T00:00:00.000Z",
       "notable": 2
+    },
+    {
+      "id": "6c00bd0f-ee9f-4324-894a-c2a09bce9388",
+      "title": "Sales Development Representative - Tech Sales",
+      "company": "Huzzle",
+      "place": "Remote",
+      "category": "Sales",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "EU",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://apply.workable.com/j/18DE4CD02B",
+      "firstJobbyUrl": "https://firstjobby.com/companies/huzzle/sales-development-representative-tech-sales-huzzle-85c9c6?utm_source=reddit",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "notable": 3
     },
     {
       "id": "6bf11bcd-dd0f-405c-a1b8-947d640c747b",
@@ -9481,25 +9500,6 @@
       "firstJobbyUrl": "https://firstjobby.com/companies/hadrian-automation/cnc-applications-engineer-hadrian-automation-d18d2d?utm_source=reddit",
       "postedAt": "2026-12-04T20:33:03.331Z",
       "notable": 4
-    },
-    {
-      "id": "7b52296c-8ee0-41ac-bbc0-d12d99f086c0",
-      "title": "Business Development Analyst",
-      "company": "Virtu Financial",
-      "place": "Austin, United States",
-      "category": "Sales",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": null,
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://job-boards.greenhouse.io/virtu/jobs/8920557002",
-      "firstJobbyUrl": "https://firstjobby.com/companies/virtu/business-development-analyst-virtu-financial-ae7126?utm_source=reddit",
-      "postedAt": "2026-12-04T20:31:57.000Z",
-      "notable": 1
     }
   ],
   "fakeEntryLevel": {
