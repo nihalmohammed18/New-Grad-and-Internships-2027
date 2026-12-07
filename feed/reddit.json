@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:08:59.160Z",
+  "generatedAt": "2026-12-07T00:10:11.087Z",
   "jobs": [
     {
       "id": "fb754ae0-b838-4cae-bcb8-8b4022dc9291",
@@ -1784,6 +1784,25 @@
       "season": null,
       "applyUrl": "https://unhcr.wd3.myworkdayjobs.com/FormerStaff/job/Tripoli-Libya/Assistant-Communications-Officer_JR2670048",
       "firstJobbyUrl": "https://firstjobby.com/companies/unhcrorwd3orformerstaff/assistant-communications-officer-unhcr-5185fe?utm_source=reddit",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "notable": 2
+    },
+    {
+      "id": "7c7500ee-184d-4044-b615-f86e57b68571",
+      "title": "Equipment Logistics Technician I and II",
+      "company": "Cleveland Clinic",
+      "place": "Medina, United States",
+      "category": "Operations",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Medina-Hospital/Equipment-Logistics-Technician-I-and-II_337549",
+      "firstJobbyUrl": "https://firstjobby.com/companies/ccforwd1orclevelandcliniccareers/equipment-logistics-technician-i-and-ii-cleveland-clinic-efac51?utm_source=reddit",
       "postedAt": "2026-12-06T00:00:00.000Z",
       "notable": 2
     },
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/arco/jobs/4534578009",
       "firstJobbyUrl": "https://firstjobby.com/companies/arco/forward-deployed-ai-engineer-arco-companies-5a7a07?utm_source=reddit",
       "postedAt": "2026-12-04T17:09:02.000Z",
-      "notable": 5
-    },
-    {
-      "id": "36091c17-1325-4dfb-8fe3-239fd00921bc",
-      "title": "HVAC System Integrator and Coordinator",
-      "company": "EDF UK",
-      "place": "Bristol, United Kingdom",
-      "category": "Operations",
-      "jobType": "part-time",
-      "type": "Entry",
-      "region": "EU",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "£56.0K/yr",
-      "minYears": null,
-      "season": null,
-      "applyUrl": "https://jobs.smartrecruiters.com/EDF-UK/744000165297231",
-      "firstJobbyUrl": "https://firstjobby.com/companies/edf-uk/hvac-system-integrator-and-coordinator-edf-uk-16dbeb?utm_source=reddit",
-      "postedAt": "2026-12-04T17:08:32.564Z",
       "notable": 5
     }
   ],
