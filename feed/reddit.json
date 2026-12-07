@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-07T07:43:04.585Z",
+  "generatedAt": "2026-12-07T07:49:11.490Z",
   "jobs": [
+    {
+      "id": "b76c38aa-33fb-429c-b567-fb25a8e1e2bc",
+      "title": "BI Analyst",
+      "company": "Zelh",
+      "place": "Remote from United States",
+      "category": "Data",
+      "jobType": "full-time",
+      "type": "Entry",
+      "region": "US",
+      "visa": null,
+      "citizenship": "none",
+      "pay": null,
+      "minYears": null,
+      "season": null,
+      "applyUrl": "https://zelh.recruitee.com/o/bi-analyst",
+      "firstJobbyUrl": "https://firstjobby.com/companies/zelh/bi-analyst-zelh-4336cd?utm_source=reddit",
+      "postedAt": "2026-12-07T07:32:05.000Z",
+      "notable": 2
+    },
     {
       "id": "72f27624-9915-4486-ac53-be02af6776a2",
       "title": "Trade Analyst (International Trade, Customs Administration, Logistic Experience)",
@@ -9480,25 +9499,6 @@
       "applyUrl": "https://job-boards.greenhouse.io/certifiedgroup/jobs/4535162009",
       "firstJobbyUrl": "https://firstjobby.com/companies/certifiedgroup/lab-analyst-3rd-shift-certified-group-dda1d2?utm_source=reddit",
       "postedAt": "2026-12-04T20:46:00.000Z",
-      "notable": 5
-    },
-    {
-      "id": "7072cc72-c2bb-4972-9fe0-e1949bb64ea0",
-      "title": "Associate Project Manager - Transmission & Distribution- Michels Power, Inc.",
-      "company": "Michels Corporation",
-      "place": "Denver, United States",
-      "category": "Product",
-      "jobType": "full-time",
-      "type": "Entry",
-      "region": "US",
-      "visa": null,
-      "citizenship": "none",
-      "pay": "$87.0K-$113.0K/yr",
-      "minYears": 0,
-      "season": null,
-      "applyUrl": "https://job-boards.eu.greenhouse.io/michelscorporation/jobs/5059512101",
-      "firstJobbyUrl": "https://firstjobby.com/companies/michelscorporation/associate-project-manager-transmission-and-distribution-michels-power-inc-michel-5ff495?utm_source=reddit",
-      "postedAt": "2026-12-04T20:45:08.000Z",
       "notable": 5
     }
   ],
