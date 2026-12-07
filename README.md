@@ -1,4 +1,4 @@
-<!-- updated 2026-12-06 -->
+<!-- updated 2026-12-07 -->
 # New grad jobs and internships 2027: US, Canada and Europe (updated daily)
 
 Entry-level jobs and internships in every field (software, data, business, finance, marketing, design and more),
@@ -7,17 +7,23 @@ level" are filtered out, and the Visa column shows what the posting says about s
 company career pages by [FirstJobby](https://firstjobby.com/?utm_source=github), where you can filter by country, pay and visa,
 or get new matches by email.
 
-- [Internships: United States](#internships-united-states) (1,745)
-- [Internships: Canada](#internships-canada) (113)
-- [Internships: Europe](#internships-europe) (1,210)
-- [New grad and entry-level jobs: United States](#new-grad-and-entry-level-jobs-united-states) (10,740)
-- [New grad and entry-level jobs: Canada](#new-grad-and-entry-level-jobs-canada) (862)
-- [New grad and entry-level jobs: Europe](#new-grad-and-entry-level-jobs-europe) (5,873)
+- [Internships: United States](#internships-united-states) (1,698)
+- [Internships: Canada](#internships-canada) (111)
+- [Internships: Europe](#internships-europe) (1,186)
+- [New grad and entry-level jobs: United States](#new-grad-and-entry-level-jobs-united-states) (10,545)
+- [New grad and entry-level jobs: Canada](#new-grad-and-entry-level-jobs-canada) (845)
+- [New grad and entry-level jobs: Europe](#new-grad-and-entry-level-jobs-europe) (5,736)
 
 ## Internships: United States
 
 | Company | Role | Field | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Clera** | [Strategic Operations Intern](https://firstjobby.com/companies/clera/strategic-operations-intern-clera-bdf527?utm_source=github) | Operations | New York |  |  | Dec 6 |
+| **Clera** | [Operations Intern](https://firstjobby.com/companies/clera/operations-intern-clera-ff6ae5?utm_source=github) | Operations | Salt Lake City, Lehi | $20-$25/hr | ❌ No | Dec 6 |
+| **Rockwell Automation** | [Co-op, Embedded Software Engineer (Jun - Dec 2027)](https://firstjobby.com/companies/rockwellautomationorwd1orexternalrockwellautomation/co-op-embedded-software-engineer-jun-dec-2027-rockwell-automation-9eda02?utm_source=github) | Engineering | Mayfield Heights | $22-$32/hr | ❌ No | Dec 6 |
+| **Intel** | [GPU Compiler Engineering Intern](https://firstjobby.com/companies/intelorwd1orexternal/gpu-compiler-engineering-intern-intel-25b65f?utm_source=github) | Engineering | Hillsboro, Folsom | $111.1K-$111.1K/yr |  | Dec 6 |
+| **Accenture** | [Microsoft Dynamics CRM Tester 6574867](https://firstjobby.com/companies/accentureorwd103oraccenturecareers/microsoft-dynamics-crm-tester-6574867-accenture-b6d3fd?utm_source=github) | Engineering | New York, Milwaukee, Dallas +40 | $54-$57/hr | ❌ No | Dec 6 |
+| **Clera** | [Product Engineer Intern, Mobile](https://firstjobby.com/companies/clera/product-engineer-intern-mobile-clera-ab3256?utm_source=github) | Engineering | United States | $4.0K-$8.0K/mo |  | Dec 5 |
 | **City of New York** | [QA College Aide](https://firstjobby.com/companies/cityofnewyork/qa-college-aide-city-of-new-york-5115db?utm_source=github) | Engineering | New York City |  |  | Dec 5 |
 | **City of New York** | [DESIGN ENGINEER INTERN](https://firstjobby.com/companies/cityofnewyork/design-engineer-intern-city-of-new-york-541326?utm_source=github) | Engineering | United States, Queens |  |  | Dec 5 |
 | **Seven Research** | [Machine Learning Engineer - Summer Intern](https://firstjobby.com/companies/sevenresearch/machine-learning-engineer-summer-intern-seven-research-9bbfc4?utm_source=github) | Data | New York | $200.0K-$300.0K/yr |  | Dec 5 |
@@ -102,7 +108,6 @@ or get new matches by email.
 | **Son** | [Roadway Design Engineering Intern](https://firstjobby.com/companies/sonorwd108ornebraskastatecareers/roadway-design-engineering-intern-son-bf589a?utm_source=github) | Engineering | Lincoln | $19/hr |  | Dec 4 |
 | **Marmon Holdings** | [ACS Engineering Intern](https://firstjobby.com/companies/marmonorwd501ormarmoncareers/acs-engineering-intern-marmon-holdings-a1d124?utm_source=github) | Engineering | Amherst |  |  | Dec 4 |
 | **iHeartMedia** | [B2B Marketing Operations Intern](https://firstjobby.com/companies/iheartmediaorwd5orexternalihm/b2b-marketing-operations-intern-iheartmedia-d8093f?utm_source=github) | Marketing | New York | $17/hr |  | Dec 4 |
-| **Parsons** | [Computer Engineering - Intern (Spring 2027)](https://firstjobby.com/companies/parsonsorwd5orsearch/computer-engineering-intern-spring-2027-parsons-e89ce3?utm_source=github) | Engineering | Remote from United States | $23-$40/hr |  | Dec 4 |
 | **Trane Technologies** | [2027 Information Technology Intern](https://firstjobby.com/companies/tranetechnologiesorwd12ortranetechnologiescareers/2027-information-technology-intern-trane-technologies-7bfa26?utm_source=github) | Engineering | Davidson, Minneapolis, La Crosse |  | ❌ No | Dec 4 |
 | **Marmon Holdings** | [Quality Operations Intern](https://firstjobby.com/companies/marmonorwd501ormarmoncareers/quality-operations-intern-marmon-holdings-4adf32?utm_source=github) | Operations | East Granby | $23-$27/hr |  | Dec 4 |
 | **Bankatfirst** | [Intern, Information Security](https://firstjobby.com/companies/bankatfirstorwd1orffb/intern-information-security-bankatfirst-798fe8?utm_source=github) | Engineering | Cincinnati |  |  | Dec 4 |
@@ -163,11 +168,6 @@ or get new matches by email.
 | **Marvell** | [Hardware & Design Verification Intern, BS - Summer 2027](https://firstjobby.com/companies/marvellorwd1ormarvellcareers/hardware-and-design-verification-intern-bs-summer-2027-marvell-6cb0e2?utm_source=github) | Design | Santa Clara | $28-$56/hr |  | Dec 3 |
 | **Northrop Grumman** | [2027 Network Automation Intern](https://firstjobby.com/companies/ngcorwd1ornorthropgrummanexternalsite/2027-network-automation-intern-northrop-grumman-3ea4cb?utm_source=github) | Engineering | Redondo Beach, El Segundo, San Diego |  |  | Dec 3 |
 | **Moog** | [Intern, Electrical Engineering - FPGA Design](https://firstjobby.com/companies/moogorwd5ormoogexternalcareersite/intern-electrical-engineering-fpga-design-moog-55472a?utm_source=github) | Engineering | Buffalo, East Aurora |  |  | Dec 3 |
-| **C.H. Robinson** | [Intern – Account Manager Starting Summer 2027](https://firstjobby.com/companies/chrobinsonorwd5orchrobinson/intern-account-manager-starting-summer-2027-ch-robinson-a8f9b5?utm_source=github) | Sales | Nashville | $15-$30/hr |  | Dec 3 |
-| **Genentech** | [2027 Summer Intern - Systems Biology / AI for Biology Translation (AIBT)](https://firstjobby.com/companies/rocheorwd3orrog-a2o-gene/2027-summer-intern-systems-biology-or-ai-for-biology-translation-aibt-genentech-6423bd?utm_source=github) | Data | South San Francisco | $52/hr |  | Dec 3 |
-| **Hewlett Packard Enterprise** | [HPE Labs Research Associate Intern](https://firstjobby.com/companies/hpeorwd5orjobsathpe/hpe-labs-research-associate-intern-hewlett-packard-enterprise-019073?utm_source=github) | Research | Milpitas | $90.0K-$193.8K/yr |  | Dec 3 |
-| **Zebra** | [2027 Summer Internship (US) - Electrical Engineer](https://firstjobby.com/companies/zebraorwd501orzebracareers/2027-summer-internship-us-electrical-engineer-zebra-5799b8?utm_source=github) | Engineering | Holtsville | $30-$33/hr |  | Dec 3 |
-| **Valeo** | [Valeo Production Systems Engineering Intern/Trainee](https://firstjobby.com/companies/valeoorwd3orvaleojobs/valeo-production-systems-engineering-interntrainee-valeo-594b8f?utm_source=github) | Engineering | Greensburg |  |  | Dec 3 |
 
 ## Internships: Canada
 
@@ -284,13 +284,14 @@ or get new matches by email.
 | **Altera** | [FPGA Design Verification Intern](https://firstjobby.com/companies/alteraorwd1oraltera/fpga-design-verification-intern-altera-ee8941?utm_source=github) | Design | Toronto | CA$95.0K-CA$100.0K/yr |  | Nov 9 |
 | **Varian** | [Embedded Software Developer Co-Op](https://firstjobby.com/companies/onehealthineersorwd3orshsjb/embedded-software-developer-co-op-varian-9c2219?utm_source=github) | Engineering | Ottawa | $20-$32/hr |  | Nov 9 |
 | **Magna** | [Engineering Co-Op Student](https://firstjobby.com/companies/magnaorwd3ormagna/engineering-co-op-student-magna-54278f?utm_source=github) | Engineering | Woodbridge | $25/hr |  | Nov 9 |
-| **Brave** | [Software Engineering Intern - Waterloo University - Winter Session](https://firstjobby.com/companies/brave/software-engineering-intern-waterloo-university-winter-session-brave-c501be?utm_source=github) | Engineering | Remote, Canada | $6.0K/mo |  | Nov 6 |
-| **Forum Ventures** | [Founder, AI Insurance](https://firstjobby.com/companies/forum-ventures/founder-ai-insurance-forum-ventures-a64813?utm_source=github) | Data | Remote, United States, Canada |  |  | Nov 6 |
 
 ## Internships: Europe
 
 | Company | Role | Field | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Matt Sleeps** | [AI & Automation Stagiair - februari - juni '27](https://firstjobby.com/companies/matt/ai-and-automation-stagiair-februari-juni-27-matt-sleeps-63b3ed?utm_source=github) | Data | Amsterdam, Netherlands | €500/mo |  | Dec 6 |
+| **Keyrock** | [DeFi Quant Research Intern (Digital Assets Market Making) - Brussels](https://firstjobby.com/companies/keyrock/defi-quant-research-intern-digital-assets-market-making-brussels-keyrock-112eac?utm_source=github) | Research | Brussels, Belgium, London, United Kingdom |  |  | Dec 6 |
+| **Clera** | [Italian Sales Intern](https://firstjobby.com/companies/clera/italian-sales-intern-clera-baf0e7?utm_source=github) | Sales | Germany, Berlin, Germany, Hamburg, Germany | €24.0K-€26.0K/yr | ❌ No | Dec 5 |
 | **NielsenIQ** | [NIQ Early Career Program: Internship – Intern Analyst CS](https://firstjobby.com/companies/nielseniq/niq-early-career-program-internship-intern-analyst-cs-nielseniq-710898?utm_source=github) | Data | Milano, Italy |  |  | Dec 4 |
 | **Salomon** | [INTERNSHIP - Junior Nordic Marketing Coordinator M/F/X](https://firstjobby.com/companies/salomon/internship-junior-nordic-marketing-coordinator-mfx-salomon-36d585?utm_source=github) | Marketing | Annecy, France | €700-€950/mo |  | Dec 4 |
 | **Salomon** | [STAGE - Wintersports Content Marketing M/F/X](https://firstjobby.com/companies/salomon/stage-wintersports-content-marketing-mfx-salomon-2a38a8?utm_source=github) | Marketing | Annecy, France | €700-€1.2K/mo |  | Dec 4 |
@@ -416,7 +417,6 @@ or get new matches by email.
 | **Mmc** | [Insurance Administration & Operations Internship](https://firstjobby.com/companies/mmcorwd1ormmc/insurance-administration-and-operations-internship-mmc-b10fd1?utm_source=github) | Operations | Milan, Italy |  |  | Dec 3 |
 | **Sanofi** | [stage 5 mois data sciences statistiques](https://firstjobby.com/companies/sanofiorwd3orsanoficareers/stage-5-mois-data-sciences-statistiques-sanofi-302eb4?utm_source=github) | Data | France |  |  | Dec 3 |
 | **Fortrea** | [Cloud & Hosting Engineering Intern](https://firstjobby.com/companies/fortreaorwd1orfortrea/cloud-and-hosting-engineering-intern-fortrea-3109ad?utm_source=github) | Engineering | Warsaw, Poland |  |  | Dec 3 |
-| **Abbott** | [Internship Supply Chain](https://firstjobby.com/companies/abbottorwd5orabbottcareers/internship-supply-chain-abbott-7c042a?utm_source=github) | Operations | Clonmel, Ireland |  |  | Dec 3 |
 | **Levi Strauss & Co.** | [Wholesale Trading Analyst Intern](https://firstjobby.com/companies/levistraussandcoorwd5orexternal/wholesale-trading-analyst-intern-levi-strauss-and-co-479370?utm_source=github) | Data | Milan, Italy | €847/mo |  | Dec 3 |
 | **Pernodricard** | [Praktikant:in (m/w/d) Commercial Strategy & Development](https://firstjobby.com/companies/pernodricardorwd3orpernod-ricard/praktikantin-mwd-commercial-strategy-and-development-pernodricard-b0bbd6?utm_source=github) | Operations | Köln, Germany |  |  | Dec 3 |
 | **Alcon** | [Student*in /m/w/d) für ein mehrmonatiges Praxissemester/Pflichtpraktikum im Bereich Supply Chain Management (Primary Transportation)](https://firstjobby.com/companies/alconorwd5orcareersalcon/studentin-mwd-fur-ein-mehrmonatiges-praxissemesterpflichtpraktikum-im-bereich-su-3c9d03?utm_source=github) | Operations | Germany |  |  | Dec 3 |
@@ -439,13 +439,35 @@ or get new matches by email.
 | **Bosch Group** | [Praktikum im Bereich UI/UX - Design](https://firstjobby.com/companies/boschgroup/praktikum-im-bereich-uiux-design-bosch-group-023a6d?utm_source=github) | Design | München, Germany |  |  | Dec 2 |
 | **De Brauw Blackstone Westbroek** | [Werkstudent - Data, Privacy & Platform Enforcement](https://firstjobby.com/companies/debrauwblackstonewestbroek1/werkstudent-data-privacy-and-platform-enforcement-de-brauw-blackstone-westbroek-4910b9?utm_source=github) | Data | Amsterdam, Netherlands |  |  | Dec 2 |
 | **Wavestone** | [EU Account – Business Development Intern (End study internship - 6 months)](https://firstjobby.com/companies/wavestone1/eu-account-business-development-intern-end-study-internship-6-months-wavestone-0f64ed?utm_source=github) | Sales | Leudelange, Luxembourg, Esch-sur-Alzette, Luxembourg |  |  | Dec 2 |
-| **Delta Electronics** | [Inside Sales Representative - Industrial Automation](https://firstjobby.com/companies/deltaelectronics/inside-sales-representative-industrial-automation-delta-electronics-99e436?utm_source=github) | Sales | Helmond, Netherlands |  |  | Dec 2 |
-| **Bosch Group** | [Pflichtpraktikum im werblichen Marketing](https://firstjobby.com/companies/boschgroup/pflichtpraktikum-im-werblichen-marketing-bosch-group-8ff1f2?utm_source=github) | Marketing | Schweinfurt, Germany |  |  | Dec 2 |
 
 ## New grad and entry-level jobs: United States
 
 | Company | Role | Field | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Clera** | [Sales Development Representative](https://firstjobby.com/companies/clera/sales-development-representative-clera-0cae47?utm_source=github) | Sales | San Francisco |  | ❌ No | Dec 6 |
+| **Clera** | [Founding Product Designer](https://firstjobby.com/companies/clera/founding-product-designer-clera-393a6f?utm_source=github) | Design | San Francisco | $150.0K-$250.0K/yr | ✅ Sponsors | Dec 6 |
+| **Clera** | [Operations Associate](https://firstjobby.com/companies/clera/operations-associate-clera-4697ad?utm_source=github) | Operations | Salt Lake City | $55.0K-$65.0K/yr |  | Dec 6 |
+| **Clera** | [Automation Engineer, Dealership Integrations](https://firstjobby.com/companies/clera/automation-engineer-dealership-integrations-clera-af1a0d?utm_source=github) | Engineering | San Francisco |  |  | Dec 6 |
+| **Clera** | [Research Engineer, AI Evals](https://firstjobby.com/companies/clera/research-engineer-ai-evals-clera-e71cbd?utm_source=github) | Research | Palo Alto | $180.0K-$350.0K/yr | ✅ Sponsors | Dec 6 |
+| **HealthVerity** | [Security Analyst](https://firstjobby.com/companies/healthverity/security-analyst-healthverity-86f852?utm_source=github) | Engineering | Philadelphia | $80.0K-$115.0K/yr |  | Dec 6 |
+| **Capri** | [Analyst, ESG & Supply Chain Compliance](https://firstjobby.com/companies/capriorwd1ormichaelkors/analyst-esg-and-supply-chain-compliance-capri-06c188?utm_source=github) | Data | United States | $80.0K-$85.0K/yr |  | Dec 6 |
+| **Amentum** | [Spacesuit Project Engineer](https://firstjobby.com/companies/paeorwd1oramentumcareers/spacesuit-project-engineer-amentum-fe6668?utm_source=github) | Engineering | Houston |  |  | Dec 6 |
+| **GlobalFoundries** | [Design Application Engineer (2027 New College Grad)](https://firstjobby.com/companies/globalfoundriesorwd1orexternal/design-application-engineer-2027-new-college-grad-globalfoundries-c2e864?utm_source=github) | Engineering | Santa Clara | $84.0K-$138.0K/yr |  | Dec 6 |
+| **Accenture** | [Microsoft Dynamics 365 CRM Engineer 6643683 (Hybrid - Columbus, OH)](https://firstjobby.com/companies/accentureorwd103oraccenturecareers/microsoft-dynamics-365-crm-engineer-6643683-hybrid-columbus-oh-accenture-c9c97a?utm_source=github) | Engineering | Columbus | $42-$45/hr | ❌ No | Dec 6 |
+| **University of Wisconsin-Madison** | [Blocking & Logistics Coordinator](https://firstjobby.com/companies/wisconsinorwd1oruwmadison/blocking-and-logistics-coordinator-university-of-wisconsin-madison-8bf28d?utm_source=github) | Operations | Madison | $24/hr | ❌ No | Dec 6 |
+| **Clera** | [Developer Relations](https://firstjobby.com/companies/clera/developer-relations-clera-d980af?utm_source=github) | Engineering | Palo Alto | $60.0K-$100.0K/yr | ❌ No | Dec 5 |
+| **Clera** | [Business Development Representative](https://firstjobby.com/companies/clera/business-development-representative-clera-127188?utm_source=github) | Sales | San Francisco | $70.0K-$80.0K/yr |  | Dec 5 |
+| **Clera** | [Founding Engineer](https://firstjobby.com/companies/clera/founding-engineer-clera-65d742?utm_source=github) | Engineering | San Francisco, New York | $150.0K-$250.0K/yr | ❌ No | Dec 5 |
+| **Clera** | [Founding Engineer, AI Platform](https://firstjobby.com/companies/clera/founding-engineer-ai-platform-clera-9e909b?utm_source=github) | Engineering | San Francisco | $130.0K-$170.0K/yr | ✅ Sponsors | Dec 5 |
+| **Clera** | [Talent AI Operator](https://firstjobby.com/companies/clera/talent-ai-operator-clera-7d5918?utm_source=github) | Data | San Francisco |  | ✅ Sponsors | Dec 5 |
+| **Clera** | [Performance Marketer, Paid Growth (Consumer Apps)](https://firstjobby.com/companies/clera/performance-marketer-paid-growth-consumer-apps-clera-63c943?utm_source=github) | Marketing | Palo Alto |  |  | Dec 5 |
+| **Clera** | [Mid-Level Product Engineer](https://firstjobby.com/companies/clera/mid-level-product-engineer-clera-1e6986?utm_source=github) | Engineering | San Francisco | $150.0K-$300.0K/yr | ❌ No | Dec 5 |
+| **Clera** | [Founding Sales Representative](https://firstjobby.com/companies/clera/founding-sales-representative-clera-644ead?utm_source=github) | Sales | Remote from United States | $60.0K-$70.0K/yr | ❌ No | Dec 5 |
+| **Clera** | [Software Engineer, Video Pipeline](https://firstjobby.com/companies/clera/software-engineer-video-pipeline-clera-e58a2f?utm_source=github) | Engineering | San Francisco | $225.0K-$330.0K/yr | ✅ Sponsors | Dec 5 |
+| **Clera** | [Founding Account Executive](https://firstjobby.com/companies/clera/founding-account-executive-clera-ae9653?utm_source=github) | Sales | San Francisco | $80.0K-$100.0K/yr | ❌ No | Dec 5 |
+| **Clera** | [Technical Designer, Children's Sportswear](https://firstjobby.com/companies/clera/technical-designer-childrens-sportswear-clera-70cb7c?utm_source=github) | Design | New York | $70.0K-$85.0K/yr |  | Dec 5 |
+| **Clera** | [Sales Representative](https://firstjobby.com/companies/clera/sales-representative-clera-3bd3bc?utm_source=github) | Sales | Remote from LATAM | $48.0K-$60.0K/yr | ❌ No | Dec 5 |
+| **SpaceX** | [Data Center Hardware Technician](https://firstjobby.com/companies/spacex/data-center-hardware-technician-spacex-8815b3?utm_source=github) | Data | United States |  |  | Dec 5 |
 | **SpaceX** | [Automation & Controls Engineer, Starship Launch Pad](https://firstjobby.com/companies/spacex/automation-and-controls-engineer-starship-launch-pad-spacex-e57e4f?utm_source=github) | Engineering | Cape Canaveral |  |  | Dec 5 |
 | **CesiumAstro** | [Test Engineer](https://firstjobby.com/companies/cesiumastro/test-engineer-cesiumastro-f442aa?utm_source=github) | Engineering | Redondo Beach |  |  | Dec 5 |
 | **City of New York** | [Analyst - Capital Coordination and DDC](https://firstjobby.com/companies/cityofnewyork/analyst-capital-coordination-and-ddc-city-of-new-york-c71ea5?utm_source=github) | Data | New York | $60.8K/yr |  | Dec 5 |
@@ -488,10 +510,13 @@ or get new matches by email.
 | **AdventHealth** | [Intermediate Epic Revenue Cycle Utilization Management Analyst](https://firstjobby.com/companies/adventhealthorwd12orahexternalcareersite/intermediate-epic-revenue-cycle-utilization-management-analyst-adventhealth-94020e?utm_source=github) | Sales | Ormond Beach |  |  | Dec 5 |
 | **Bank of America** | [Media Monitoring & Intelligence Analyst II - Enterprise Media Monitoring](https://firstjobby.com/companies/ghrorwd1orlateral-us/media-monitoring-and-intelligence-analyst-ii-enterprise-media-monitoring-bank-of-595eea?utm_source=github) | Data | Charlotte, United States, Atlanta +4 | $106.1K-$142.9K/yr |  | Dec 5 |
 | **Invesco** | [Associate Quant Developer-Fixed Income (Downer Grove, IL)](https://firstjobby.com/companies/invescoorwd1orivz/associate-quant-developer-fixed-income-downer-grove-il-invesco-be8994?utm_source=github) | Engineering | Downers Grove | $125.0K-$138.5K/yr |  | Dec 5 |
+| **Florida Cancer Specialists & Research Institute** | [Laboratory Quality Assurance Analyst](https://firstjobby.com/companies/flcancerorwd1orflcancercareers/laboratory-quality-assurance-analyst-florida-cancer-specialists-and-research-ins-755102?utm_source=github) | Data | Fort Myers |  |  | Dec 5 |
+| **Thyssenkruppmaterialsna** | [Material Control Analyst - 1st Shift](https://firstjobby.com/companies/thyssenkruppmaterialsnaorwd12or1/material-control-analyst-1st-shift-thyssenkruppmaterialsna-ed09df?utm_source=github) | Data | Auburn |  |  | Dec 5 |
 | **Wells Fargo** | [Tele-Sales Specialist - Merchant Services](https://firstjobby.com/companies/wforwd1orwellsfargojobs/tele-sales-specialist-merchant-services-wells-fargo-81b250?utm_source=github) | Sales | Tempe |  | ❌ No | Dec 5 |
 | **BYU** | [FSY Program Assistant - Logistics](https://firstjobby.com/companies/byuorwd1orbyu-careers/fsy-program-assistant-logistics-byu-3dbff7?utm_source=github) | Operations | Provo | $43.5K-$56.5K/yr |  | Dec 5 |
 | **Northrop Grumman** | [Systems Engineer - Project Engineering (Level 2 or Level 3)](https://firstjobby.com/companies/ngcorwd1ornorthropgrummanexternalsite/systems-engineer-project-engineering-level-2-or-level-3-northrop-grumman-ff0602?utm_source=github) | Engineering | Redondo Beach | $94.0K-$141.5K/yr |  | Dec 5 |
 | **Roche** | [Machine Learning Engineer II](https://firstjobby.com/companies/rocheorwd3orroche-ext/machine-learning-engineer-ii-roche-84d6fd?utm_source=github) | Data | Remote from United States | $110.0K-$210.0K/yr |  | Dec 5 |
+| **AdventHealth** | [Supply Chain Coordinator](https://firstjobby.com/companies/adventhealthorwd12orahexternalcareersite/supply-chain-coordinator-adventhealth-3bbdbf?utm_source=github) | Operations | Mansfield | $19-$31/hr |  | Dec 5 |
 | **Entegris** | [Engineer II, Manufacturing Engineering, Advanced Packaging](https://firstjobby.com/companies/entegrisorwd1orentegriscareers/engineer-ii-manufacturing-engineering-advanced-packaging-entegris-09f701?utm_source=github) | Engineering | Colorado Springs | $85.0K-$110.0K/yr |  | Dec 5 |
 | **Lowe's** | [Full Time - Sales Associate - Building Materials - Opening](https://firstjobby.com/companies/lowesorwd5orlwsexternalcs/full-time-sales-associate-building-materials-opening-lowes-b1e2f2?utm_source=github) | Sales | Kansas City, South Burlington, Mobile +26 |  |  | Dec 5 |
 | **City Wide Facility Solutions** | [B2B Sales Executive](https://firstjobby.com/companies/citywide/b2b-sales-executive-city-wide-facility-solutions-7b04b8?utm_source=github) | Sales | Waterloo, Ontario | $60.0K-$120.0K/yr |  | Dec 5 |
@@ -500,7 +525,7 @@ or get new matches by email.
 | **Wells Fargo** | [Merchant Call Center Sales Associate](https://firstjobby.com/companies/wforwd1orwellsfargojobs/merchant-call-center-sales-associate-wells-fargo-2dbe20?utm_source=github) | Sales | Tempe |  | ❌ No | Dec 5 |
 | **Vanderbilt Health** | [Pediatric Heart Transplant RN Coordinator](https://firstjobby.com/companies/vumcorwd1orvumccareers/pediatric-heart-transplant-rn-coordinator-vanderbilt-health-5a4b2d?utm_source=github) | Operations | Nashville |  |  | Dec 5 |
 | **Centene** | [Data Engineer II](https://firstjobby.com/companies/centeneorwd5orcenteneexternal/data-engineer-ii-centene-ffa6ca?utm_source=github) | Data | Remote, United States | $63.6K-$114.6K/yr | ❌ No | Dec 5 |
-| **Lowe's** | [Full Time - Sales Associate - Building Materials - Closing](https://firstjobby.com/companies/lowesorwd5orlwsexternalcs/full-time-sales-associate-building-materials-closing-lowes-fca5ba?utm_source=github) | Sales | Framingham, Eugene, Wichita Falls +31 |  |  | Dec 5 |
+| **Lowe's** | [Full Time - Sales Associate - Building Materials - Closing](https://firstjobby.com/companies/lowesorwd5orlwsexternalcs/full-time-sales-associate-building-materials-closing-lowes-fca5ba?utm_source=github) | Sales | Framingham, Eugene, Wichita Falls +29 |  |  | Dec 5 |
 | **International Rescue Committee** | [Operations Specialist](https://firstjobby.com/companies/theircorwd1orexternalcareers/operations-specialist-international-rescue-committee-8322c1?utm_source=github) | Operations | Denver | $24-$25/hr |  | Dec 5 |
 | **Lowe's** | [Full Time - Sales Associate - Outside Lawn & Garden - Day](https://firstjobby.com/companies/lowesorwd5orlwsexternalcs/full-time-sales-associate-outside-lawn-and-garden-day-lowes-a80755?utm_source=github) | Sales | Prince George, Fort Collins, Grand Rapids +19 |  |  | Dec 5 |
 | **Lowe's** | [Full Time - Sales Associate - Tools - Opening](https://firstjobby.com/companies/lowesorwd5orlwsexternalcs/full-time-sales-associate-tools-opening-lowes-273b3c?utm_source=github) | Sales | Gainesville, Abilene, Phoenix +6 |  |  | Dec 5 |
@@ -512,7 +537,7 @@ or get new matches by email.
 | **SpaceX** | [Mechanical Engineer (Starlink Components)](https://firstjobby.com/companies/spacex/mechanical-engineer-starlink-components-spacex-32d031?utm_source=github) | Engineering | Redmond | $100.0K-$135.0K/yr |  | Dec 4 |
 | **Base Power Company** | [Sales Strategy & Operations](https://firstjobby.com/companies/base-power/sales-strategy-and-operations-base-power-company-e62fdb?utm_source=github) | Sales | Austin |  |  | Dec 4 |
 | **QuinStreet** | [Sales Representative, Call Center](https://firstjobby.com/companies/quinstreet/sales-representative-call-center-quinstreet-9b6360?utm_source=github) | Sales | Orlando | $25/hr |  | Dec 4 |
-| **EquipmentShare** | [Rental Coordinator](https://firstjobby.com/companies/equipmentsharecom/rental-coordinator-equipmentshare-83ac2e?utm_source=github) | Operations | Houston, Newark, Wilmington +21 |  |  | Dec 4 |
+| **EquipmentShare** | [Rental Coordinator](https://firstjobby.com/companies/equipmentsharecom/rental-coordinator-equipmentshare-83ac2e?utm_source=github) | Operations | Houston, Newark, Wilmington +20 |  |  | Dec 4 |
 | **Pearce Services** | [Advanced Solar Field Service Technician (Operations and Maintenance)](https://firstjobby.com/companies/pearceservices/advanced-solar-field-service-technician-operations-and-maintenance-pearce-servic-4da5da?utm_source=github) | Operations | Pueblo, Mojave, Sumner +2 | $30-$42/hr |  | Dec 4 |
 | **Coalition, Inc.** | [Customer Success Associate](https://firstjobby.com/companies/coalition/customer-success-associate-coalition-inc-9746f5?utm_source=github) | Customer Support | Remote, Provo | $19-$24/hr |  | Dec 4 |
 | **Resultant** | [Sales Development Representative](https://firstjobby.com/companies/resultant/sales-development-representative-resultant-61d9ce?utm_source=github) | Sales | Indianapolis |  |  | Dec 4 |
@@ -537,7 +562,7 @@ or get new matches by email.
 | **Rithum LinkedIn Board** | [Partner Operations Specialist](https://firstjobby.com/companies/rithumliboard/partner-operations-specialist-rithum-linkedin-board-8d11c4?utm_source=github) | Operations | Remote from United States | $65.0K-$95.0K/yr |  | Dec 4 |
 | **Rithum** | [Partner Operations Specialist](https://firstjobby.com/companies/rithum/partner-operations-specialist-rithum-0bee8e?utm_source=github) | Operations | Remote from United States | $65.0K-$95.0K/yr |  | Dec 4 |
 | **Michael Bonsby HVAC, Plumbing & Electrical** | [Plumbing Sales Technician](https://firstjobby.com/companies/bonsbyhvacplumbing/plumbing-sales-technician-michael-bonsby-hvac-plumbing-and-electrical-49a905?utm_source=github) | Sales | Gaithersburg, Woodbridge, United States |  |  | Dec 4 |
-| **EquipmentShare** | [Territory Account Manager](https://firstjobby.com/companies/equipmentsharecom/territory-account-manager-equipmentshare-ad1c8d?utm_source=github) | Sales | Vernal, San Antonio, Hagerstown +27 | $24.0K/yr |  | Dec 4 |
+| **EquipmentShare** | [Territory Account Manager](https://firstjobby.com/companies/equipmentsharecom/territory-account-manager-equipmentshare-ad1c8d?utm_source=github) | Sales | Vernal, San Antonio, Hagerstown +25 | $24.0K/yr |  | Dec 4 |
 | **Barbaricum** | [Intelligence Operations Integrator- Horologium- Shreveport, LA](https://firstjobby.com/companies/barbaricum/intelligence-operations-integrator-horologium-shreveport-la-barbaricum-8ef7b8?utm_source=github) | Operations | Shreveport |  |  | Dec 4 |
 | **VEGA Americas** | [Inside Sales - Technical](https://firstjobby.com/companies/vegaamericas/inside-sales-technical-vega-americas-43349b?utm_source=github) | Sales | Houston, Newport Beach |  |  | Dec 4 |
 | **LendingTree** | [Data Scientist, Insurance](https://firstjobby.com/companies/lendingtree/data-scientist-insurance-lendingtree-b2312c?utm_source=github) | Data | Denver, Seattle | $100.0K-$140.0K/yr | ❌ No | Dec 4 |
@@ -569,33 +594,6 @@ or get new matches by email.
 | **Career Team** | [RESEA Coordinator](https://firstjobby.com/companies/careerteam/resea-coordinator-career-team-9f67ee?utm_source=github) | Operations | McKinney | $45.0K-$55.0K/yr |  | Dec 4 |
 | **Jerry.ai** | [Remote Sales Agent (Insurtech Startup)](https://firstjobby.com/companies/jerryai/remote-sales-agent-insurtech-startup-jerryai-25efeb?utm_source=github) | Sales | Remote from United States | $19-$21/hr |  | Dec 4 |
 | **Jerry.ai** | [Remote Inside Sales Associate (Insurance Tech Startup)](https://firstjobby.com/companies/jerryai/remote-inside-sales-associate-insurance-tech-startup-jerryai-3478df?utm_source=github) | Sales | Remote from United States | $19-$21/hr |  | Dec 4 |
-| **Rocket Lab** | [Ground Systems Engineer II - Structures & Mechanisms](https://firstjobby.com/companies/rocketlab/ground-systems-engineer-ii-structures-and-mechanisms-rocket-lab-corporation-dfccde?utm_source=github) | Engineering | United States | $87.0K-$133.0K/yr |  | Dec 4 |
-| **Certified Group** | [Lab Analyst (3rd Shift)](https://firstjobby.com/companies/certifiedgroup/lab-analyst-3rd-shift-certified-group-dda1d2?utm_source=github) | Data | Greeley | $22/hr |  | Dec 4 |
-| **Michels Corporation** | [Associate Project Manager - Transmission & Distribution- Michels Power, Inc.](https://firstjobby.com/companies/michelscorporation/associate-project-manager-transmission-and-distribution-michels-power-inc-michel-5ff495?utm_source=github) | Product | Denver | $87.0K-$113.0K/yr |  | Dec 4 |
-| **Huntress Labs** | [Community Field Strategist](https://firstjobby.com/companies/huntress/community-field-strategist-huntress-labs-5ad00d?utm_source=github) | Marketing | Remote from United States | $94.4K-$118.0K/yr |  | Dec 4 |
-| **Rocket Lab** | [Ground Systems Engineer II - Fluids](https://firstjobby.com/companies/rocketlab/ground-systems-engineer-ii-fluids-rocket-lab-corporation-be1f24?utm_source=github) | Engineering | United States | $87.0K-$133.0K/yr |  | Dec 4 |
-| **Michels Corporation** | [Operations Technology Specialist - Michels Energy Group, Inc.](https://firstjobby.com/companies/michelscorporation/operations-technology-specialist-michels-energy-group-inc-michels-corporation-b420f3?utm_source=github) | Operations | Otsego, United States | $63.0K-$77.0K/yr |  | Dec 4 |
-| **StepStone Group** | [Analyst, Marketing & Communications - Private Wealth](https://firstjobby.com/companies/stepstone/analyst-marketing-and-communications-private-wealth-stepstone-group-b99810?utm_source=github) | Data | Charlotte, Orlando |  |  | Dec 4 |
-| **Hadrian Automation** | [CNC Applications Engineer](https://firstjobby.com/companies/hadrian-automation/cnc-applications-engineer-hadrian-automation-d18d2d?utm_source=github) | Engineering | Los Angeles | $130.0K-$220.0K/yr |  | Dec 4 |
-| **Virtu Financial** | [Business Development Analyst](https://firstjobby.com/companies/virtu/business-development-analyst-virtu-financial-ae7126?utm_source=github) | Sales | Austin |  |  | Dec 4 |
-| **ZenBusiness Inc.** | [Business Services Coordinator](https://firstjobby.com/companies/zenbusiness/business-services-coordinator-zenbusiness-inc-fd9501?utm_source=github) | Operations | Austin |  |  | Dec 4 |
-| **QuinStreet** | [Contact Center Sales Representative](https://firstjobby.com/companies/quinstreet/contact-center-sales-representative-quinstreet-a1cf27?utm_source=github) | Sales | Orlando | $25/hr |  | Dec 4 |
-| **Eurofins** | [Upstream Process Development Scientist (Sunday-Thursday)](https://firstjobby.com/companies/eurofins/upstream-process-development-scientist-sunday-thursday-eurofins-11803e?utm_source=github) | Data | Malvern |  |  | Dec 4 |
-| **LangChain** | [Business Systems Analyst, Sales and Marketing](https://firstjobby.com/companies/langchain/business-systems-analyst-sales-and-marketing-langchain-266b55?utm_source=github) | Sales | San Francisco | $180.0K-$200.0K/yr |  | Dec 4 |
-| **Veolia** | [Sustainability Analyst](https://firstjobby.com/companies/veoliaenvironnementsa/sustainability-analyst-veolia-environnement-sa-633c1d?utm_source=github) | Data | Boston | $80.0K-$115.0K/yr |  | Dec 4 |
-| **Senior plc** | [Pressure Test Operator AM](https://firstjobby.com/companies/seniorplc1/pressure-test-operator-am-senior-plc-72b89a?utm_source=github) | Engineering | Oceanside | $18-$19/hr |  | Dec 4 |
-| **Netic** | [Software Engineer, Gap Year](https://firstjobby.com/companies/netic/software-engineer-gap-year-netic-827bf5?utm_source=github) | Engineering | San Francisco, New York City | $145.0K-$330.0K/yr |  | Dec 4 |
-| **Toast** | [Software Engineer, Toast Delivery Services](https://firstjobby.com/companies/toast/software-engineer-toast-delivery-services-toast-9f4eeb?utm_source=github) | Engineering | Boston, New York | $104.0K-$213.0K/yr |  | Dec 4 |
-| **AECOM** | [QA Inspector](https://firstjobby.com/companies/aecom2/qa-inspector-aecom-6c2fc7?utm_source=github) | Engineering | Arlington |  | ❌ No | Dec 4 |
-| **VEGA Americas** | [Logistics Specialist](https://firstjobby.com/companies/vegaamericas/logistics-specialist-vega-americas-75a50c?utm_source=github) | Operations | Mason |  |  | Dec 4 |
-| **VEGA Americas Internal Applications** | [Logistics Specialist](https://firstjobby.com/companies/vegaamericasinternalapplications/logistics-specialist-vega-americas-internal-applications-e5b1d3?utm_source=github) | Operations | Mason |  |  | Dec 4 |
-| **Rubrik Job Board** | [SMB Account Executive](https://firstjobby.com/companies/rubrik/smb-account-executive-rubrik-job-board-ebc640?utm_source=github) | Sales | Austin |  |  | Dec 4 |
-| **Eurofins** | [Leave & Accommodation Operations Specialist](https://firstjobby.com/companies/eurofins/leave-and-accommodation-operations-specialist-eurofins-274647?utm_source=github) | Operations | Lancaster |  |  | Dec 4 |
-| **Align Communications** | [Data Center Project Associate](https://firstjobby.com/companies/align46/data-center-project-associate-align-communications-3254ed?utm_source=github) | Data | Phoenix |  |  | Dec 4 |
-| **Townsquare Interactive** | [Outbound Sales Representative](https://firstjobby.com/companies/townsquareinteractive/outbound-sales-representative-townsquare-interactive-60066c?utm_source=github) | Sales | Charlotte |  |  | Dec 4 |
-| **Townsquare Interactive** | [National Account Executive](https://firstjobby.com/companies/townsquareinteractive/national-account-executive-townsquare-interactive-e3ff10?utm_source=github) | Sales | Charlotte |  |  | Dec 4 |
-| **Townsquare Interactive** | [Inside Sales Specialist](https://firstjobby.com/companies/townsquareinteractive/inside-sales-specialist-townsquare-interactive-240138?utm_source=github) | Sales | Charlotte |  |  | Dec 4 |
-| **Townsquare Interactive** | [Inside Sales Representative](https://firstjobby.com/companies/townsquareinteractive/inside-sales-representative-townsquare-interactive-d04aad?utm_source=github) | Sales | Charlotte |  |  | Dec 4 |
 
 ## New grad and entry-level jobs: Canada
 
@@ -603,6 +601,7 @@ or get new matches by email.
 | --- | --- | --- | --- | --- | --- | --- |
 | **Workleap** | [Sales Development Representative - ShareGate](https://firstjobby.com/companies/workleap/sales-development-representative-sharegate-workleap-808b8e?utm_source=github) | Sales | Remote from Canada | CA$55.0K-CA$60.0K/yr |  | Dec 5 |
 | **OpenTable** | [Bilingual Customer Support Representative (French Canadian)](https://firstjobby.com/companies/opentable/bilingual-customer-support-representative-french-canadian-opentable-99843c?utm_source=github) | Customer Support | Canada | CA$38.6K-CA$41.6K/yr |  | Dec 5 |
+| **RYSE Inc** | [B2B Sales Representative, Dealer & Commercial Accounts](https://firstjobby.com/companies/ryse/b2b-sales-representative-dealer-and-commercial-accounts-ryse-inc-89b4ef?utm_source=github) | Sales | Toronto | CA$60.0K/yr |  | Dec 5 |
 | **Runway Ml** | [Business Development Representative, Canada](https://firstjobby.com/companies/runway-ml/business-development-representative-canada-runway-ml-b318fa?utm_source=github) | Sales | Remote from Canada | CA$135.0K-CA$175.0K/yr |  | Dec 4 |
 | **Jerry.ai** | [Remote Sales Agent (Insurtech Startup)](https://firstjobby.com/companies/jerryai/remote-sales-agent-insurtech-startup-jerryai-25efeb?utm_source=github) | Sales | Remote from United States | $19-$21/hr |  | Dec 4 |
 | **Jerry.ai** | [Remote Inside Sales Associate (Insurance Tech Startup)](https://firstjobby.com/companies/jerryai/remote-inside-sales-associate-insurance-tech-startup-jerryai-3478df?utm_source=github) | Sales | Remote from United States | $19-$21/hr |  | Dec 4 |
@@ -646,7 +645,7 @@ or get new matches by email.
 | **Desjardins** | [Conseiller ou conseillère, Finances personnelles, Segmentation préretraite](https://firstjobby.com/companies/desjardinsorwd10ordesjardins2/conseiller-ou-conseillere-finances-personnelles-segmentation-preretraite-desjard-c907ce?utm_source=github) | Marketing | Quebec City |  |  | Dec 4 |
 | **Huzzle** | [Sales Development Representative - Marketing Agency](https://firstjobby.com/companies/huzzle/sales-development-representative-marketing-agency-huzzle-acb83c?utm_source=github) | Sales | Remote, Canada |  |  | Dec 4 |
 | **Veralto** | [Inside Sales Executive - Eastern/Central Time zones](https://firstjobby.com/companies/veraltoorwd1oreskojobs/inside-sales-executive-easterncentral-time-zones-veralto-f9fd4a?utm_source=github) | Sales | Remote from United States | $60.0K-$70.0K/yr |  | Dec 4 |
-| **TD Bank** | [Customer Experience Associate](https://firstjobby.com/companies/tdorwd3ortdbankcareers/customer-experience-associate-td-bank-566bb0?utm_source=github) | Customer Support | Peterborough, Olds, Lake Country +33 |  |  | Dec 4 |
+| **TD Bank** | [Customer Experience Associate](https://firstjobby.com/companies/tdorwd3ortdbankcareers/customer-experience-associate-td-bank-566bb0?utm_source=github) | Customer Support | Peterborough, Olds, Lake Country +32 |  |  | Dec 4 |
 | **SLR Consulting** | [Early Career Environmental Data Manager](https://firstjobby.com/companies/slrconsultingorwd103orslrcareers/early-career-environmental-data-manager-slr-consulting-fa4ef4?utm_source=github) | Data | Vancouver, Calgary, Guelph | CA$50.0K-CA$75.0K/yr |  | Dec 4 |
 | **Manulife John Hancock** | [Bank Digital Insights Analyst](https://firstjobby.com/companies/manulifeorwd3ormfcjhjobs/bank-digital-insights-analyst-manulife-john-hancock-74e909?utm_source=github) | Data | Toronto, Waterloo | CA$73.7K-CA$122.9K/yr |  | Dec 4 |
 | **RTX** | [Automation Engineering Designer](https://firstjobby.com/companies/globalhrorwd5orrecrtxextgateway/automation-engineering-designer-rtx-57c1a1?utm_source=github) | Engineering | Midland | CA$65.0K-CA$107.8K/yr |  | Dec 4 |
@@ -682,7 +681,6 @@ or get new matches by email.
 | **Umdasch Group** | [CMO Coordinator](https://firstjobby.com/companies/umdaschgroup/cmo-coordinator-umdasch-group-c885a6?utm_source=github) | Operations | Bolton |  |  | Dec 3 |
 | **Thinkingbox** | [Designer - Thinkingbox](https://firstjobby.com/companies/thinkingbox/designer-thinkingbox-thinkingbox-c4bc89?utm_source=github) | Design | Toronto | CA$60.0K-CA$70.0K/yr |  | Dec 3 |
 | **Thinkingbox** | [Junior Designer - Thinkingbox](https://firstjobby.com/companies/thinkingbox/junior-designer-thinkingbox-thinkingbox-e9ad07?utm_source=github) | Design | Toronto | CA$50.0K-CA$60.0K/yr |  | Dec 3 |
-| **Veolia** | [Associate Electrical, Instrumentation & Controls Engineer - Water Technologies](https://firstjobby.com/companies/veoliaenvironnementsa/associate-electrical-instrumentation-and-controls-engineer-water-technologies-ve-454cd9?utm_source=github) | Engineering | Oakville | CA$70.0K-CA$85.0K/yr |  | Dec 3 |
 | **Tonal** | [Customer Support Specialist, B2B and Healthcare](https://firstjobby.com/companies/tonal-ashby/customer-support-specialist-b2b-and-healthcare-tonal-34b94d?utm_source=github) | Customer Support | Remote from United States | $55.0K-$65.0K/yr |  | Dec 3 |
 | **Jerry.ai** | [Inbound Insurance Sales Representative (Remote)](https://firstjobby.com/companies/jerryai/inbound-insurance-sales-representative-remote-jerryai-993a44?utm_source=github) | Sales | Remote from United States | $19-$21/hr |  | Dec 3 |
 | **Jerry.ai** | [Insurance Sales Agent (Remote)](https://firstjobby.com/companies/jerryai/insurance-sales-agent-remote-jerryai-5eb3bf?utm_source=github) | Sales | Remote from United States | $19-$21/hr |  | Dec 3 |
@@ -756,6 +754,23 @@ or get new matches by email.
 
 | Company | Role | Field | Location | Pay | Visa | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Gen Digital Inc.** | [Business Development Manager - Lead Generation](https://firstjobby.com/companies/gen-digital/business-development-manager-lead-generation-gen-digital-inc-b38ace?utm_source=github) | Sales | Remote from United Kingdom |  |  | Dec 6 |
+| **Clera** | [Sales Development Representative / Business Development Representative](https://firstjobby.com/companies/clera/sales-development-representative-business-development-representative-clera-5dcae2?utm_source=github) | Sales | Berlin, Germany | €75.0K-€85.0K/yr | ❌ No | Dec 6 |
+| **Ashfield MedComms** | [Medical Communications Graduate Scheme - allegro.DRIVE](https://firstjobby.com/companies/ashfieldmedcomms/medical-communications-graduate-scheme-allegrodrive-ashfield-medcomms-1a05a1?utm_source=github) | Marketing | Manchester, United Kingdom, London, United Kingdom, Macclesfield, United Kingdom +1 |  |  | Dec 6 |
+| **Inizio Medical** | [Medical Communications Graduate Scheme - allegro.DRIVE](https://firstjobby.com/companies/iniziomedical/medical-communications-graduate-scheme-allegrodrive-inizio-medical-219113?utm_source=github) | Marketing | Manchester, United Kingdom, London, United Kingdom, Macclesfield, United Kingdom +1 |  |  | Dec 6 |
+| **AFRY** | [Analyst - Energy, AFRY Management Consulting](https://firstjobby.com/companies/afry/analyst-energy-afry-management-consulting-afry-45c5b0?utm_source=github) | Data | Hamburg, Germany |  |  | Dec 6 |
+| **Accenture** | [Google Cloud Forward Deployed Engineer (all genders)](https://firstjobby.com/companies/accentureorwd103oraccenturecareers/google-cloud-forward-deployed-engineer-all-genders-accenture-a7ac26?utm_source=github) | Engineering | Germany, Dusseldorf, Germany, Essen, Germany +5 |  |  | Dec 6 |
+| **Warner Bros. Discovery** | [FP&A Analyst](https://firstjobby.com/companies/warnerbrosorwd5orglobal/fpanda-analyst-warner-bros-discovery-62c178?utm_source=github) | Data | Warsaw, Poland |  |  | Dec 6 |
+| **Clera** | [Account Executive](https://firstjobby.com/companies/clera/account-executive-clera-cad858?utm_source=github) | Sales | Munich, Germany |  | ❌ No | Dec 5 |
+| **Clera** | [Founder's Associate (Ops)](https://firstjobby.com/companies/clera/founders-associate-ops-clera-a67e84?utm_source=github) | Operations | Belgium |  | ❌ No | Dec 5 |
+| **Clera** | [Sales Development Representative (SDR), SEO Tools](https://firstjobby.com/companies/clera/sales-development-representative-sdr-seo-tools-clera-104d5d?utm_source=github) | Sales | Munich, Germany | €55.0K-€80.0K/yr | ❌ No | Dec 5 |
+| **Clera** | [Robotics Systems Engineer](https://firstjobby.com/companies/clera/robotics-systems-engineer-clera-cfd7a0?utm_source=github) | Engineering | Munich, Germany |  |  | Dec 5 |
+| **Clera** | [Founding Engineer (Full-Stack/AI)](https://firstjobby.com/companies/clera/founding-engineer-full-stackai-clera-114204?utm_source=github) | Engineering | Munich, Germany | €60.0K-€90.0K/yr | ❌ No | Dec 5 |
+| **Clera** | [Account Executive, Full Cycle, SEO Background](https://firstjobby.com/companies/clera/account-executive-full-cycle-seo-background-clera-4f0e5f?utm_source=github) | Sales | Hamburg, Germany | €80.0K/yr | ❌ No | Dec 5 |
+| **Clera** | [Full-Stack Developer (Backend Focus)](https://firstjobby.com/companies/clera/full-stack-developer-backend-focus-clera-2acc92?utm_source=github) | Engineering | Munich, Germany | €80.0K-€110.0K/yr | ❌ No | Dec 5 |
+| **Clera** | [Special Projects (Business Development)](https://firstjobby.com/companies/clera/special-projects-business-development-clera-7b3b3b?utm_source=github) | Sales | Munich, Germany | €70.0K-€100.0K/yr |  | Dec 5 |
+| **Clera** | [Founders Associate, Customer Growth](https://firstjobby.com/companies/clera/founders-associate-customer-growth-clera-391e6c?utm_source=github) | Marketing | Munich, Germany | €48.0K-€65.0K/yr | ❌ No | Dec 5 |
+| **Clera** | [Founding Product Engineer](https://firstjobby.com/companies/clera/founding-product-engineer-clera-2c1b60?utm_source=github) | Engineering | Munich, Germany | €120.0K-€150.0K/yr | ❌ No | Dec 5 |
 | **Hercules** | [Technical Customer Support Engineer, UK](https://firstjobby.com/companies/hercules-ashby/technical-customer-support-engineer-uk-hercules-0ed31f?utm_source=github) | Engineering | Remote from United Kingdom | $75.0K-$150.0K/yr |  | Dec 5 |
 | **Sword Group** | [L1 Network Support Analyst](https://firstjobby.com/companies/sword-group/l1-network-support-analyst-sword-group-9d1487?utm_source=github) | Data | Bellshill, United Kingdom |  |  | Dec 5 |
 | **Arraytechinc** | [Mechanical Engineer II – Sustaining / Pamplona, Spain](https://firstjobby.com/companies/arraytechincorwd5orarraycareers/mechanical-engineer-ii-sustaining-or-pamplona-spain-arraytechinc-11bddb?utm_source=github) | Engineering | Spain |  |  | Dec 5 |
@@ -788,8 +803,6 @@ or get new matches by email.
 | **ecosio** | [EDI Product Owner (f/m/d)](https://firstjobby.com/companies/ecosio/edi-product-owner-fmd-ecosio-fe82f4?utm_source=github) | Product | Remote from Austria |  |  | Dec 4 |
 | **Statista** | [Junior Business Development Executive (m/f/d) – DACH](https://firstjobby.com/companies/statista/junior-business-development-executive-mfd-dach-statista-e4976f?utm_source=github) | Sales | Hamburg, Germany |  |  | Dec 4 |
 | **Grafana Labs** | [People Technology Analyst / United Kingdom / Remote](https://firstjobby.com/companies/grafanalabs/people-technology-analyst-or-united-kingdom-or-remote-grafana-labs-c9f876?utm_source=github) | Data | Remote from Germany, Ireland, Spain, United Kingdom | £58.0K-£70.0K/yr |  | Dec 4 |
-| **WPP** | [Designer](https://firstjobby.com/companies/wpp/designer-wpp-f68ea6?utm_source=github) | Design | United Kingdom |  |  | Dec 4 |
-| **WPP** | [Copywriter](https://firstjobby.com/companies/wpp/copywriter-wpp-71bfa2?utm_source=github) | Marketing | United Kingdom |  |  | Dec 4 |
 | **DataGuard** | [Technical Support Specialist (m/f/d)](https://firstjobby.com/companies/dataguard/technical-support-specialist-mfd-dataguard-06b6a5?utm_source=github) | Engineering | Berlin, Germany, Munich, Germany, Stockholm, Sweden +2 |  |  | Dec 4 |
 | **ASSYSTEM** | [Chargé d'affaires / Préparateur Ancrages H/F](https://firstjobby.com/companies/assystem/charge-daffaires-preparateur-ancrages-hf-assystem-fb106d?utm_source=github) | Marketing | Avoine, France |  |  | Dec 4 |
 | **Intrinsic** | [Forward Deployed Robotics Application Engineer](https://firstjobby.com/companies/intrinsicrobotics/forward-deployed-robotics-application-engineer-intrinsic-e46601?utm_source=github) | Engineering | Munich, Germany |  |  | Dec 4 |
@@ -837,7 +850,7 @@ or get new matches by email.
 | **Sopra Steria** | [Clarity Developer (GEL)](https://firstjobby.com/companies/soprasteria1/clarity-developer-gel-sopra-steria-839db9?utm_source=github) | Engineering | Madrid, Spain |  |  | Dec 4 |
 | **Talan** | [Mid level Calypso Business Analyst](https://firstjobby.com/companies/talan/mid-level-calypso-business-analyst-talan-bba5c9?utm_source=github) | Data | Belgrade, Serbia, Wrocław, Poland, Warsaw, Poland |  |  | Dec 4 |
 | **Veeam Software** | [Renewals Account manager, Enterprise ( Turkish speaker)](https://firstjobby.com/companies/veeamsoftware/renewals-account-manager-enterprise-turkish-speaker-veeam-software-135586?utm_source=github) | Sales | Romania |  |  | Dec 4 |
-| **Eurofins** | [QA Specialist](https://firstjobby.com/companies/eurofins/qa-specialist-eurofins-f0e377?utm_source=github) | Engineering | Madrid, Spain, Rixensart, Belgium, Leiden, Netherlands |  |  | Dec 4 |
+| **Eurofins** | [QA Specialist](https://firstjobby.com/companies/eurofins/qa-specialist-eurofins-f0e377?utm_source=github) | Engineering | Madrid, Spain, Rixensart, Belgium |  |  | Dec 4 |
 | **Frasers Group** | [Systems & Data Coordinator](https://firstjobby.com/companies/frasersgroup/systems-and-data-coordinator-frasers-group-04d9bb?utm_source=github) | Data | Shirebrook, UK |  |  | Dec 4 |
 | **Quadient** | [Account Executive Order to Cash H/F](https://firstjobby.com/companies/quadient1/account-executive-order-to-cash-hf-quadient-350440?utm_source=github) | Sales | Paris, France |  |  | Dec 4 |
 | **Wolt - English** | [Sales Specialist](https://firstjobby.com/companies/wolt/sales-specialist-wolt-english-3600d0?utm_source=github) | Sales | Nicosia, Cyprus |  |  | Dec 4 |
@@ -891,21 +904,6 @@ or get new matches by email.
 | **Sopra Steria** | [Cyber Security Consultant (m/w/d)](https://firstjobby.com/companies/soprasteria1/cyber-security-consultant-mwd-sopra-steria-e84005?utm_source=github) | Engineering | Germany |  |  | Dec 4 |
 | **Quantum** | [Performance Creative Strategist](https://firstjobby.com/companies/quantum/performance-creative-strategist-quantum-461314?utm_source=github) | Design | London, United Kingdom |  |  | Dec 4 |
 | **Continental** | [R&D Virtual Tire Developer](https://firstjobby.com/companies/continental/randd-virtual-tire-developer-continental-7a9264?utm_source=github) | Engineering | Lousado, Portugal |  |  | Dec 4 |
-| **Jobgether** | [People Operations Specialist (IC2–IC3)](https://firstjobby.com/companies/jobgether/people-operations-specialist-ic2-ic3-jobgether-96f270?utm_source=github) | Operations | Remote, Poland, Austria +13 | $105.0K-$140.0K/yr |  | Dec 4 |
-| **Qualtrics** | [Account Executive - DACH](https://firstjobby.com/companies/qualtrics/account-executive-dach-qualtrics-165210?utm_source=github) | Sales | Ireland |  |  | Dec 4 |
-| **Qualtrics** | [Account Executive - UKI](https://firstjobby.com/companies/qualtrics/account-executive-uki-qualtrics-38683d?utm_source=github) | Sales | Dublin, Ireland |  |  | Dec 4 |
-| **NECSWS** | [24*7 Service Desk Analyst](https://firstjobby.com/companies/necsws/247-service-desk-analyst-necsws-cabda9?utm_source=github) | Data | Hartlepool, United Kingdom |  |  | Dec 4 |
-| **Septeo** | [Développeur Full Stack TypeScript H/F](https://firstjobby.com/companies/septeo/developpeur-full-stack-typescript-hf-septeo-75c172?utm_source=github) | Engineering | Montpellier, France |  |  | Dec 4 |
-| **NielsenIQ** | [Data Operations Analyst (Fox)](https://firstjobby.com/companies/nielseniq/data-operations-analyst-fox-nielseniq-3c34a1?utm_source=github) | Data | Sofia, Bulgaria |  |  | Dec 4 |
-| **TRIGO** | [Hardware Engineer – Power Electronics](https://firstjobby.com/companies/trigo/hardware-engineer-power-electronics-trigo-89437b?utm_source=github) | Engineering | Veszprém, Hungary |  |  | Dec 4 |
-| **ABOUT YOU SE & Co. KG** | [Jobs details page Junior Wholesale Coordinator - EDITED (all genders)](https://firstjobby.com/companies/aboutyougmbh/jobs-details-page-junior-wholesale-coordinator-edited-all-genders-about-you-se-a-973e0c?utm_source=github) | Operations | Berlin, Germany |  |  | Dec 4 |
-| **Axi** | [CS Training & Quality Assurance Specialist](https://firstjobby.com/companies/axicorpfinancialservicesptyltd/cs-training-and-quality-assurance-specialist-axi-313e00?utm_source=github) | Engineering | Limassol, Cyprus |  |  | Dec 4 |
-| **Eurofins** | [Technicien de laboratoire préleveur à Tours F/H](https://firstjobby.com/companies/eurofins/technicien-de-laboratoire-preleveur-a-tours-fh-eurofins-db9dc8?utm_source=github) | Marketing | Tours, France, Allonnes, France |  |  | Dec 4 |
-| **Techary** | [Facilities Coordinator](https://firstjobby.com/companies/techary/facilities-coordinator-techary-ba5e86?utm_source=github) | Operations | London, United Kingdom, Orpington, United Kingdom |  |  | Dec 4 |
-| **Docebo** | [Business Development Representative](https://firstjobby.com/companies/docebo-ashby/business-development-representative-docebo-566458?utm_source=github) | Sales | France, Germany | €35.1K-€46.8K/yr |  | Dec 4 |
-| **LITIT** | [GERMAN SPEAKING ACADEMY OPERATIONS SPECIALIST](https://firstjobby.com/companies/litit/german-speaking-academy-operations-specialist-litit-99eb11?utm_source=github) | Operations | Remote, Vilnius, Lithuania | €2.5K-€3.5K/mo |  | Dec 4 |
-| **Convera** | [Compliance Operations Associate](https://firstjobby.com/companies/convera/compliance-operations-associate-convera-0a0528?utm_source=github) | Operations | Vilnius, Lithuania | €2.1K/mo |  | Dec 4 |
-| **Securitas** | [Brandsäkerhetskoordinator till Securitas Uppsala](https://firstjobby.com/companies/securitas/brandsakerhetskoordinator-till-securitas-uppsala-securitas-e48d5f?utm_source=github) | Marketing | Uppsala, Sweden |  |  | Dec 4 |
 
 Showing the newest 150 in each section. Found a job that isn't entry-level, or one that's closed? Use "Report" on its
 page and it's reviewed. ⭐ Star the repo to find it again.
